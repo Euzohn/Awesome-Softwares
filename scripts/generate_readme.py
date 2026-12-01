@@ -5,6 +5,7 @@ Generates README.md and README.zh.md from data/software.json
 """
 
 import json
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -28,6 +29,17 @@ PLATFORM_BADGES = {
     "iOS": ("iOS", "000000", "apple", "white"),
     "Web": ("Web", "4285F4", "chrome", "white"),
 }
+
+
+def slugify(text: str) -> str:
+    """Build a stable anchor id that matches GitHub's heading anchors.
+
+    Removes punctuation that GitHub strips (e.g. "&"), collapses whitespace to
+    hyphens, and keeps unicode word characters so Chinese headings still work.
+    """
+    text = text.lower().strip().replace("_", "-")
+    text = re.sub(r"[^\w\s-]", "", text, flags=re.UNICODE)
+    return re.sub(r"\s+", "-", text).strip("-")
 
 
 def get_cost_badge(cost: str) -> str:
@@ -94,7 +106,7 @@ def generate_software_section(software: dict, is_chinese: bool) -> str:
     tag_str = " ".join([f"#{tag}" for tag in tags])
     highlights_list = "<br>".join([f"- {h}" for h in highlights])
     highlights_label = "✨ 亮点" if is_chinese else "✨ Highlights"
-    anchor = name.lower().replace(" ", "-").replace("_", "-")
+    anchor = slugify(name)
 
     if is_chinese:
         section = f"""<a id="{anchor}"></a>
@@ -147,7 +159,7 @@ def generate_readme_zh(data: dict) -> str:
             software_by_category[cat] = []
         software_by_category[cat].append(software)
 
-    category_titles = {c["id"]: c["icon"] for c in categories}
+    category_titles = {c["id"]: c["icon"] for c in categories if software_by_category.get(c["id"])}
 
     readme = f"""# 📚 软件列表
 
@@ -167,8 +179,7 @@ def generate_readme_zh(data: dict) -> str:
 """
 
     for cat, icon in category_titles.items():
-        cat_id = cat.lower().replace(" ", "-")
-        readme += f"  - [{icon} {cat}](#{cat_id})\n"
+        readme += f"  - [{icon} {cat}](#{slugify(cat)})\n"
 
     readme += (
         """
@@ -187,7 +198,7 @@ def generate_readme_zh(data: dict) -> str:
 """
         + "\n".join(
             [
-                f"{i+1}. [{s['name']}](#{s['name'].lower().replace(' ', '-').replace('_', '-')})"
+                f"{i+1}. [{s['name']}](#{slugify(s['name'])})"
                 for i, s in enumerate(
                     sorted(software_list, key=lambda x: x["name"].lower())
                 )
@@ -200,8 +211,10 @@ def generate_readme_zh(data: dict) -> str:
         cat_id = cat["id"]
         icon = cat["icon"]
         software_list = software_by_category.get(cat_id, [])
+        if not software_list:
+            continue
 
-        readme += f"\n<a id=\"{cat_id.lower().replace(' ', '-')}\"></a>\n## {icon} {cat_id}\n\n"
+        readme += f"\n<a id=\"{slugify(cat_id)}\"></a>\n## {icon} {cat_id}\n\n"
 
         for software in software_list:
             readme += generate_software_section(software, is_chinese=True)
@@ -220,7 +233,11 @@ def generate_readme_en(data: dict) -> str:
             software_by_category[cat] = []
         software_by_category[cat].append(software)
 
-    category_titles = {c.get("id_en", c["id"]): c["icon"] for c in categories}
+    category_titles = {
+        c.get("id_en", c["id"]): c["icon"]
+        for c in categories
+        if software_by_category.get(c["id"])
+    }
 
     readme = f"""# 📚 Awesome Softwares
 
@@ -240,8 +257,7 @@ def generate_readme_en(data: dict) -> str:
 """
 
     for cat, icon in category_titles.items():
-        cat_id = cat.lower().replace(" ", "-")
-        readme += f"  - [{icon} {cat}](#{cat_id})\n"
+        readme += f"  - [{icon} {cat}](#{slugify(cat)})\n"
 
     readme += (
         """
@@ -260,7 +276,7 @@ def generate_readme_en(data: dict) -> str:
 """
         + "\n".join(
             [
-                f"{i+1}. [{s['name']}](#{s['name'].lower().replace(' ', '-').replace('_', '-')})"
+                f"{i+1}. [{s['name']}](#{slugify(s['name'])})"
                 for i, s in enumerate(
                     sorted(software_list, key=lambda x: x["name"].lower())
                 )
@@ -274,8 +290,10 @@ def generate_readme_en(data: dict) -> str:
         icon = cat["icon"]
         original_cat_id = cat["id"]
         software_list = software_by_category.get(original_cat_id, [])
+        if not software_list:
+            continue
 
-        readme += f"\n<a id=\"{cat_id.lower().replace(' ', '-')}\"></a>\n## {icon} {cat_id}\n\n"
+        readme += f"\n<a id=\"{slugify(cat_id)}\"></a>\n## {icon} {cat_id}\n\n"
 
         for software in software_list:
             readme += generate_software_section(software, is_chinese=False)

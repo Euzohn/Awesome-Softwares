@@ -1,789 +1,1325 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Awesome Softwares</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>Awesome Softwares — A Curated Index of Tools</title>
+    <meta name="description" content="A hand-checked index of useful software with websites, supported platforms, pricing, open-source status and GitHub stars.">
+    <meta property="og:title" content="Awesome Softwares — A Curated Index of Tools">
+    <meta property="og:description" content="A hand-checked index of useful software with websites, supported platforms, pricing, open-source status and GitHub stars.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#f4f1e8">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1b16'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23f4f1e8' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #3b82f6;
-            --primary-hover: #2563eb;
-            --bg-color: #f3f4f6;
-            --card-bg: #ffffff;
-            --text-main: #1f2937;
-            --text-secondary: #6b7280;
-            --border-color: #e5e7eb;
-            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-            --radius: 0.75rem;
+            --paper: #f4f1e8;
+            --paper-deep: #ece8dc;
+            --card: #fdfcf8;
+            --ink: #1c1b16;
+            --ink-soft: #5b574b;
+            --ink-faint: #928c7c;
+            --line: #ded8c8;
+            --line-strong: #c7bfab;
+            --accent: #1a5c46;
+            --accent-hover: #114534;
+            --accent-soft: #e2ece5;
+            --accent-ink: #0f3c2d;
+            --warm: #b4552d;
+            --free-bg: #e4efe7;
+            --free-ink: #1c5c43;
+            --freemium-bg: #f6ead2;
+            --freemium-ink: #8a5a12;
+            --paid-bg: #f6e0d7;
+            --paid-ink: #9c4221;
+            --radius-lg: 20px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --shadow-1: 0 1px 2px rgba(52, 44, 26, 0.05);
+            --shadow-2: 0 16px 34px -20px rgba(52, 44, 26, 0.32), 0 2px 6px rgba(52, 44, 26, 0.05);
+            --shadow-3: 0 34px 70px -26px rgba(40, 34, 18, 0.4);
+            --font-sans: "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+            --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+            --z-header: 50;
+            --z-modal: 1000;
+            color-scheme: light;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
-            font-family: 'Inter', system-ui, -apple-system, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.5;
+            background-color: var(--paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
         }
 
-        /* Header */
-        header {
-            background-color: var(--card-bg);
-            box-shadow: var(--shadow-sm);
+        /* Film grain: breaks up the flat paper surface without blocking input. */
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 3;
+            pointer-events: none;
+            opacity: 0.035;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        }
+
+        ::selection {
+            background: var(--accent);
+            color: var(--paper);
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        button,
+        input,
+        select {
+            font: inherit;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 clamp(1rem, 4vw, 2.5rem);
+        }
+
+        .visually-hidden,
+        .control-hidden {
+            position: absolute !important;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 1rem;
+            z-index: 2000;
+            background: var(--ink);
+            color: var(--paper);
+            padding: 0.7rem 1rem;
+            border-radius: 999px;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: top 0.2s ease;
+        }
+
+        .skip-link:focus {
+            top: 1rem;
+        }
+
+        /* ---------- Header ---------- */
+        .site-header {
             position: sticky;
             top: 0;
-            z-index: 100;
-            border-bottom: 1px solid var(--border-color);
+            z-index: var(--z-header);
+            background: rgba(244, 241, 232, 0.86);
+            border-bottom: 1px solid var(--line);
+            -webkit-backdrop-filter: blur(16px) saturate(1.15);
+            backdrop-filter: blur(16px) saturate(1.15);
         }
 
         .header-inner {
-            max-width: 1200px;
+            max-width: 1280px;
             margin: 0 auto;
-            padding: 1rem 2rem;
+            padding: 0.8rem clamp(1rem, 4vw, 2.5rem);
             display: grid;
-            grid-template-columns: auto 1fr auto; /* Logo | Search | Actions */
+            grid-template-columns: auto minmax(0, 1fr) auto;
+            grid-template-areas: "brand search actions";
             align-items: center;
-            gap: 2rem;
+            gap: clamp(1rem, 3vw, 2rem);
         }
 
-        .logo-area h1 {
-            font-size: 1.5rem;
-            margin: 0;
+        .brand {
+            grid-area: brand;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        .brand-mark {
+            width: 34px;
+            height: 34px;
+            flex: 0 0 34px;
+            display: grid;
+            place-items: center;
+            border-radius: 10px;
+            background: var(--ink);
+            color: var(--paper);
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 1.25rem;
+            line-height: 1;
+            padding-bottom: 2px;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .brand-name {
+            font-size: 0.92rem;
+            font-weight: 600;
+            letter-spacing: -0.015em;
             white-space: nowrap;
         }
 
+        .brand-sub {
+            font-family: var(--font-mono);
+            font-size: 0.55rem;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
         .search-area {
+            grid-area: search;
             display: flex;
             justify-content: center;
+            min-width: 0;
+        }
+
+        .search-box {
+            position: relative;
+            width: 100%;
+            max-width: 520px;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 0.95rem;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 16px;
+            height: 16px;
+            color: var(--ink-faint);
+            pointer-events: none;
         }
 
         #search {
             width: 100%;
-            max-width: 560px;
-            padding: 0.65rem 1rem;
-            border: 1px solid var(--border-color);
+            padding: 0.62rem 1rem 0.62rem 2.6rem;
+            border: 1px solid var(--line);
             border-radius: 999px;
-            font-size: 0.95rem;
+            background: var(--card);
+            color: var(--ink);
+            font-size: 0.88rem;
             outline: none;
-            transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
-            background-color: #fff;
-            box-shadow: var(--shadow-sm);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+
+        #search::placeholder {
+            color: var(--ink-faint);
         }
 
         #search:focus {
-            border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
-            background-color: #fff;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 4px rgba(26, 92, 70, 0.12);
+            background: #fff;
         }
 
         .actions-area {
+            grid-area: actions;
             display: flex;
             align-items: center;
-            gap: 1.5rem;
+            gap: 0.5rem;
         }
 
-        #category-filter {
-            padding: 0.6rem 2rem 0.6rem 1rem;
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius);
-            font-size: 0.9rem;
-            outline: none;
-            background-color: #fff;
+        .ghost-link {
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--ink-soft);
+            text-decoration: none;
+            padding: 0.5rem 0.7rem;
+            border: 1px solid transparent;
+            border-radius: 999px;
+            transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .ghost-link:hover {
+            color: var(--ink);
+            background: var(--card);
+            border-color: var(--line);
+        }
+
+        .lang-switch {
+            position: relative;
+            display: inline-flex;
             cursor: pointer;
-            min-width: 150px;
         }
 
-        /* Mobile Layout adjustments */
-        @media (max-width: 850px) {
-            .header-inner {
-                grid-template-columns: 1fr auto;
-                grid-template-rows: auto auto;
+        .lang-switch input {
+            position: absolute;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .lang-track {
+            display: inline-flex;
+            gap: 2px;
+            padding: 3px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--card);
+        }
+
+        .lang-track span {
+            padding: 0.32rem 0.68rem;
+            border-radius: 999px;
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            color: var(--ink-faint);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .lang-track span:first-child {
+            background: var(--ink);
+            color: var(--paper);
+        }
+
+        .lang-switch input:checked + .lang-track span:first-child {
+            background: transparent;
+            color: var(--ink-faint);
+        }
+
+        .lang-switch input:checked + .lang-track span:last-child {
+            background: var(--ink);
+            color: var(--paper);
+        }
+
+        .lang-switch input:focus-visible + .lang-track {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        /* ---------- Hero ---------- */
+        main {
+            display: block;
+        }
+
+        .hero {
+            padding: clamp(3rem, 6vw, 5.5rem) 0 clamp(1.5rem, 4vw, 2.5rem);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+            gap: clamp(2rem, 5vw, 4rem);
+            align-items: end;
+        }
+
+        .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 28px;
+            height: 1px;
+            background: var(--line-strong);
+        }
+
+        .hero-title {
+            margin: 1rem 0 1.1rem;
+            font-size: clamp(2.75rem, 6.6vw, 5rem);
+            font-weight: 600;
+            line-height: 0.93;
+            letter-spacing: -0.05em;
+            text-wrap: balance;
+        }
+
+        .hero-title em {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            color: var(--accent);
+        }
+
+        .hero-sub {
+            max-width: 44ch;
+            margin: 0;
+            color: var(--ink-soft);
+            font-size: clamp(0.98rem, 1.3vw, 1.08rem);
+            line-height: 1.65;
+            text-wrap: pretty;
+        }
+
+        .hero-stats {
+            display: grid;
+            gap: 1.15rem;
+            margin: 0;
+            padding: 0 0 0.35rem 1.6rem;
+            border-left: 1px solid var(--line-strong);
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            gap: 0.1rem;
+        }
+
+        .stat dt {
+            font-family: var(--font-mono);
+            font-size: 0.58rem;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .stat dd {
+            margin: 0;
+            font-family: var(--font-mono);
+            font-size: clamp(1.5rem, 2.4vw, 2rem);
+            font-weight: 500;
+            letter-spacing: -0.04em;
+            line-height: 1;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* ---------- Filters ---------- */
+        .filter-bar {
+            display: grid;
+            grid-template-columns: auto minmax(0, 1fr) auto;
+            align-items: start;
+            gap: 1rem;
+            padding: 1rem 0 1.4rem;
+            border-top: 1px solid var(--line);
+        }
+
+        .filter-label {
+            padding-top: 0.55rem;
+            font-family: var(--font-mono);
+            font-size: 0.6rem;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            min-width: 0;
+            padding: 0.12rem 0;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .chips::-webkit-scrollbar {
+            display: none;
+        }
+
+        .chip {
+            flex-shrink: 0;
+            padding: 0.42rem 0.82rem;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: transparent;
+            color: var(--ink-soft);
+            font-size: 0.8rem;
+            font-weight: 500;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+        }
+
+        .chip:hover {
+            background: var(--card);
+            border-color: var(--line-strong);
+            color: var(--ink);
+        }
+
+        .chip:active {
+            transform: translateY(1px);
+        }
+
+        .chip.active {
+            background: var(--ink);
+            border-color: var(--ink);
+            color: var(--paper);
+        }
+
+        .result-count {
+            margin-left: 0;
+            justify-self: end;
+            padding-top: 0.55rem;
+            font-family: var(--font-mono);
+            font-size: 0.6rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* ---------- Grid & cards ---------- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(292px, 1fr));
+            gap: 1.1rem;
+            padding-bottom: clamp(3rem, 6vw, 5rem);
+            scroll-margin-top: 6rem;
+        }
+
+        .card {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 1.35rem;
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            background: var(--card);
+            box-shadow: var(--shadow-1);
+            cursor: pointer;
+            overflow: hidden;
+            transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+        }
+
+        .card.card-enter {
+            animation: card-in 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+        }
+
+        .card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: linear-gradient(180deg, rgba(26, 92, 70, 0.05), transparent 42%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            border-color: var(--line-strong);
+            box-shadow: var(--shadow-2);
+        }
+
+        .card:hover::after {
+            opacity: 1;
+        }
+
+        .card:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        @keyframes card-in {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 1.05rem;
+        }
+
+        .card-icon {
+            width: 52px;
+            height: 52px;
+            flex: 0 0 52px;
+            object-fit: contain;
+            padding: 7px;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: var(--paper);
+        }
+
+        .card-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0.35rem;
+            text-align: right;
+            min-width: 0;
+        }
+
+        .card-category {
+            max-width: 13rem;
+            padding: 0.28rem 0.5rem;
+            border-radius: 6px;
+            background: var(--accent-soft);
+            color: var(--accent-ink);
+            font-family: var(--font-mono);
+            font-size: 0.56rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            line-height: 1.25;
+            text-transform: uppercase;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .card-stars {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            color: var(--ink-faint);
+            font-variant-numeric: tabular-nums;
+            letter-spacing: 0.02em;
+        }
+
+        .card h3 {
+            margin: 0 0 0.4rem;
+            font-size: 1.15rem;
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        .card .desc {
+            margin: 0 0 1.1rem;
+            color: var(--ink-soft);
+            font-size: 0.88rem;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px dashed var(--line);
+        }
+
+        .platforms {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem;
+            min-width: 0;
+        }
+
+        .platform {
+            padding: 0.2rem 0.45rem;
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            font-family: var(--font-mono);
+            font-size: 0.56rem;
+            font-weight: 500;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--ink-soft);
+            white-space: nowrap;
+        }
+
+        .cost-tag {
+            display: inline-flex;
+            align-items: center;
+            flex: 0 0 auto;
+            padding: 0.28rem 0.55rem;
+            border-radius: 6px;
+            font-family: var(--font-mono);
+            font-size: 0.58rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        .cost-tag.free {
+            background: var(--free-bg);
+            color: var(--free-ink);
+        }
+
+        .cost-tag.freemium {
+            background: var(--freemium-bg);
+            color: var(--freemium-ink);
+        }
+
+        .cost-tag.paid {
+            background: var(--paid-bg);
+            color: var(--paid-ink);
+        }
+
+        /* ---------- Empty state ---------- */
+        .empty {
+            grid-column: 1 / -1;
+            display: grid;
+            justify-items: center;
+            gap: 0.35rem;
+            padding: clamp(3rem, 8vw, 6rem) 1.5rem;
+            border: 1px dashed var(--line-strong);
+            border-radius: var(--radius-lg);
+            background: var(--card);
+            text-align: center;
+        }
+
+        .empty-mark {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .empty h3 {
+            margin: 0.6rem 0 0.15rem;
+            font-size: 1.35rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .empty p {
+            margin: 0;
+            max-width: 40ch;
+            color: var(--ink-soft);
+            font-size: 0.9rem;
+        }
+
+        .empty button {
+            margin-top: 1.2rem;
+            padding: 0.55rem 1rem;
+            border: 1px solid var(--ink);
+            border-radius: 999px;
+            background: var(--ink);
+            color: var(--paper);
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .empty button:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .empty button:active {
+            transform: translateY(1px);
+        }
+
+        /* ---------- Modal ---------- */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: var(--z-modal);
+            padding: 4vh 1rem;
+            overflow-y: auto;
+            background: rgba(28, 27, 22, 0.45);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+            animation: fade-in 0.2s ease-out;
+        }
+
+        .modal-content {
+            position: relative;
+            width: min(720px, 100%);
+            margin: 0 auto;
+            border: 1px solid var(--line-strong);
+            border-radius: 24px;
+            background: var(--paper-deep);
+            box-shadow: var(--shadow-3);
+            overflow: hidden;
+            animation: slide-up 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        .modal-content:focus {
+            outline: none;
+        }
+
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slide-up {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            z-index: 10;
+            display: grid;
+            place-items: center;
+            width: 36px;
+            height: 36px;
+            padding: 0;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--card);
+            color: var(--ink-soft);
+            font-size: 1.15rem;
+            line-height: 1;
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .close:hover {
+            background: var(--ink);
+            border-color: var(--ink);
+            color: var(--paper);
+        }
+
+        .modal-body {
+            padding: clamp(1.4rem, 4vw, 2.6rem);
+            background: var(--card);
+        }
+
+        .modal-header-section {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.2rem;
+            margin-bottom: 1.6rem;
+            padding-right: 2.6rem;
+        }
+
+        .modal-icon {
+            width: 74px;
+            height: 74px;
+            flex: 0 0 74px;
+            object-fit: contain;
+            padding: 9px;
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            background: var(--paper);
+        }
+
+        .modal-title-area h2 {
+            margin: 0 0 0.4rem;
+            font-size: clamp(1.6rem, 3vw, 2rem);
+            font-weight: 600;
+            line-height: 1.08;
+            letter-spacing: -0.03em;
+        }
+
+        .modal-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .modal-category {
+            padding: 0.28rem 0.5rem;
+            border-radius: 6px;
+            background: var(--accent-soft);
+            color: var(--accent-ink);
+            font-family: var(--font-mono);
+            font-size: 0.56rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .modal-links {
+            margin-top: 0.7rem;
+        }
+
+        .modal-links a {
+            color: var(--accent);
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        .modal-links a:hover {
+            border-color: var(--accent);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1px;
+            margin-bottom: 1.6rem;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: var(--line);
+            overflow: hidden;
+        }
+
+        .info-item {
+            padding: 0.9rem 1rem;
+            background: var(--card);
+        }
+
+        .info-item label {
+            display: block;
+            margin-bottom: 0.25rem;
+            font-family: var(--font-mono);
+            font-size: 0.55rem;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .info-item span {
+            font-size: 0.86rem;
+            font-weight: 500;
+            color: var(--ink);
+        }
+
+        .info-item a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .info-item a:hover {
+            text-decoration: underline;
+        }
+
+        .modal-desc {
+            max-width: 60ch;
+            margin: 0 0 1.6rem;
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--ink);
+            text-wrap: pretty;
+        }
+
+        .highlights h3 {
+            margin: 0 0 0.8rem;
+            font-family: var(--font-mono);
+            font-size: 0.6rem;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .highlights ul {
+            display: grid;
+            gap: 0.5rem;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .highlights li {
+            position: relative;
+            padding-left: 1.25rem;
+            color: var(--ink-soft);
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+
+        .highlights li::before {
+            content: "";
+            position: absolute;
+            top: 0.55em;
+            left: 0;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+
+        .modal-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            margin-top: 1.6rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--line);
+        }
+
+        .modal-tag {
+            padding: 0.25rem 0.5rem;
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--paper);
+            color: var(--ink-soft);
+            font-family: var(--font-mono);
+            font-size: 0.58rem;
+            letter-spacing: 0.04em;
+        }
+
+        /* ---------- Back to top ---------- */
+        #back-to-top {
+            display: none;
+            position: fixed;
+            right: 1.5rem;
+            bottom: 1.5rem;
+            z-index: 90;
+            place-items: center;
+            width: 44px;
+            height: 44px;
+            padding: 0;
+            border: 1px solid var(--line-strong);
+            border-radius: 999px;
+            background: var(--card);
+            color: var(--ink);
+            box-shadow: var(--shadow-2);
+            cursor: pointer;
+            transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+        }
+
+        #back-to-top.is-visible {
+            display: grid;
+        }
+
+        #back-to-top:hover {
+            transform: translateY(-2px);
+            background: var(--ink);
+            border-color: var(--ink);
+            color: var(--paper);
+        }
+
+        #back-to-top:active {
+            transform: translateY(0);
+        }
+
+        /* ---------- Footer ---------- */
+        .site-footer {
+            border-top: 1px solid var(--line);
+            background: var(--paper);
+            padding: clamp(2rem, 4vw, 3rem) 0;
+        }
+
+        .footer-inner {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .legend {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            font-family: var(--font-mono);
+            font-size: 0.58rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+        }
+
+        .footer-note {
+            margin: 0.9rem 0 0;
+            font-size: 0.8rem;
+            color: var(--ink-soft);
+        }
+
+        .footer-note a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(26, 92, 70, 0.3);
+        }
+
+        .footer-note a:hover {
+            border-color: var(--accent);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 1.1rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--ink-soft);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
                 gap: 1rem;
-                padding: 1rem;
+                padding: 1.2rem 0 0;
+                border-left: 0;
+                border-top: 1px solid var(--line);
             }
+        }
 
-            .logo-area {
-                grid-column: 1;
-                grid-row: 1;
-            }
-
-            .actions-area {
-                grid-column: 2;
-                grid-row: 1;
-                gap: 0.5rem;
-            }
-            
-            .search-area {
-                grid-column: 1 / -1;
-                grid-row: 2;
-                width: 100%;
-                justify-content: stretch;
+        @media (max-width: 820px) {
+            .header-inner {
+                grid-template-columns: minmax(0, 1fr) auto;
+                grid-template-areas:
+                    "brand actions"
+                    "search search";
+                gap: 0.7rem 1rem;
+                padding-top: 0.75rem;
+                padding-bottom: 0.75rem;
             }
 
             .search-box {
                 max-width: none;
             }
 
-            #category-filter.desktop-only {
-                display: none; /* Ensure hidden on mobile */
-            }
-        }
-        
-        .category-chips {
-            /* ... existing styles ... */
-            border-top: 1px solid var(--border-color);
-            background-color: #fff;
-        }
-
-        @media (max-width: 640px) {
-            header {
-                position: relative;
-                padding: 1rem 1rem;
-            }
-        }
-
-        .header-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .header-top {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            width: 100%;
-        }
-
-        @media (min-width: 768px) {
-            .header-top {
-                width: auto;
-                justify-content: flex-start;
-                gap: 2rem;
-            }
-            
-            .header-content {
-                flex-wrap: nowrap;
-            }
-        }
-
-        .filters {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-            width: auto;
-            flex-grow: 1;
-            justify-content: flex-end;
-        }
-
-        .category-chips {
-            display: flex;
-            gap: 0.5rem;
-            overflow-x: auto;
-            padding: 0.5rem 1rem;
-            white-space: nowrap;
-            -webkit-overflow-scrolling: touch;
-            border-top: 1px solid var(--border-color);
-            margin: 0 -1rem; /* Negative margin to span full width */
-            padding-left: 2rem;
-            padding-right: 2rem;
-            scrollbar-width: none; /* Firefox */
-        }
-        
-        .category-chips::-webkit-scrollbar {
-            display: none; /* Chrome, Safari */
-        }
-
-        .chip {
-            padding: 0.4rem 0.8rem;
-            background-color: #f3f4f6;
-            border: 1px solid #e5e7eb;
-            border-radius: 999px;
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            cursor: pointer;
-            transition: all 0.2s;
-            flex-shrink: 0;
-        }
-
-        .chip.active {
-            background-color: var(--primary-color);
-            color: white;
-            border-color: var(--primary-color);
-        }
-
-        .mobile-only {
-            display: none;
-        }
-
-        .desktop-only {
-            display: block;
-        }
-
-        @media (max-width: 768px) {
-            .mobile-only {
-                display: flex;
-            }
-
-            .desktop-only {
+            .brand-sub {
                 display: none;
             }
-            
-            header {
-                padding-bottom: 0;
-            }
-            
-            .header-content {
-                margin-bottom: 0.5rem;
-            }
-        }
-
-        h1 {
-            margin: 0;
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--text-main);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
         }
 
         @media (max-width: 640px) {
-            h1 {
-                font-size: 1.25rem;
+            .modal {
+                padding: 2vh 0.75rem;
             }
-        }
 
-        .lang-switch {
-            display: flex;
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius);
-            overflow: hidden;
-        }
-
-        .lang-btn {
-            padding: 0.5rem 1rem;
-            border: none;
-            background-color: #f9fafb;
-            cursor: pointer;
-            transition: background-color 0.2s, color 0.2s;
-            font-size: 0.9rem;
-        }
-
-        .lang-btn.active {
-            background-color: var(--primary-color);
-            color: white;
-        }
-
-        .lang-toggle {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.9rem;
-        }
-
-        .switch {
-            position: relative;
-            display: inline-block;
-            width: 50px;
-            height: 26px;
-        }
-
-        .switch input {
-            opacity: 0;
-            width: 0;
-            height: 0;
-        }
-
-        .slider {
-            position: absolute;
-            cursor: pointer;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-color: #ccc;
-            transition: .4s;
-        }
-
-        .slider:before {
-            position: absolute;
-            content: "";
-            height: 18px;
-            width: 18px;
-            left: 4px;
-            bottom: 4px;
-            background-color: white;
-            transition: .4s;
-            border-radius: 50%;
-        }
-
-        input:checked + .slider {
-            background-color: var(--primary-color);
-        }
-
-        input:checked + .slider:before {
-            transform: translateX(18px);
-        }
-
-        .slider.round {
-            border-radius: 26px;
-        }
-
-        .filters {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-            width: auto;
-            flex-grow: 1;
-            justify-content: flex-end;
-        }
-
-
-
-        #search, #category-filter {
-            padding: 0.75rem 1rem;
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius);
-            font-size: 0.95rem;
-            outline: none;
-            transition: border-color 0.2s, box-shadow 0.2s;
-            background-color: #f9fafb;
-        }
-
-        #search {
-            flex: 2;
-        }
-
-        #category-filter {
-            flex: 1;
-            cursor: pointer;
-        }
-
-        #search:focus, #category-filter:focus {
-            border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
-            background-color: #fff;
-        }
-
-        /* Grid Container */
-        .container {
-            max-width: 1200px;
-            margin: 2rem auto;
-            padding: 0 1.5rem;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-            gap: 2rem;
-        }
-
-        @media (max-width: 640px) {
-            .container {
-                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-                gap: 1.5rem;
-                padding: 0 1rem;
-                margin: 1rem auto;
-            }
-        }
-
-        /* Cards */
-        .card {
-            background-color: var(--card-bg);
-            border-radius: var(--radius);
-            padding: 1.5rem;
-            box-shadow: var(--shadow-sm);
-            border: 1px solid var(--border-color);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-            cursor: pointer;
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-            box-sizing: border-box;
-        }
-
-        @media (max-width: 640px) {
-            .card {
-                padding: 1rem;
-            }
-        }
-
-        .card:hover {
-            transform: translateY(-4px);
-            box-shadow: var(--shadow-md);
-            border-color: #d1d5db;
-        }
-
-        .card-header {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            margin-bottom: 1rem;
-        }
-
-        .card-icon {
-            width: 3.5rem;
-            height: 3.5rem;
-            object-fit: contain;
-            border-radius: 0.75rem;
-            background-color: #f3f4f6;
-            padding: 4px;
-        }
-
-        .card-category {
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: var(--primary-color);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            background: #eff6ff;
-            padding: 0.25rem 0.5rem;
-            border-radius: 4px;
-        }
-
-        .card h3 {
-            margin: 0 0 0.5rem 0;
-            font-size: 1.25rem;
-            font-weight: 600;
-            color: var(--text-main);
-        }
-
-        .card p {
-            margin: 0;
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            line-height: 1.5;
-            flex-grow: 1;
-            margin-bottom: 1rem;
-        }
-
-        .card-footer {
-            margin-top: auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .platforms {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .platform {
-            background-color: #f3f4f6;
-            color: var(--text-secondary);
-            padding: 0.25rem 0.6rem;
-            border-radius: 999px;
-            font-size: 0.75rem;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-        }
-
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            border-top: 1px solid var(--border-color);
-            padding-top: 1rem;
-        }
-
-        .tag {
-            color: var(--text-secondary);
-            font-size: 0.8rem;
-        }
-        
-        .tag::before {
-            content: "#";
-            color: var(--primary-color);
-            margin-right: 1px;
-        }
-
-        .cost-tags {
-            display: flex;
-            gap: 0.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .cost-tag {
-            padding: 0.25rem 0.6rem;
-            border-radius: 999px;
-            font-size: 0.75rem;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-        }
-
-        .cost-tag.free {
-            background-color: #dcfce7;
-            color: #166534;
-        }
-
-        .cost-tag.paid {
-            background-color: #fef3c7;
-            color: #92400e;
-        }
-
-        .cost-tag.freemium {
-            background-color: #dbeafe;
-            color: #1e40af;
-        }
-
-        /* Modal */
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 1000;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            overflow: auto;
-            background-color: rgba(0,0,0,0.5);
-            backdrop-filter: blur(4px);
-            animation: fadeIn 0.2s ease-out;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-
-        .modal-content {
-            background-color: var(--card-bg);
-            margin: 5% auto;
-            padding: 0;
-            border: 1px solid var(--border-color);
-            width: 90%;
-            max-width: 700px;
-            border-radius: 1rem;
-            box-shadow: var(--shadow-lg);
-            position: relative;
-            animation: slideUp 0.3s ease-out;
-        }
-
-        @media (max-width: 640px) {
             .modal-content {
-                width: 95%;
-                margin: 2% auto;
-                border-radius: 0.75rem;
+                border-radius: 20px;
             }
-        }
 
-        @keyframes slideUp {
-            from { transform: translateY(20px); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
-        }
-
-        .close {
-            position: absolute;
-            top: 1.5rem;
-            right: 1.5rem;
-            color: var(--text-secondary);
-            font-size: 1.5rem;
-            font-weight: bold;
-            cursor: pointer;
-            transition: color 0.2s;
-            z-index: 10;
-            line-height: 1;
-        }
-
-        .close:hover {
-            color: var(--text-main);
-        }
-
-        .modal-body {
-            padding: 2.5rem;
-        }
-
-        @media (max-width: 640px) {
-            .modal-body {
-                padding: 1.5rem;
-            }
-        }
-
-        .modal-header-section {
-            display: flex;
-            gap: 1.5rem;
-            margin-bottom: 2rem;
-            align-items: flex-start;
-        }
-
-        @media (max-width: 640px) {
             .modal-header-section {
                 flex-direction: column;
-                align-items: center;
-                text-align: center;
-                gap: 1rem;
+                align-items: flex-start;
+                gap: 0.9rem;
             }
-        }
 
-        .modal-icon {
-            width: 5rem;
-            height: 5rem;
-            border-radius: 1rem;
-            object-fit: contain;
-            box-shadow: var(--shadow-sm);
-        }
-
-        @media (max-width: 640px) {
             .modal-icon {
-                width: 4rem;
-                height: 4rem;
-                border-radius: 0.75rem;
+                width: 62px;
+                height: 62px;
+                flex-basis: 62px;
+                border-radius: 16px;
             }
-        }
 
-        .modal-title-area h2 {
-            margin: 0 0 0.5rem 0;
-            font-size: 1.75rem;
-            color: var(--text-main);
-        }
-
-        .modal-meta {
-            display: flex;
-            gap: 1rem;
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-        }
-
-        .modal-links a {
-            color: var(--primary-color);
-            text-decoration: none;
-            font-weight: 500;
-        }
-        
-        .modal-links a:hover {
-            text-decoration: underline;
-        }
-
-        .info-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: 2rem;
-            padding: 1.5rem;
-            background-color: #f9fafb;
-            border-radius: var(--radius);
-        }
-
-        @media (max-width: 640px) {
             .info-grid {
                 grid-template-columns: 1fr;
-                gap: 1rem;
-                padding: 1rem;
+            }
+
+            .footer-inner {
+                align-items: flex-start;
+            }
+
+            .filter-bar {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.6rem 1rem;
+            }
+
+            .filter-label {
+                order: 1;
+            }
+
+            .result-count {
+                order: 2;
+                margin-left: auto;
+            }
+
+            .chips {
+                order: 3;
+                flex: 1 1 100%;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 0.9rem;
             }
         }
 
-        .info-item label {
-            display: block;
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            color: var(--text-secondary);
-            margin-bottom: 0.25rem;
-            font-weight: 600;
-        }
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
 
-        .info-item span {
-            font-size: 0.95rem;
-            color: var(--text-main);
-            font-weight: 500;
-        }
-
-        .highlights h3 {
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
-            color: var(--text-main);
-        }
-
-        .highlights ul {
-            padding-left: 1.5rem;
-            margin: 0;
-            color: var(--text-secondary);
-        }
-        
-        .highlights li {
-            margin-bottom: 0.5rem;
-        }
-
-        /* Back to Top */
-        #back-to-top {
-            display: none;
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 99;
-            border: none;
-            outline: none;
-            background-color: var(--primary-color);
-            color: white;
-            cursor: pointer;
-            padding: 0.75rem 1rem;
-            border-radius: 50px;
-            font-size: 1rem;
-            box-shadow: var(--shadow-md);
-            transition: background-color 0.3s, transform 0.2s;
-        }
-
-        @media (max-width: 640px) {
-            #back-to-top {
-                bottom: 1.5rem;
-                right: 1.5rem;
-                padding: 0.5rem 0.75rem;
-                font-size: 0.9rem;
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.001ms !important;
+                animation-delay: 0ms !important;
+                transition-duration: 0.001ms !important;
             }
         }
 
-        #back-to-top:hover {
-            background-color: var(--primary-hover);
-            transform: translateY(-2px);
-        }
     </style>
 </head>
 <body>
-    <header>
+    <a class="skip-link" href="#software-list">Skip to software list</a>
+
+    <header class="site-header">
         <div class="header-inner">
-            <div class="logo-area">
-                <h1>Awesome Softwares</h1>
-            </div>
-            
+            <a class="brand" href="./index.html" aria-label="Awesome Softwares home">
+                <span class="brand-mark" aria-hidden="true">A</span>
+                <span class="brand-text">
+                    <span class="brand-name">Awesome Softwares</span>
+                    <span class="brand-sub">Curated index</span>
+                </span>
+            </a>
+
             <div class="search-area">
-                <input type="text" id="search" aria-label="Search">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                    </svg>
+                    <input type="text" id="search" aria-label="Search software" autocomplete="off" spellcheck="false">
+                </div>
             </div>
 
             <div class="actions-area">
-                <select id="category-filter" class="desktop-only">
+                <a class="ghost-link" href="https://github.com/Euzohn/Awesome-Softwares" target="_blank" rel="noopener">GitHub ↗</a>
+
+                <label class="lang-switch" title="Switch language">
+                    <input type="checkbox" id="lang-toggle">
+                    <span class="lang-track" aria-hidden="true"><span>中</span><span>EN</span></span>
+                    <span id="lang-label" class="visually-hidden">中文</span>
+                </label>
+
+                <select id="category-filter" class="control-hidden" aria-hidden="true" tabindex="-1">
                     <option value="">All Categories</option>
                 </select>
-
-                <div class="lang-toggle">
-                    <span id="lang-label">中文</span>
-                    <label class="switch">
-                        <input type="checkbox" id="lang-toggle">
-                        <span class="slider round"></span>
-                    </label>
-                </div>
             </div>
-        </div>
-        
-        <div id="category-chips" class="category-chips mobile-only">
-            <button class="chip active" data-category="">All</button>
         </div>
     </header>
 
-    <div class="container" id="software-list"></div>
+    <main>
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow">The index · 2026 edition</div>
+                    <h1 class="hero-title">Software<br><em>worth keeping.</em></h1>
+                    <p class="hero-sub">A hand-checked catalogue of tools for macOS, Windows, Linux and the web — with platforms, pricing, source links and the details that actually help you choose.</p>
+                </div>
 
-    <button id="back-to-top" title="Go to top">↑ Top</button>
+                <dl class="hero-stats">
+                    <div class="stat">
+                        <dt>Tools</dt>
+                        <dd id="stat-tools">0</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Categories</dt>
+                        <dd id="stat-categories">0</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Open source</dt>
+                        <dd id="stat-open">0</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
 
-    <div id="modal" class="modal">
-        <div class="modal-content">
-            <span class="close">&times;</span>
+        <div class="wrap">
+            <div class="filter-bar">
+                <span class="filter-label">Browse</span>
+                <div id="category-chips" class="chips" role="group" aria-label="Filter by category">
+                    <button class="chip active" data-category="" type="button">All</button>
+                </div>
+                <span class="result-count" id="result-count" aria-live="polite"></span>
+            </div>
+        </div>
+
+        <div class="wrap">
+            <div class="grid" id="software-list"></div>
+        </div>
+    </main>
+
+    <button id="back-to-top" title="Back to top" aria-label="Back to top">↑</button>
+
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content" tabindex="-1">
+            <button type="button" class="close" aria-label="Close">&times;</button>
             <div id="modal-body" class="modal-body"></div>
         </div>
     </div>
@@ -792,12 +1328,15 @@
         let softwareList = [];
         let categories = [];
         let currentLang = 'zh'; // 'zh' or 'en'
+        let lastFocusedElement = null;
+        let hasRenderedList = false;
 
         const data = {"software_list": [{"name": "IINA", "description": "面向 macOS 的现代化视频播放器", "description_en": "A modern video player for macOS", "website": "https://www.iina.io/", "platforms": ["macOS"], "category": "多媒体与音视频", "open_source": true, "free": true, "github": "iina/iina", "stars": 43870, "tags": ["播放器", "macOS", "开发工具"], "tags_en": ["Player", "macOS", "Development"], "highlights": ["免费且开源", "基于 mpv 内核，播放性能出色", "原生 macOS 设计，符合系统交互习惯"], "highlights_en": ["Free and open source", "Excellent playback performance based on mpv", "Native macOS design with system-standard interaction"], "logo": "https://raw.githubusercontent.com/iina/iina/master/iina/Assets.xcassets/AppIcon.appiconset/iina-icon-256.png"}, {"name": "Popcorn-Time", "description": "观看电影、电视剧等，汇聚海量内容", "description_en": "Watch movies and TV shows with a vast content library", "website": "https://popcorntime.app/", "platforms": ["Windows", "macOS", "Linux"], "category": "多媒体与音视频", "open_source": true, "free": true, "github": "popcorntime/popcorntime", "stars": 10500, "tags": ["播放器", "跨平台", "免费软件", "开源软件"], "tags_en": ["Player", "Cross-platform", "Freeware", "Open Source"], "highlights": ["跨平台", "美观界面", "海量内容库", "推荐功能", "离线观看", "支持字幕与多语言"], "highlights_en": ["Cross-platform", "Beautiful interface", "Massive content library", "Recommendations", "Offline viewing", "Subtitle and multilingual support"], "logo": "https://raw.githubusercontent.com/popcorntime/popcorntime/dev/crates/popcorntime-tauri/icons/release/128x128@2x.png"}, {"name": "mpv", "description": "自由、开源、跨平台的高性能命令行媒体播放器，支持几乎所有常见媒体格式和字幕类型，拥有高级视频输出与强大脚本扩展。", "description_en": "A free, open-source, cross-platform command-line media player. Supports most common media formats and subtitles, offers advanced video output and powerful scripting extensibility.", "website": "https://mpv.io/", "platforms": ["Windows", "macOS", "Linux"], "category": "多媒体与音视频", "open_source": true, "free": true, "github": "mpv-player/mpv", "stars": 34144, "tags": ["播放器", "跨平台", "开源软件", "命令行", "高级视频输出", "硬件解码"], "tags_en": ["Player", "Cross-platform", "Open Source", "Command-line", "Advanced Video Output", "Hardware Decoding"], "highlights": ["免费开源，内核纯净、性能极致", "几乎支持全部主流视频、音频与字幕格式", "高级 OpenGL/Vulkan/D3D11 视频渲染，支持色彩管理/HDR/插帧/高质量缩放等", "支持硬件解码、极低延迟、极佳画面", "超强脚本能力和 C API 可嵌入其它应用", "小巧精悍，跨三大桌面平台"], "highlights_en": ["Free and open source, lightweight and performant", "Supports virtually all common video, audio, and subtitle formats", "High quality OpenGL/Vulkan/D3D11 video rendering (color management, HDR, frame interpolation, scaling)", "Hardware decoding support, low latency, excellent picture quality", "Powerful scripting and embeddable C API", "Tiny and cross-platform (Windows, macOS, Linux)"], "logo": "https://mpv.io/images/mpv-logo-128-0baae5aa.png"}, {"name": "LocalSend", "description": "局域网内快速分享文件的跨平台工具", "description_en": "Cross-platform tool for quick file sharing within local network", "website": "https://localsend.org/", "platforms": ["Web", "Windows", "macOS", "Linux", "Android", "iOS"], "category": "文件管理与传输", "open_source": true, "free": true, "github": "localsend/localsend", "stars": 75328, "tags": ["文件传输", "跨平台", "免费软件", "开源软件"], "tags_en": ["File Transfer", "Cross-platform", "Freeware", "Open Source"], "highlights": ["去中心化，本地直连传输", "真正跨平台，覆盖桌面与移动设备", "免费且开源，隐私友好", "局域网传输，无需外部服务器"], "highlights_en": ["Decentralized, direct local transfer", "Truly cross-platform covering desktop and mobile", "Free and open source, privacy-friendly", "Local network transfer, no external servers"], "logo": "./images/localsend-logo-512.png"}, {"name": "Motrix", "description": "开源下载管理器，支持 HTTP、BT、磁力链接等多协议下载", "description_en": "Open source download manager supporting HTTP, BT, magnet links and more protocols", "website": "https://motrix.app/", "platforms": ["Windows", "macOS", "Linux"], "category": "文件管理与传输", "open_source": true, "free": true, "github": "agalwood/Motrix", "stars": 50867, "tags": ["下载管理器", "BT", "磁力链接", "跨平台", "开源软件"], "tags_en": ["Download Manager", "BT", "Magnet Links", "Cross-platform", "Open Source"], "highlights": ["支持多协议下载：HTTP、HTTPS、FTP、BT、磁力链接", "多线程下载，提升速度", "界面友好，支持拖拽和批量下载", "开源免费，无广告", "跨平台兼容"], "highlights_en": ["Multi-protocol support: HTTP, HTTPS, FTP, BT, magnet links", "Multi-threaded downloads for speed", "User-friendly interface with drag-and-drop and batch downloads", "Open source and ad-free", "Cross-platform compatibility"], "logo": "https://raw.githubusercontent.com/agalwood/Motrix/master/static/512x512.png"}, {"name": "Keka", "description": "文件压缩与解压缩工具", "description_en": "File compression and decompression tool", "website": "https://www.keka.io/", "platforms": ["macOS", "iOS"], "category": "文件管理与传输", "open_source": true, "free": true, "github": "aonez/Keka", "stars": 6406, "tags": ["文件管理", "压缩", "macOS", "iOS"], "tags_en": ["File Management", "Compression", "macOS", "iOS"], "highlights": ["界面极简，但功能强大", "注重隐私与本地数据安全", "专注压缩本身，不引入多余功能"], "highlights_en": ["Minimalist interface with powerful features", "Privacy-focused with local data security", "Focused on compression without bloat"], "logo": "./images/Keka-Square-512x512.png"}, {"name": "Transnomino", "description": "Mac 批量重命名工具", "description_en": "Batch file rename tool for Mac", "website": "https://www.transnomino.com/", "platforms": ["macOS"], "category": "文件管理与传输", "open_source": false, "free": true, "tags": ["文件管理", "macOS", "开发工具"], "tags_en": ["File Management", "macOS", "Development"], "highlights": ["简单文本替换", "高级正则表达式修改", "基于文件属性的文本插入"], "highlights_en": ["Simple text replacement", "Advanced regex modification", "Text insertion based on file attributes"], "logo": "./images/transnomino-icon.webp"}, {"name": "Sublime-Text", "description": "文本编辑器，支持代码高亮、智能补全", "description_en": "Text editor with syntax highlighting and smart auto-completion", "website": "https://www.sublimetext.com/", "platforms": ["Windows", "macOS", "Linux"], "category": "开发与编程", "open_source": false, "free": false, "price": "$99", "tags": ["开发工具", "文本编辑", "跨平台"], "tags_en": ["Development", "Text Editor", "Cross-platform"], "highlights": ["GPU 加速渲染", "支持 Apple Silicon 与 Linux ARM64", "标签多选功能", "智能上下文感知自动补全", "全新界面设计", "支持 TypeScript、JSX 和 TSX"], "highlights_en": ["GPU-accelerated rendering", "Apple Silicon and Linux ARM64 support", "Multiple selection with tabs", "Smart context-aware auto-completion", "New modern UI design", "TypeScript, JSX and TSX support"], "logo": "./images/sublime_text.png"}, {"name": "iTerm2", "description": "macOS 终端工具，支持多标签、多窗格", "description_en": "macOS terminal with multi-tab and split pane support", "website": "https://iterm2.com/", "platforms": ["macOS"], "category": "开发与编程", "open_source": true, "free": true, "github": "gnachman/iTerm2", "stars": 17000, "tags": ["开发工具", "终端", "macOS", "效率工具"], "tags_en": ["Development", "Terminal", "macOS", "Productivity"], "highlights": ["拆分窗格", "热键窗口", "内置搜索", "自动补全", "复制模式", "高度可自定义"], "highlights_en": ["Split panes", "Hotkey window", "Built-in search", "Auto-completion", "Copy mode", "Highly customizable"], "logo": "https://raw.githubusercontent.com/gnachman/iTerm2/master/images/AppIcon/release.png"}, {"name": "Alfred", "description": "macOS 效率神器，搜索、快捷键、文本扩展", "description_en": "macOS productivity app for search, shortcuts, and text expansion", "website": "https://www.alfredapp.com/", "platforms": ["macOS"], "category": "办公与生产力", "open_source": false, "free": false, "cost": "freemium", "price": "£34", "tags": ["效率工具", "macOS"], "tags_en": ["Productivity", "macOS"], "highlights": ["搜索和浏览", "少打字，多操作", "功能扩展与自动化", "控制音乐", "高度可自定义，提高效率"], "highlights_en": ["Search and browse", "Type less, say more", "Extend and automate", "Control your music", "Highly customizable for efficiency"], "logo": "./images/alfred-logo4@2x.png"}, {"name": "Utools", "description": "AI 助力超级助手，插件化工具平台", "description_en": "AI-powered universal tool platform with plugins", "website": "https://www.u-tools.cn", "platforms": ["Windows", "macOS", "Linux"], "category": "办公与生产力", "open_source": false, "free": false, "cost": "freemium", "tags": ["效率工具", "跨平台", "人工智能"], "tags_en": ["Productivity", "Cross-platform", "AI"], "highlights": ["超级搜索框", "超级右键", "插件应用即装即用", "海量插件应用，持续进化"], "highlights_en": ["Universal search bar", "Powerful right-click menu", "Plugin-based apps", "Extensive plugin ecosystem"], "logo": "./images/utools-logo.png"}, {"name": "RustDesk", "description": "开源远程桌面软件，支持自建服务器，隐私保护", "description_en": "Open source remote desktop software with self-hosted server, privacy-focused", "website": "https://rustdesk.com/", "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"], "category": "远程协作与通讯", "open_source": true, "free": true, "github": "rustdesk/rustdesk", "stars": 107861, "tags": ["远程桌面", "跨平台", "开源软件", "隐私", "自建服务器"], "tags_en": ["Remote Desktop", "Cross-platform", "Open Source", "Privacy", "Self-hosted"], "highlights": ["自建服务器，无需第三方", "端到端加密，确保隐私", "无需配置，开箱即用", "支持文件传输和聊天", "跨平台兼容"], "highlights_en": ["Self-hosted server, no third-party dependency", "End-to-end encryption for privacy", "No configuration required, works out of box", "File transfer and chat support", "Cross-platform compatibility"], "logo": "https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/logo.svg"}, {"name": "OBS", "description": "免费开源的视频录制和直播软件", "description_en": "Free open source video recording and streaming software", "website": "https://obsproject.com/", "platforms": ["Windows", "macOS", "Linux"], "category": "多媒体与音视频", "open_source": true, "free": true, "github": "obsproject/obs-studio", "stars": 70485, "tags": ["音视频处理", "直播", "跨平台", "开发工具"], "tags_en": ["Media Processing", "Streaming", "Cross-platform", "Development"], "highlights": ["高性能实时视频/音频捕获和混合", "无限数量的场景切换", "直观的音频混音器", "功能强大且易于使用的配置选项", "模块化 Dock 界面"], "highlights_en": ["High-performance real-time video/audio capture and mixing", "Unlimited scene switching", "Intuitive audio mixer", "Powerful yet easy-to-use configuration", "Modular dock interface"], "logo": "./images/obs_new_icon_small-r.png"}, {"name": "QuickRecorder", "description": "轻量化高性能 macOS 屏幕录制工具", "description_en": "Lightweight high-performance macOS screen recorder", "website": "https://lihaoyun6.github.io/quickrecorder/", "platforms": ["macOS"], "category": "多媒体与音视频", "open_source": true, "free": true, "github": "lihaoyun6/QuickRecorder", "stars": 7970, "tags": ["音视频处理", "macOS"], "tags_en": ["Media Processing", "macOS"], "highlights": ["支持录制屏幕、窗口、应用和移动设备", "无驱动音频回录、鼠标高亮、屏幕放大镜", "完整支持 macOS 14 \"演讲者前置\"", "支持 HEVC with Alpha 视频格式", "软件体积小于 10MB"], "highlights_en": ["Screen, window, app and mobile device recording", "Audio capture, mouse highlight, screen magnifier", "Full macOS 14 Speaker前置 support", "HEVC with Alpha video format support", "Under 10MB in size"], "logo": "https://raw.githubusercontent.com/lihaoyun6/QuickRecorder/main/QuickRecorder/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png"}, {"name": "Audacity", "description": "免费开源的音频编辑器，支持录音、编辑和混音", "description_en": "Free, open source, cross-platform audio editor for recording and editing", "website": "https://www.audacityteam.org/", "platforms": ["Windows", "macOS", "Linux"], "category": "多媒体与音视频", "open_source": true, "free": true, "github": "audacity/audacity", "stars": 16514, "tags": ["音频编辑", "录音", "跨平台", "开源软件", "混音"], "tags_en": ["Audio Editing", "Recording", "Cross-platform", "Open Source", "Mixing"], "highlights": ["多轨音频编辑和录音", "支持多种音频格式导入导出", "丰富的效果和插件支持", "频谱分析和音频可视化", "免费开源，跨平台"], "highlights_en": ["Multi-track audio editing and recording", "Import/export multiple audio formats", "Rich effects and plugin support", "Spectrogram view and audio analysis", "Free and open source, cross-platform"], "logo": "https://raw.githubusercontent.com/audacity/audacity/master/images/AudacityLogo.png"}, {"name": "Modern-CSV", "description": "直观的 CSV 编辑器/查看器", "description_en": "Intuitive CSV editor and viewer", "website": "https://www.moderncsv.com/", "platforms": ["Windows", "macOS", "Linux"], "category": "办公与生产力", "open_source": false, "free": true, "cost": "freemium", "price": "$39", "tags": ["数据分析", "CSV编辑", "跨平台"], "tags_en": ["Data Analysis", "CSV Editor", "Cross-platform"], "highlights": ["轻松编辑 CSV 文件", "查找和排列 CSV 数据", "跨平台一致性", "隐私保证", "快速查看大型 CSV 文件", "完全可定制的 CSV 编辑器"], "highlights_en": ["Easy CSV file editing", "Find and arrange CSV data", "Cross-platform consistency", "Privacy guaranteed", "Fast viewing of large CSV files", "Fully customizable CSV editor"], "logo": "./images/moderncsv-logo.png"}, {"name": "Typora", "description": "简洁的 Markdown 编辑器和阅读器", "description_en": "Clean Markdown editor and reader with live preview", "website": "https://typoraio.cn/", "platforms": ["Windows", "macOS", "Linux"], "category": "开发与编程", "open_source": false, "free": false, "price": "$14.99", "tags": ["Markdown", "跨平台"], "tags_en": ["Markdown", "Cross-platform"], "highlights": ["可读可写，支持实时预览", "简单而功能强大", "高可及性", "支持自定义主题"], "highlights_en": ["Read and write with live preview", "Simple yet powerful", "Highly accessible", "Custom theme support"], "logo": "./images/typora_icon_256x256.png"}, {"name": "Joplin", "description": "开源笔记应用，支持 Markdown，跨平台同步，隐私聚焦", "description_en": "Open source note-taking app with Markdown support, cross-platform sync, privacy-focused", "website": "https://joplinapp.org/", "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"], "category": "笔记、知识与写作管理", "open_source": true, "free": true, "github": "laurent22/joplin", "stars": 53533, "tags": ["Markdown", "笔记", "跨平台", "开源软件", "同步", "隐私"], "tags_en": ["Markdown", "Note-taking", "Cross-platform", "Open Source", "Sync", "Privacy"], "highlights": ["支持多媒体笔记、数学表达式和图表", "跨平台同步，支持 E2EE 加密", "Web Clipper 扩展，保存网页为笔记", "插件和主题自定义", "终端应用可用", "开源，确保数据所有权"], "highlights_en": ["Multimedia notes, math expressions, and diagrams", "Cross-platform sync with E2EE encryption", "Web clipper extension for saving web pages", "Customizable with plugins and themes", "Terminal app available", "Open source, ensuring data ownership"], "logo": "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/LinuxIcons/256x256.png"}, {"name": "Logseq", "description": "隐私优先的开源知识库，支持 Markdown 和双向链接", "description_en": "Privacy-first, open-source knowledge base with Markdown and bi-directional links", "website": "https://logseq.com/", "platforms": ["Web", "Windows", "macOS", "Linux", "Android", "iOS"], "category": "笔记、知识与写作管理", "open_source": true, "free": true, "github": "logseq/logseq", "stars": 41148, "tags": ["Markdown", "知识管理", "笔记", "开源软件", "隐私", "双向链接"], "tags_en": ["Markdown", "Knowledge Management", "Note-taking", "Open Source", "Privacy", "Bi-directional Links"], "highlights": ["本地优先，隐私保护", "支持 Markdown 和双向链接", "强大的查询和搜索功能", "插件扩展和主题自定义", "跨平台支持，包括 Web 版本", "开源，确保数据所有权"], "highlights_en": ["Local-first, privacy-focused", "Markdown and bi-directional linking support", "Powerful query and search capabilities", "Plugin extensibility and custom themes", "Cross-platform including web version", "Open source, ensuring data ownership"], "logo": "https://raw.githubusercontent.com/logseq/logseq/master/icons/icon-256.webp"}, {"name": "MarkText", "description": "简单优雅的开源 Markdown 编辑器，支持实时预览", "description_en": "Simple and elegant open-source Markdown editor with real-time preview", "website": "https://www.marktext.me/", "platforms": ["Windows", "macOS", "Linux"], "category": "笔记、知识与写作管理", "open_source": true, "free": true, "github": "marktext/marktext", "stars": 53996, "tags": ["Markdown", "编辑器", "实时预览"], "tags_en": ["Markdown", "Editor", "Real-time Preview"], "highlights": ["实时预览和干净界面", "支持 CommonMark、GFM 和 Pandoc", "数学表达式、front matter 和表情符号", "输出 HTML 和 PDF 文件", "多种主题和编辑模式", "粘贴图片直接从剪贴板"], "highlights_en": ["Realtime preview and clean interface", "Support CommonMark, GFM and Pandoc", "Math expressions, front matter and emojis", "Output HTML and PDF files", "Various themes and editing modes", "Paste images directly from clipboard"], "logo": "https://raw.githubusercontent.com/marktext/marktext/develop/resources/icons/256x256/marktext.png"}, {"name": "Ice", "description": "macOS 菜单栏管理工具", "description_en": "macOS menu bar management tool", "website": "https://icemenubar.app/", "platforms": ["macOS"], "category": "系统工具与优化", "open_source": true, "free": true, "github": "jordanbaird/Ice", "stars": 26078, "tags": ["系统工具", "macOS"], "tags_en": ["System Tools", "macOS"], "highlights": ["在菜单栏下方显示隐藏的菜单栏项", "拖放界面排列菜单栏项", "自定义菜单栏外观", "菜单栏项搜索", "自定义菜单栏项间距"], "highlights_en": ["Show hidden menu bar items below the bar", "Drag-and-drop menu bar arrangement", "Customizable menu bar appearance", "Menu bar item search", "Customizable menu bar item spacing"], "logo": "https://raw.githubusercontent.com/jordanbaird/Ice/main/Ice/Assets.xcassets/AppIcon.appiconset/icon_256x256.png"}, {"name": "Stats", "description": "菜单栏中的 macOS 系统监视器", "description_en": "macOS system monitor in menu bar", "website": "https://mac-stats.com/", "platforms": ["macOS"], "category": "系统工具与优化", "open_source": true, "free": true, "github": "exelban/stats", "stars": 36556, "tags": ["系统工具", "macOS"], "tags_en": ["System Tools", "macOS"], "highlights": ["CPU 使用率", "GPU 使用率", "内存使用", "磁盘使用", "网络使用", "电池电量", "传感器信息"], "highlights_en": ["CPU usage", "GPU usage", "Memory usage", "Disk usage", "Network usage", "Battery level", "Sensor information"], "logo": "https://raw.githubusercontent.com/exelban/stats/master/Stats/Supporting%20Files/Assets.xcassets/AppIcon.appiconset/icon_256x256.png"}, {"name": "DynamicLake-Pro", "description": "macOS 刘海美化与功能增强工具", "description_en": "macOS notch beautification and enhancement tool", "website": "https://www.dynamiclake.com/", "platforms": ["macOS"], "category": "系统工具与优化", "open_source": false, "free": false, "cost": "freemium", "price": "$15.99", "tags": ["设计工具", "macOS"], "tags_en": ["Design Tools", "macOS"], "highlights": ["miniLake「迷你湖」，以紧凑形式展示关键信息", "通过细节级改动，显著提升整体使用体验"], "highlights_en": ["miniLake - compact key information display", "Significant UX improvement through detailed changes"], "logo": "./images/DynamicLakePro-ico.png"}, {"name": "ImageOptim", "description": "图片无损压缩工具", "description_en": "Lossless image compression tool", "website": "https://imageoptim.com/mac", "platforms": ["macOS"], "category": "设计与图像处理", "open_source": true, "free": true, "github": "ImageOptim/ImageOptim", "stars": 9733, "tags": ["图像处理", "macOS"], "tags_en": ["Image Processing", "macOS"], "highlights": ["减小图片文件大小", "移除不可见垃圾", "完全免费且开源"], "highlights_en": ["Reduce image file size", "Remove invisible junk", "Completely free and open source"], "logo": "./images/imageoptim-icon@2x.png"}, {"name": "Snippai", "description": "AI 加持的智能截图工具", "description_en": "AI-powered smart screenshot tool", "website": "https://www.snippai.de/", "platforms": ["Windows", "macOS", "Linux"], "category": "设计与图像处理", "open_source": true, "free": true, "github": "xyTom/snippai", "stars": 1474, "tags": ["截图工具", "跨平台", "人工智能", "免费软件", "开源软件"], "tags_en": ["Screenshot Tool", "Cross-platform", "AI", "Freeware", "Open Source"], "highlights": ["公式识别", "文字提取", "表格转换", "图像分析", "问题求解", "代码理解", "色彩提取", "语言翻译"], "highlights_en": ["Formula recognition", "Text extraction", "Table conversion", "Image analysis", "Problem solving", "Code understanding", "Color extraction", "Language translation"], "logo": "https://raw.githubusercontent.com/xyTom/snippai/develop/src/renderer/assets/logo.png"}, {"name": "Chrome", "description": "Google 浏览器，专为您而打造", "description_en": "Google Chrome - The browser built for you", "website": "https://www.google.com/chrome", "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"], "category": "网络工具与浏览器", "open_source": false, "free": true, "tags": ["浏览器", "跨平台", "免费软件"], "tags_en": ["Browser", "Cross-platform", "Freeware"], "highlights": ["随心定制，个性体验随时享", "确保您能安全浏览网页", "线上处理事务的快捷方式"], "highlights_en": ["Customize for a personalized experience", "Safe and secure web browsing", "Fast way to get things done online"], "logo": "./images/chrome-logo-m100.svg"}, {"name": "Zen Browser", "description": "基于 Firefox 的浏览器，专注于生产力和隐私保护", "description_en": "A Firefox-based browser focused on productivity and privacy", "website": "https://zen-browser.app/", "platforms": ["Windows", "macOS", "Linux"], "category": "网络工具与浏览器", "open_source": true, "free": true, "github": "zen-browser/desktop", "stars": 40224, "tags": ["浏览器", "生产力工具", "隐私保护", "开源软件", "跨平台"], "tags_en": ["Browser", "Productivity", "Privacy", "Open Source", "Cross-platform"], "highlights": ["工作区管理，保持项目分离", "紧凑模式，提供更多屏幕空间", "快速切换常用标签页", "分屏视图，方便比较内容", "注重隐私和用户体验"], "highlights_en": ["Workspaces to organize tabs and projects", "Compact mode for more screen real estate", "Quick switching between frequently used tabs", "Split view for side-by-side browsing", "Privacy-focused with beautiful design"], "logo": "./images/zen-browser-logo.svg"}, {"name": "BongoCat", "description": "跨平台桌宠，为桌面增添乐趣", "description_en": "Cross-platform desktop pet for fun", "website": "https://github.com/ayangweb/BongoCat", "platforms": ["Windows", "macOS", "Linux"], "category": "娱乐与趣味", "open_source": true, "free": true, "github": "ayangweb/BongoCat", "stars": 18576, "tags": ["趣味工具", "跨平台", "开源软件"], "tags_en": ["Fun Tools", "Cross-platform", "Open Source"], "highlights": ["适配 macOS、Windows 和 Linux", "根据键盘或鼠标操作同步移动", "完全开源，绝不收集用户数据", "支持离线运行"], "highlights_en": ["macOS, Windows and Linux(x11) support", "Syncs with keyboard/mouse actions", "Completely open source, no data collection", "Works offline"], "logo": "https://raw.githubusercontent.com/ayangweb/BongoCat/master/public/logo.png"}, {"name": "RunCat365", "description": "Windows 任务栏上的跑步猫动画，显示 CPU 使用率", "description_en": "Running cat animation on Windows taskbar showing CPU usage", "website": "https://kyome22.github.io/RunCat365/", "platforms": ["Windows"], "category": "娱乐与趣味", "open_source": true, "free": true, "github": "Kyome22/RunCat365", "stars": 9870, "tags": ["趣味工具", "Windows"], "tags_en": ["Fun Tools", "Windows"], "highlights": ["可爱动画", "直观显示 CPU 使用率"], "highlights_en": ["Cute animation", "Visual CPU usage indicator"], "logo": "https://raw.githubusercontent.com/Kyome22/RunCat365/main/WapForStore/PackageIcon.png"}, {"name": "File-Converter", "description": "简单易用的文件转换和压缩工具，通过 Windows 资源管理器右键菜单使用", "description_en": "Simple file converter and compressor, accessible via Windows Explorer context menu", "website": "https://file-converter.io/", "platforms": ["Windows"], "category": "文件管理与传输", "open_source": true, "free": true, "github": "Tichau/FileConverter", "stars": 13647, "tags": ["文件管理", "Windows", "开源软件", "免费软件"], "tags_en": ["File Management", "Windows", "Open Source", "Freeware"], "highlights": ["简单易用，只需点击两下", "开源免费，无广告，不收集数据", "支持多种文件格式转换", "支持视频、音频、图片、文档转换", "可自定义转换预设", "支持 11 种语言"], "highlights_en": ["Simple and easy to use, just two clicks", "Open source, free, no ads, no data collection", "Supports multiple file format conversions", "Video, audio, image, and document conversion", "Customizable conversion presets", "Available in 11 languages"], "logo": "https://raw.githubusercontent.com/Tichau/FileConverter/integration/Resources/Icons/ApplicationIcon.svg"}, {"name": "Better Shot", "description": "macOS 免费开源截图工具，集捕获、编辑、标注、OCR 与快速导出于一体，注重隐私与性能", "description_en": "Free and open-source macOS screenshot tool. Capture, edit, annotate, OCR, and export fast with privacy-first, native performance.", "website": "https://bettershot.site/", "platforms": ["macOS"], "category": "设计与图像处理", "open_source": true, "free": true, "github": "KartikLabhshetwar/better-shot", "stars": 1456, "tags": ["截图工具", "macOS", "开源软件", "免费软件"], "tags_en": ["Screenshot Tool", "macOS", "Open Source", "Freeware"], "highlights": ["区域/窗口/全屏三种捕获模式，支持全局快捷键", "内置强大编辑器：背景、渐变、模糊、阴影、圆角", "标注工具：形状、箭头、文本、编号标签", "离线 OCR 文本识别", "隐私优先：全部本地处理，不上传不收集数据", "原生性能：Rust + Tauri，资源占用低", "快速导出到目录或剪贴板"], "highlights_en": ["Region/Window/Fullscreen capture with global shortcuts", "Powerful editor: backgrounds, gradients, blur, shadows, border radius", "Annotation tools: shapes, arrows, text, numbered labels", "Offline OCR with bundled Tesseract.js language data", "Privacy-first: all local, no uploads, no data collection", "Native performance: Rust + Tauri, minimal resource usage", "Fast export to directory or clipboard"], "logo": "https://raw.githubusercontent.com/KartikLabhshetwar/better-shot/main/src-tauri/icons/icon.png"}, {"name": "ShareX", "description": "一款免费开源的屏幕截图和文件分享工具", "description_en": "ShareX is a free and open-source screen capture and file sharing tool", "website": "https://getsharex.com/", "platforms": ["Windows"], "category": "设计与图像处理", "open_source": true, "free": true, "github": "ShareX/ShareX", "stars": 35675, "tags": ["截图工具", "Windows", "开源软件", "免费软件"], "tags_en": ["Screenshot", "Windows", "OpenSource", "Free"], "highlights": ["屏幕截图和录制", "文件上传到多个目的地", "OCR 文本识别", "GIF 录制"], "highlights_en": ["Screen capture and recording", "File upload to multiple destinations", "OCR text recognition", "GIF recording"], "logo": "./images/ShareX_Logo.png"}, {"name": "FlameShot", "description": "强大而简单的开源截图软件", "description_en": "Powerful yet simple to use screenshot software", "website": "https://flameshot.org/", "platforms": ["Linux", "Windows", "macOS"], "category": "设计与图像处理", "open_source": true, "free": true, "github": "flameshot-org/flameshot", "stars": 29337, "tags": ["截图工具", "Linux", "Windows", "macOS", "开源软件", "免费软件"], "tags_en": ["Screenshot", "Linux", "Windows", "macOS", "OpenSource", "Free"], "highlights": ["可自定义界面", "应用内截图编辑", "DBus 接口", "上传到 Imgur"], "highlights_en": ["Customizable appearance", "In-app screenshot editing", "DBus interface", "Upload to Imgur"], "logo": "https://raw.githubusercontent.com/flameshot-org/flameshot/master/data/img/app/flameshot.svg"}, {"name": "Calibre", "description": "一款强大的电子书管理和转换工具", "description_en": "The official source code repository for the calibre ebook manager", "website": "https://calibre-ebook.com/", "platforms": ["Windows", "macOS", "Linux"], "category": "文件管理与传输", "open_source": true, "free": true, "github": "kovidgoyal/calibre", "stars": 24157, "tags": ["电子书", "Windows", "macOS", "Linux", "开源软件", "免费软件"], "tags_en": ["E-book", "Windows", "macOS", "Linux", "OpenSource", "Free"], "highlights": ["电子书管理", "格式转换", "阅读器", "库管理"], "highlights_en": ["E-book management", "Format conversion", "Reader", "Library management"], "logo": "https://raw.githubusercontent.com/kovidgoyal/calibre/master/icons/calibre.png"}, {"name": "Launchy", "description": "macOS Launchpad 开源替代品，提供全屏和浮动模式", "description_en": "Open-source Launchpad alternative for macOS with fullscreen and floaty modes", "website": "https://launchy.space/", "platforms": ["macOS"], "category": "系统工具与优化", "open_source": true, "free": true, "github": "Punshnut/macos-launchy", "stars": 90, "tags": ["启动器", "macOS", "开源软件", "免费软件"], "tags_en": ["Launcher", "macOS", "Open Source", "Freeware"], "highlights": ["全屏模式复现经典Launchpad体验", "浮动模式作为HUD快速切换", "双语智能搜索和键盘控制", "右键菜单支持重命名、隐藏和文件夹管理", "支持热角和全局快捷键"], "highlights_en": ["Fullscreen mode mirrors classic Launchpad experience", "Floaty mode serves as HUD for quick toggles", "Bilingual smart search with keyboard controls", "Right-click menus for renaming, hiding, and folder management", "Hot corners and global shortcuts support"], "logo": "./images/launchy-logo.png"}, {"name": "Mac Mouse Fix", "description": "让第三方鼠标拥有Apple Trackpad的所有功能，包括手势、平滑滚动等", "description_en": "Make Your $10 Mouse Better Than an Apple Trackpad!", "website": "https://macmousefix.com/", "platforms": ["macOS"], "category": "系统工具与优化", "open_source": true, "free": false, "price": "$2.99", "github": "noah-nuebling/mac-mouse-fix", "stars": 9230, "tags": ["鼠标增强", "系统工具", "macOS", "开源软件"], "tags_en": ["Mouse Enhancement", "System Tools", "macOS", "Open Source"], "highlights": ["Trackpad手势支持，包括Mission Control、App Exposé等", "平滑滚动算法，让滚动如丝般顺滑", "360°精确滚动和智能缩放", "自定义鼠标按钮动作和键盘快捷键", "开源免费试用30天"], "highlights_en": ["Trackpad gestures including Mission Control, App Exposé", "Smooth scrolling algorithm for buttery smooth experience", "360° precise scrolling and smart zoom", "Customizable mouse button actions and keyboard shortcuts", "Open source with 30-day free trial"], "logo": "./images/mac-mouse-fix-logo.png"}, {"name": "Ulauncher", "description": "功能丰富的 Linux 应用程序启动器", "description_en": "Feature rich application Launcher for Linux", "website": "https://ulauncher.io/", "platforms": ["Linux"], "category": "系统工具与优化", "open_source": true, "free": true, "github": "Ulauncher/Ulauncher", "stars": 4367, "tags": ["启动器", "Linux", "开源软件", "免费软件"], "tags_en": ["Launcher", "Linux", "OpenSource", "Free"], "highlights": ["模糊搜索", "自定义主题", "快捷方式和扩展", "快速目录浏览"], "highlights_en": ["Fuzzy search", "Custom color themes", "Shortcuts & extensions", "Fast directory browser"], "logo": "https://raw.githubusercontent.com/Ulauncher/Ulauncher/main/data/icons/system/apps/ulauncher.svg"}, {"name": "KOReader", "description": "开源电子书阅读器，支持多种格式，专注阅读体验", "description_en": "An open source ebook reader with support for many formats, focused on reading experience", "website": "https://koreader.rocks/", "platforms": ["Android", "iOS", "Linux", "macOS", "Windows"], "category": "文件管理与传输", "open_source": true, "free": true, "cost": "free", "github": "koreader/koreader", "stars": 25488, "tags": ["电子书", "阅读器", "开源软件", "跨平台"], "tags_en": ["Ebook", "Reader", "Open Source", "Cross-platform"], "highlights": ["支持多种电子书格式", "开源免费", "跨平台兼容", "专注阅读体验"], "highlights_en": ["Supports many ebook formats", "Free and open source", "Cross-platform compatibility", "Focused on reading experience"], "logo": "https://raw.githubusercontent.com/koreader/koreader/master/resources/koreader.svg"}, {"name": "Neovim", "description": "超可扩展的基于Vim的文本编辑器", "description_en": "hyperextensible Vim-based text editor", "website": "https://neovim.io/", "platforms": ["Windows", "macOS", "Linux"], "category": "开发与编程", "open_source": true, "free": true, "cost": "free", "github": "neovim/neovim", "stars": 96665, "tags": ["文本编辑器", "Vim", "开源软件", "跨平台", "开发工具"], "tags_en": ["Text Editor", "Vim", "Open Source", "Cross-platform", "Development"], "highlights": ["超可扩展", "内置LSP客户端", "兼容Vim", "现代化终端特性", "Lua插件支持"], "highlights_en": ["Hyperextensible", "Built-in LSP client", "Vim-compatible", "Modern terminal features", "Lua plugin support"], "logo": "./images/neovim-logo.png"}, {"name": "CodeEdit", "description": "原生macOS代码编辑器，轻量级、高性能、开源免费", "description_en": "A native code editor for macOS, lightweight, high-performance, open source and free", "website": "https://www.codeedit.app/", "platforms": ["macOS"], "category": "开发与编程", "open_source": true, "free": true, "cost": "free", "github": "CodeEditApp/CodeEdit", "stars": 22677, "tags": ["代码编辑器", "macOS", "原生应用", "开源软件", "Swift"], "tags_en": ["Code Editor", "macOS", "Native App", "Open Source", "Swift"], "highlights": ["原生macOS架构", "高性能", "社区驱动", "可扩展", "熟悉的界面"], "highlights_en": ["Native macOS architecture", "High performance", "Community-driven", "Extensible", "Familiar interface"], "logo": "./images/codeedit-logo.png"}, {"name": "Zettlr", "description": "专为学术写作设计的免费开源Markdown编辑器", "description_en": "A free and open-source Markdown editor designed for academic writing", "website": "https://www.zettlr.com/", "platforms": ["Windows", "macOS", "Linux"], "category": "笔记、知识与写作管理", "open_source": true, "free": true, "cost": "free", "github": "Zettlr/Zettlr", "stars": 12543, "tags": ["Markdown", "学术写作", "Zettelkasten", "开源软件", "跨平台"], "tags_en": ["Markdown", "Academic Writing", "Zettelkasten", "Open Source", "Cross-platform"], "highlights": ["引用管理", "Zettelkasten支持", "多种导出格式", "隐私优先", "分屏视图"], "highlights_en": ["Citation management", "Zettelkasten support", "Multiple export formats", "Privacy-first", "Split-view"], "logo": "./images/zettlr.png"}, {"name": "Marp", "description": "使用Markdown创建美丽幻灯片演示的生态系统", "description_en": "Markdown Presentation Ecosystem for creating beautiful slide decks", "website": "https://marp.app/", "platforms": ["Windows", "macOS", "Linux"], "category": "笔记、知识与写作管理", "open_source": true, "free": true, "cost": "free", "github": "marp-team/marp", "stars": 10453, "tags": ["Markdown", "演示", "幻灯片", "开源软件", "跨平台"], "tags_en": ["Markdown", "Presentation", "Slides", "Open Source", "Cross-platform"], "highlights": ["基于CommonMark", "内置主题", "导出HTML/PDF/PPT", "指令和扩展语法", "插件架构"], "highlights_en": ["Based on CommonMark", "Built-in themes", "Export to HTML/PDF/PPT", "Directives and extended syntax", "Pluggable architecture"], "logo": "https://raw.githubusercontent.com/marp-team/marp/main/website/public/favicon.png"}, {"name": "Darktable", "description": "开源摄影工作流应用程序和RAW开发者，虚拟灯箱和暗房", "description_en": "Open source photography workflow application and raw developer, virtual lighttable and darkroom", "website": "https://www.darktable.org/", "platforms": ["Windows", "macOS", "Linux"], "category": "设计与图像处理", "open_source": true, "free": true, "cost": "free", "github": "darktable-org/darktable", "stars": 12045, "tags": ["摄影", "RAW处理", "图像编辑", "开源软件", "跨平台"], "tags_en": ["Photography", "RAW Processing", "Image Editing", "Open Source", "Cross-platform"], "highlights": ["非破坏性编辑", "专业色彩管理", "GPU加速", "数据库管理", "社区驱动"], "highlights_en": ["Non-destructive editing", "Professional color management", "GPU acceleration", "Database management", "Community-driven"], "logo": "./images/darktable-logo.png"}, {"name": "Cherry Studio", "description": "支持多模型的AI桌面客户端，集成300+AI助手，支持自主编码和智能自动化", "description_en": "AI desktop client supporting multiple models, with 300+ AI assistants, autonomous coding, and intelligent automation", "website": "https://www.cherry-ai.com/", "platforms": ["Windows", "macOS", "Linux"], "category": "人工智能与机器学习", "open_source": true, "free": true, "cost": "free", "github": "CherryHQ/cherry-studio", "stars": 40001, "tags": ["AI助手", "多模型", "桌面客户端", "开源软件", "跨平台"], "tags_en": ["AI Assistant", "Multi-model", "Desktop Client", "Open Source", "Cross-platform"], "highlights": ["支持50+LLM提供商", "300+预配置助手", "多模型同时对话", "文档处理", "知识库管理"], "highlights_en": ["Supports 50+ LLM providers", "300+ pre-configured assistants", "Multi-model conversations", "Document processing", "Knowledge base management"], "logo": "./images/cherry-studio-logo.png"}, {"name": "Chatbox", "description": "强大的AI客户端，支持多种AI模型和API，兼容众多前沿AI模型", "description_en": "Powerful AI client compatible with many cutting-edge AI models and APIs", "website": "https://chatboxai.app/", "platforms": ["Windows", "macOS", "Linux", "Android", "iOS", "Web"], "category": "人工智能与机器学习", "open_source": true, "free": true, "cost": "free", "github": "chatboxai/chatbox", "stars": 38560, "tags": ["AI客户端", "多模型", "聊天助手", "开源软件", "跨平台"], "tags_en": ["AI Client", "Multi-model", "Chat Assistant", "Open Source", "Cross-platform"], "highlights": ["支持文档和图像聊天", "代码生成和预览", "实时网络搜索", "数据可视化", "多平台支持"], "highlights_en": ["Chat with documents & images", "Code generation & preview", "Real-time web search", "Data visualization", "Multi-platform support"], "logo": "./images/chatbox-logo.png"}, {"name": "Karing", "description": "简单强大的代理工具，支持Clash/Sing-box路由规则", "description_en": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box", "website": "https://karing.app/", "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"], "category": "网络工具与浏览器", "open_source": true, "free": true, "cost": "free", "github": "KaringX/karing", "stars": 9772, "tags": ["代理工具", "网络工具", "跨平台", "开源软件", "路由规则"], "tags_en": ["Proxy Utility", "Network Tool", "Cross-platform", "Open Source", "Routing Rules"], "highlights": ["支持Clash/Sing-box", "多订阅源管理", "自定义路由规则", "跨设备同步", "Flutter开发"], "highlights_en": ["Supports Clash/Sing-box", "Multi-subscription management", "Custom routing rules", "Cross-device sync", "Flutter-based"], "logo": "./images/karing-logo.png"}, {"name": "Clash Verge Rev", "description": "基于Tauri的现代GUI客户端，为Windows、macOS和Linux提供定制代理体验", "description_en": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience", "website": "https://www.clashverge.dev/", "platforms": ["Windows", "macOS", "Linux"], "category": "网络工具与浏览器", "open_source": true, "free": true, "cost": "free", "github": "clash-verge-rev/clash-verge-rev", "stars": 97938, "tags": ["代理工具", "Clash", "GUI客户端", "开源软件", "跨平台"], "tags_en": ["Proxy Tool", "Clash", "GUI Client", "Open Source", "Cross-platform"], "highlights": ["支持Clash/Mihomo", "现代GUI界面", "Tauri框架", "多平台支持", "定制代理体验"], "highlights_en": ["Supports Clash/Mihomo", "Modern GUI interface", "Tauri framework", "Multi-platform support", "Tailored proxy experience"], "logo": "./images/clash-verge-rev-logo.png"}, {"name": "HandBrake", "description": "开源视频转码器，将视频从几乎任何格式转换为现代编解码器", "description_en": "Open source video transcoder, convert video from nearly any format to modern codecs", "website": "https://handbrake.fr/", "platforms": ["Windows", "macOS", "Linux"], "category": "多媒体与音视频", "open_source": true, "free": true, "cost": "free", "github": "HandBrake/HandBrake", "stars": 22421, "tags": ["视频转码", "编解码器", "开源软件", "跨平台", "媒体处理"], "tags_en": ["Video Transcoding", "Codec", "Open Source", "Cross-platform", "Media Processing"], "highlights": ["支持多种输入格式", "现代编解码器输出", "免费开源", "多平台支持", "社区驱动"], "highlights_en": ["Supports multiple input formats", "Modern codec output", "Free and open source", "Multi-platform support", "Community-driven"], "logo": "./images/handbrake-logo.png"}, {"name": "VidBee", "description": "开源视频下载器，支持YouTube、TikTok等1000+平台的高质量视频下载", "description_en": "Open source video downloader supporting YouTube, TikTok and 1000+ platforms with high-quality downloads", "website": "https://vidbee.org/", "platforms": ["Windows", "macOS", "Linux"], "category": "多媒体与音视频", "open_source": true, "free": true, "github": "nexmoe/VidBee", "stars": 6534, "tags": ["视频下载", "下载器", "跨平台", "开源软件", "免费软件"], "tags_en": ["Video Download", "Downloader", "Cross-platform", "Open Source", "Freeware"], "highlights": ["支持1000+视频平台", "高清4K/8K视频下载", "批量队列和RSS自动下载", "字幕提取和多语言支持", "现代化界面设计"], "highlights_en": ["Supports 1000+ video platforms", "HD 4K/8K video downloads", "Batch queues and RSS auto-download", "Subtitle extraction and multilingual support", "Modern interface design"], "logo": "./images/vidbee-logo.svg"}, {"name": "Clash Nyanpasu", "description": "基于Tauri的Clash GUI，支持多种代理协议和核心", "description_en": "An opinionated Clash GUI based on Tauri, supporting multiple proxy protocols and cores", "website": "https://nyanpasu.elaina.moe/", "platforms": ["Windows", "macOS", "Linux"], "category": "网络工具与浏览器", "open_source": true, "free": true, "cost": "free", "github": "libnyanpasu/clash-nyanpasu", "stars": 12789, "tags": ["代理工具", "Clash", "GUI客户端", "开源软件", "跨平台"], "tags_en": ["Proxy Tool", "Clash", "GUI Client", "Open Source", "Cross-platform"], "highlights": ["支持多种代理协议", "基于Tauri构建", "订阅管理", "路由规则", "系统托盘"], "highlights_en": ["Supports multiple proxy protocols", "Tauri-based", "Subscription management", "Routing rules", "System tray"], "logo": "./images/clash-nyanpasu-logo.png"}, {"name": "Animeko", "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步，离线缓存", "description_en": "One-stop platform for finding, tracking, and watching anime with danmaku, cloud sync, offline caching", "website": "https://animeko.org/", "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"], "category": "娱乐与趣味", "open_source": true, "free": true, "cost": "free", "github": "open-ani/animeko", "stars": 15403, "tags": ["动漫", "追番", "弹幕", "视频播放器", "开源软件", "跨平台"], "tags_en": ["Anime", "Anime Tracking", "Danmaku", "Video Player", "Open Source", "Cross-platform"], "highlights": ["云同步追番进度", "聚合数据源", "弹幕支持", "离线缓存", "BitTorrent支持"], "highlights_en": ["Cloud sync tracking progress", "Aggregated data sources", "Danmaku support", "Offline caching", "BitTorrent support"], "logo": "./images/animeko-logo.png"}, {"name": "uPic", "description": "原生、强大、美观、简单的macOS图片和文件上传工具", "description_en": "A native, powerful, beautiful and simple picture and file upload tool for macOS", "website": "https://blog.svend.cc/upic/", "platforms": ["macOS"], "category": "设计与图像处理", "open_source": true, "free": true, "cost": "free", "github": "gee1k/uPic", "stars": 3696, "tags": ["图片上传", "文件上传", "macOS", "开源软件", "云存储"], "tags_en": ["Image Upload", "File Upload", "macOS", "Open Source", "Cloud Storage"], "highlights": ["支持多种云服务", "Finder扩展", "分享扩展", "批量上传", "自定义域名"], "highlights_en": ["Supports multiple cloud services", "Finder extension", "Share extension", "Batch upload", "Custom domain"], "logo": "./images/upic-logo.png"}, {"name": "PicGo", "description": "为高效创作者打造的终极图片上传工具，支持Obsidian、Typora、VS Code等和60+图片托管服务", "description_en": "The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services", "website": "https://picgo.app/", "platforms": ["Windows", "macOS", "Linux"], "category": "设计与图像处理", "open_source": true, "free": true, "cost": "free", "github": "Molunerfinn/PicGo", "stars": 26340, "tags": ["图片上传", "图床", "Markdown", "开源软件", "跨平台"], "tags_en": ["Image Upload", "Image Hosting", "Markdown", "Open Source", "Cross-platform"], "highlights": ["支持60+托管服务", "插件系统", "剪贴板上传", "批量上传", "编辑器集成"], "highlights_en": ["Supports 60+ hosting services", "Plugin system", "Clipboard upload", "Batch upload", "Editor integration"], "logo": "./images/picgo-logo.png"}, {"name": "Easydict", "description": "简洁优雅的词典翻译macOS App，开箱即用，支持离线OCR识别，支持多种翻译服务", "description_en": "A concise and elegant Dictionary and Translator macOS App for looking up words and translating text", "website": "https://github.com/tisfeng/Easydict", "platforms": ["macOS"], "category": "办公与生产力", "open_source": true, "free": true, "cost": "free", "github": "tisfeng/Easydict", "stars": 12279, "tags": ["翻译", "词典", "OCR", "macOS", "开源软件"], "tags_en": ["Translation", "Dictionary", "OCR", "macOS", "Open Source"], "highlights": ["支持多种翻译服务", "离线OCR识别", "开箱即用", "优雅界面", "快捷键支持"], "highlights_en": ["Supports multiple translation services", "Offline OCR recognition", "Ready to use", "Elegant interface", "Shortcut support"], "logo": "./images/easydict-logo.png"}, {"name": "Boring Notch", "description": "开源应用程序，将 MacBook 的 notch 转化为功能区域，类似于 iPhone 的 Dynamic Island。添加音乐控制、可视化、文件架用于拖拽和共享等", "description_en": "An open-source application that transforms your MacBook's notch into a functional area, similar to the Dynamic Island on iPhones. It adds music controls, visualizations, a file shelf for drag-and-drop and sharing, and more", "website": "https://theboring.name/", "platforms": ["macOS"], "category": "系统工具与优化", "open_source": true, "free": true, "github": "TheBoredTeam/boring.notch", "stars": 7209, "tags": ["macOS", "开源软件", "免费软件"], "tags_en": ["macOS", "Open Source", "Freeware"], "highlights": ["将 notch 转化为功能区", "音乐控制与可视化", "电池指示器", "日历提醒", "文件架拖拽", "替换 macOS HUD"], "highlights_en": ["Transforms notch into functional area", "Music controls and visualizations", "Battery indicators", "Calendar reminders", "File shelf for drag-and-drop", "Replaces macOS HUDs"], "logo": "./images/boring-notch-logo.png"}, {"name": "Applite", "description": "友好的 macOS 图形界面应用程序，用于管理 Homebrew Casks", "description_en": "User-friendly GUI macOS application for Homebrew Casks", "website": "https://aerolite.dev/applite", "platforms": ["macOS"], "category": "系统工具与优化", "open_source": true, "free": true, "github": "milanvarady/Applite", "stars": 6442, "tags": ["macOS", "开源软件", "免费软件"], "tags_en": ["macOS", "Open Source", "Freeware"], "highlights": ["一键安装、更新和卸载应用程序", "为非技术用户设计的简洁 UI", "免费且开源", "与现有 brew 安装兼容", "支持系统代理", "精心挑选的精彩应用程序库"], "highlights_en": ["Install, update, and uninstall apps with a single click", "Clean and simple UI designed for non-technical users", "Free and open source", "Works with existing brew installation", "Supports system proxy", "Handpicked gallery of awesome apps"], "logo": "./images/applite-logo.png"}, {"name": "Onlook", "description": "Cursor for Designers • 开源 AI-First 设计工具 • 可视化构建、样式化和编辑 React 应用", "description_en": "Cursor for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your React App with AI", "website": "https://www.onlook.com/", "platforms": ["Web", "Windows", "macOS", "Linux"], "category": "设计与图像处理", "open_source": true, "free": true, "github": "onlook-dev/onlook", "stars": 24727, "tags": ["开源软件", "免费软件", "人工智能", "设计工具", "跨平台"], "tags_en": ["Open Source", "Freeware", "AI", "Design Tool", "Cross-platform"], "highlights": ["AI 驱动的设计工具", "可视化构建 React 应用", "支持 Next.js 和 TailwindCSS", "实时预览和编辑", "开源免费"], "highlights_en": ["AI-powered design tool", "Visual React app building", "Supports Next.js and TailwindCSS", "Real-time preview and editing", "Open source and free"], "logo": "./images/onlook-logo.svg"}, {"name": "ChatMCP", "description": "ChatMCP 是实现 Model Context Protocol (MCP) 的 AI 聊天客户端", "description_en": "ChatMCP is an AI chat client implementing the Model Context Protocol (MCP)", "website": "https://daodao97.github.io/chatmcp/", "platforms": ["Web", "Windows", "macOS", "Linux", "Android", "iOS"], "category": "人工智能与机器学习", "open_source": true, "free": true, "github": "daodao97/chatmcp", "stars": 2170, "tags": ["开源软件", "免费软件", "人工智能", "聊天客户端", "跨平台"], "tags_en": ["Open Source", "Freeware", "AI", "Chat Client", "Cross-platform"], "highlights": ["实现 Model Context Protocol (MCP)", "支持多种 AI 模型", "跨平台客户端", "MCP 服务器市场", "本地数据存储"], "highlights_en": ["Implements Model Context Protocol (MCP)", "Supports multiple AI models", "Cross-platform client", "MCP server marketplace", "Local data storage"], "logo": "./images/chatmcp-logo.png"}], "categories": [{"id": "多媒体与音视频", "icon": "🎥", "description": "视频、音频播放和处理软件", "id_en": "Multimedia & AV", "description_en": "Video and audio players and processing tools"}, {"id": "文件管理与传输", "icon": "📁", "description": "文件传输、压缩和管理工具", "id_en": "File Management & Transfer", "description_en": "File transfer, compression, and management tools"}, {"id": "网络工具与浏览器", "icon": "🌐", "description": "浏览器、下载器、FTP/SFTP/网络传输、RSS、网络协作等", "id_en": "Internet & Browsers", "description_en": "Browsers, downloaders, FTP/SFTP, network tools, RSS, collaboration"}, {"id": "系统工具与优化", "icon": "⚙️", "description": "系统监控、剪贴板、输入法、菜单栏工具、系统美化、资源管理等", "id_en": "System Utilities & Optimization", "description_en": "System monitoring, clipboard, input methods, menu bar tools, beautification, resource management"}, {"id": "开发与编程", "icon": "💻", "description": "编辑器、终端、IDE、数据库管理、接口调试、开发辅助等", "id_en": "Development & Programming", "description_en": "Editors, terminals, IDEs, database management, API debugging, development aids"}, {"id": "办公与生产力", "icon": "⚡", "description": "办公套件、启动器、桌面搜索、效率提升、自动化、日历、待办、流程图、PDF、截图工具等", "id_en": "Productivity & Office", "description_en": "Office suites, launchers, desktop search, efficiency tools, automation, calendars, todos, diagrams, PDF, screenshot tools"}, {"id": "笔记、知识与写作管理", "icon": "📝", "description": "笔记、知识库、个人 Wiki、大纲、写作、Markdown笔记等", "id_en": "Notes & Knowledge", "description_en": "Notes, knowledge bases, personal Wikis, outlines, writing, Markdown notes"}, {"id": "设计与图像处理", "icon": "🎨", "description": "图像处理、原型设计、矢量/位图编辑、图标、UI设计等", "id_en": "Design & Image Editing", "description_en": "Image processing, prototyping, vector/bitmap editing, icons, UI design"}, {"id": "远程协作与通讯", "icon": "🖥️", "description": "远程桌面、协作、终端控制、会议、团队通讯等", "id_en": "Remote & Communication", "description_en": "Remote desktop, collaboration, terminal control, meetings, team communication"}, {"id": "娱乐与趣味", "icon": "🎮", "description": "桌宠、小游戏、趣味工具、虚拟宠物等", "id_en": "Fun & Entertainment", "description_en": "Desktop pets, mini-games, fun tools, virtual pets"}, {"id": "人工智能与机器学习", "icon": "🤖", "description": "AI助手、代码生成、数据分析、机器学习工具等", "id_en": "AI & Machine Learning", "description_en": "AI assistants, code generation, data analysis, machine learning tools"}, {"id": "安全与隐私", "icon": "🔒", "description": "密码管理、加密工具、安全扫描、隐私保护等", "id_en": "Security & Privacy", "description_en": "Password managers, encryption tools, security scanners, privacy protection"}, {"id": "云计算与基础设施", "icon": "☁️", "description": "云服务管理、容器化、DevOps工具、基础设施即代码等", "id_en": "Cloud & Infrastructure", "description_en": "Cloud service management, containerization, DevOps tools, infrastructure as code"}]};
         softwareList = data.software_list;
         categories = data.categories;
         populateCategories();
         displaySoftware(softwareList);
+        renderStats();
         updateSearchPlaceholder();
 
         function getCostText(item, lang) {
@@ -813,47 +1352,83 @@
             return cat ? (lang === 'zh' ? cat.id : (cat.id_en || cat.id)) : id;
         }
 
+        function formatStars(count) {
+            if (!count) return '0';
+            return new Intl.NumberFormat('en', {
+                notation: 'compact',
+                maximumFractionDigits: 1
+            }).format(count);
+        }
+
+        function renderStats() {
+            const uniqueCategories = new Set(softwareList.map(item => item.category));
+            const openSource = softwareList.filter(item => item.open_source).length;
+            document.getElementById('stat-tools').textContent = softwareList.length;
+            document.getElementById('stat-categories').textContent = uniqueCategories.size;
+            document.getElementById('stat-open').textContent = openSource;
+        }
+
         function populateCategories() {
             const categoryFilter = document.getElementById('category-filter');
             const categoryChips = document.getElementById('category-chips');
+            const previousFilter = categoryFilter.value;
 
             categoryFilter.innerHTML = `<option value="">${currentLang === 'zh' ? '所有类别' : 'All Categories'}</option>`;
-            // Clear chips but keep the "All" chip
-            categoryChips.innerHTML = `<button class="chip active" data-category="">${currentLang === 'zh' ? '全部' : 'All'}</button>`;
+            categoryChips.innerHTML = `<button class="chip" data-category="" type="button">${currentLang === 'zh' ? '全部' : 'All'}</button>`;
 
-            categories.forEach(cat => {
+            const activeCategories = categories.filter(cat =>
+                softwareList.some(item => item.category === cat.id)
+            );
+
+            activeCategories.forEach(cat => {
                 const name = currentLang === 'zh' ? cat.id : (cat.id_en || cat.id);
                 const icon = cat.icon || '';
 
-                // Populate Dropdown (Desktop)
+                // Keep a hidden native select in sync for scripts and assistive tools.
                 const option = document.createElement('option');
                 option.value = cat.id;
-                option.textContent = icon + ' ' + name;
+                option.textContent = name;
                 categoryFilter.appendChild(option);
 
-                // Populate Chips (Mobile)
                 const chip = document.createElement('button');
+                chip.type = 'button';
                 chip.className = 'chip';
                 chip.dataset.category = cat.id;
-                chip.textContent = icon + ' ' + name;
+                chip.textContent = icon ? `${icon} ${name}` : name;
                 chip.addEventListener('click', () => {
-                    document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-                    chip.classList.add('active');
+                    setActiveChip(cat.id);
                     filterSoftware(cat.id);
                 });
                 categoryChips.appendChild(chip);
             });
 
-            // Add event listener to the "All" chip
-            categoryChips.querySelector('[data-category=""]').addEventListener('click', (e) => {
-                document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-                e.target.classList.add('active');
+            const allChip = categoryChips.querySelector('[data-category=""]');
+            allChip.addEventListener('click', () => {
+                setActiveChip('');
                 filterSoftware('');
+            });
+
+            const keepPrevious = activeCategories.some(cat => cat.id === previousFilter);
+            categoryFilter.value = keepPrevious ? previousFilter : '';
+            setActiveChip(categoryFilter.value);
+        }
+
+        function setActiveChip(categoryId) {
+            document.querySelectorAll('#category-chips .chip').forEach(chip => {
+                chip.classList.toggle('active', chip.dataset.category === categoryId);
             });
         }
 
         function updateSearchPlaceholder() {
-            document.getElementById('search').placeholder = currentLang === 'zh' ? '搜索...' : 'Search...';
+            const count = softwareList.length;
+            document.getElementById('search').placeholder = currentLang === 'zh'
+                ? `搜索 ${count} 个工具…`
+                : `Search ${count} tools…`;
+        }
+
+        function updateResultCount(count) {
+            document.getElementById('result-count').textContent =
+                currentLang === 'zh' ? `${count} 个工具` : `${count} tools`;
         }
 
         function displaySoftware(list) {
@@ -861,34 +1436,68 @@
             list.sort((a, b) => (b.stars || 0) - (a.stars || 0));
 
             const container = document.getElementById('software-list');
+            updateResultCount(list.length);
+
+            if (!list.length) {
+                container.innerHTML = `
+                    <div class="empty">
+                        <div class="empty-mark">0 results</div>
+                        <h3>${currentLang === 'zh' ? '没有匹配的工具' : 'No tools match that'}</h3>
+                        <p>${currentLang === 'zh' ? '换个关键词，或者清除分类筛选再看看。' : 'Try a different keyword, or clear the category filter.'}</p>
+                        <button type="button" id="clear-filters">${currentLang === 'zh' ? '清除筛选' : 'Clear filters'}</button>
+                    </div>
+                `;
+                document.getElementById('clear-filters').addEventListener('click', clearFilters);
+                return;
+            }
+
             container.innerHTML = '';
-            list.forEach(item => {
+            const animateEnter = !hasRenderedList;
+            list.forEach((item, index) => {
                 const desc = currentLang === 'zh' ? item.description : (item.description_en || item.description);
-                const tagList = currentLang === 'zh' ? item.tags : (item.tags_en || item.tags);
+                const cost = item.cost || (item.free ? 'free' : 'paid');
                 const card = document.createElement('div');
-                card.className = 'card';
+                card.className = animateEnter ? 'card card-enter' : 'card';
+                card.tabIndex = 0;
+                card.setAttribute('role', 'button');
+                card.setAttribute('aria-label', currentLang === 'zh' ? `查看 ${item.name} 详情` : `View details for ${item.name}`);
+                if (animateEnter) {
+                    card.style.animationDelay = `${Math.min(index, 12) * 45}ms`;
+                }
                 card.innerHTML = `
-                    <div class="card-header">
+                    <div class="card-top">
                         <img class="card-icon" src="${item.logo}" alt="${item.name} logo" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHZpZXdCb3g9IjAgMCA1MCA1MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjUwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjZGRkIi8+Cjx0ZXh0IHg9IjI1IiB5PSIyNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjOTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iMC4zNWVtIj5BcHA8L3RleHQ+Cjwvc3ZnPgo='">
-                        <div class="card-category">${getCategoryName(item.category, currentLang)}</div>
+                        <div class="card-right">
+                            <span class="card-category">${getCategoryName(item.category, currentLang)}</span>
+                            ${item.github ? `<span class="card-stars">★ ${formatStars(item.stars)}</span>` : ''}
+                        </div>
                     </div>
                     <h3>${item.name}</h3>
-                    <p>${desc}</p>
+                    <p class="desc">${desc}</p>
                     <div class="card-footer">
                         <div class="platforms">
                             ${item.platforms.map(p => `<span class="platform">${p}</span>`).join('')}
                         </div>
-                        <div class="cost-tags">
-                            <span class="cost-tag ${item.cost || (item.free ? 'free' : 'paid')}">${getCostText(item, currentLang)}</span>
-                        </div>
-                        <div class="tags">
-                            ${tagList.map(tag => `<span class="tag">${tag}</span>`).join('')}
-                        </div>
+                        <span class="cost-tag ${cost}">${getCostText(item, currentLang)}</span>
                     </div>
                 `;
                 card.addEventListener('click', () => showModal(item));
+                card.addEventListener('keydown', (event) => {
+                    if (event.key === 'Enter' || event.key === ' ') {
+                        event.preventDefault();
+                        showModal(item);
+                    }
+                });
                 container.appendChild(card);
             });
+            hasRenderedList = true;
+        }
+
+        function clearFilters() {
+            document.getElementById('search').value = '';
+            document.getElementById('category-filter').value = '';
+            setActiveChip('');
+            displaySoftware(softwareList);
         }
 
         function showModal(item) {
@@ -897,26 +1506,35 @@
 
             const desc = currentLang === 'zh' ? item.description : (item.description_en || item.description);
             const highlights = currentLang === 'zh' ? item.highlights : (item.highlights_en || item.highlights);
-
-            const githubLink = item.github ?
-                `<div class="info-item">
-                    <label>GitHub</label>
-                    <span><svg fill="currentColor" viewBox="0 0 496 512" height="1em" style="margin-right: 0.5em;"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg><a href="https://github.com/${item.github}" target="_blank">View Repo</a> (${(item.stars || 0).toLocaleString()}★)</span>
-                 </div>` : '';
-
-            const licenseText = item.open_source ? (currentLang === 'zh' ? '开源' : 'Open Source') : (currentLang === 'zh' ? '专有' : 'Proprietary');
+            const tags = currentLang === 'zh' ? item.tags : (item.tags_en || item.tags);
+            const cost = item.cost || (item.free ? 'free' : 'paid');
             const costText = getCostText(item, currentLang);
+            const licenseText = item.open_source
+                ? (currentLang === 'zh' ? '开源' : 'Open source')
+                : (currentLang === 'zh' ? '专有' : 'Proprietary');
+            const platformText = item.platforms.join(' · ');
+
+            const githubCell = item.github ? `
+                    <div class="info-item">
+                        <label>GitHub</label>
+                        <span><a href="https://github.com/${item.github}" target="_blank" rel="noopener">${item.github}</a> · ★ ${(item.stars || 0).toLocaleString()}</span>
+                    </div>` : `
+                    <div class="info-item">
+                        <label>GitHub</label>
+                        <span>—</span>
+                    </div>`;
 
             modalBody.innerHTML = `
                 <div class="modal-header-section">
-                    <img class="modal-icon" src="${item.logo}" alt="${item.name} logo" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiBmaWxsPSIjZGRkIi8+Cjx0ZXh0IHg9IjUwIiB5PSI1MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmaWxsPSIjOTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iMC4zNWVtIj5BcHA8L3RleHQ+Cjwvc3ZnPgo='">
+                    <img class="modal-icon" src="${item.logo}" alt="${item.name} logo" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23ece8dc%22/%3E%3Ctext x=%2250%22 y=%2258%22 font-family=%22monospace%22 font-size=%2226%22 fill=%22%23928c7c%22 text-anchor=%22middle%22%3E%3F%3C/text%3E%3C/svg%3E'">
                     <div class="modal-title-area">
-                        <h2>${item.name}</h2>
+                        <h2 id="modal-title">${item.name}</h2>
                         <div class="modal-meta">
-                            <span>${item.category}</span>
+                            <span class="modal-category">${getCategoryName(item.category, currentLang)}</span>
+                            <span class="cost-tag ${cost}">${costText}</span>
                         </div>
-                        <div class="modal-links" style="margin-top: 0.5rem;">
-                            <a href="${item.website}" target="_blank">${currentLang === 'zh' ? '访问网站' : 'Visit Website'} ↗</a>
+                        <div class="modal-links">
+                            <a href="${item.website}" target="_blank" rel="noopener">${currentLang === 'zh' ? '访问网站' : 'Visit website'} ↗</a>
                         </div>
                     </div>
                 </div>
@@ -924,7 +1542,7 @@
                 <div class="info-grid">
                     <div class="info-item">
                         <label>${currentLang === 'zh' ? '平台' : 'Platforms'}</label>
-                        <span>${item.platforms.join(', ')}</span>
+                        <span>${platformText}</span>
                     </div>
                     <div class="info-item">
                         <label>${currentLang === 'zh' ? '许可证' : 'License'}</label>
@@ -934,10 +1552,10 @@
                         <label>${currentLang === 'zh' ? '费用' : 'Cost'}</label>
                         <span>${costText}</span>
                     </div>
-                    ${githubLink}
+                    ${githubCell}
                 </div>
 
-                <p style="font-size: 1.1rem; color: var(--text-main); margin-bottom: 1.5rem;">${desc}</p>
+                <p class="modal-desc">${desc}</p>
 
                 <div class="highlights">
                     <h3>${currentLang === 'zh' ? '亮点' : 'Highlights'}</h3>
@@ -945,9 +1563,15 @@
                         ${highlights.map(h => `<li>${h}</li>`).join('')}
                     </ul>
                 </div>
+
+                <div class="modal-tags">
+                    ${tags.map(tag => `<span class="modal-tag">#${tag}</span>`).join('')}
+                </div>
             `;
             modal.style.display = 'block';
             document.body.style.overflow = 'hidden';
+            lastFocusedElement = document.activeElement;
+            document.querySelector('.modal-content').focus({ preventScroll: true });
         }
 
         document.querySelector('.close').addEventListener('click', closeModal);
@@ -957,10 +1581,35 @@
                 closeModal();
             }
         });
+        document.addEventListener('keydown', (event) => {
+            const modal = document.getElementById('modal');
+            if (event.key === 'Escape' && modal.style.display === 'block') {
+                closeModal();
+            }
+        });
+        document.addEventListener('keydown', (event) => {
+            const modal = document.getElementById('modal');
+            if (event.key !== 'Tab' || modal.style.display !== 'block') return;
+            const focusables = modal.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
+            if (!focusables.length) return;
+            const first = focusables[0];
+            const last = focusables[focusables.length - 1];
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault();
+                first.focus();
+            }
+        });
 
         function closeModal() {
             document.getElementById('modal').style.display = 'none';
-            document.body.style.overflow = 'auto'; 
+            document.body.style.overflow = 'auto';
+            if (lastFocusedElement) {
+                lastFocusedElement.focus({ preventScroll: true });
+                lastFocusedElement = null;
+            }
         }
 
         const langToggle = document.getElementById('lang-toggle');
@@ -969,62 +1618,86 @@
         langToggle.addEventListener('change', () => {
             currentLang = langToggle.checked ? 'en' : 'zh';
             langLabel.textContent = langToggle.checked ? 'English' : '中文';
+            document.documentElement.lang = langToggle.checked ? 'en' : 'zh-CN';
             populateCategories();
-            displaySoftware(softwareList);
+            filterSoftware();
             updateSearchPlaceholder();
         });
         const searchInput = document.getElementById('search');
         searchInput.addEventListener('input', () => filterSoftware());
         document.getElementById('category-filter').addEventListener('change', filterSoftware);
 
+        document.addEventListener('keydown', (event) => {
+            const tag = document.activeElement ? document.activeElement.tagName : '';
+            if (event.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+                event.preventDefault();
+                searchInput.focus();
+            }
+        });
+
         function filterSoftware(categoryOverride) {
-            const searchTerm = document.getElementById('search').value.toLowerCase();
+            const searchTerm = document.getElementById('search').value.trim().toLowerCase();
             let categoryFilter = document.getElementById('category-filter').value;
-            
+
             // If categoryOverride is provided (from chips), use it
             if (typeof categoryOverride === 'string') {
                 categoryFilter = categoryOverride;
-                // Sync dropdown
                 document.getElementById('category-filter').value = categoryOverride;
             }
 
             const filtered = softwareList.filter(item => {
-                const matchesSearch = item.name.toLowerCase().includes(searchTerm) ||
-                                    item.description.toLowerCase().includes(searchTerm) ||
-                                    item.tags.some(tag => tag.toLowerCase().includes(searchTerm));
+                const haystack = [
+                    item.name,
+                    item.description,
+                    item.description_en,
+                    getCategoryName(item.category, 'zh'),
+                    getCategoryName(item.category, 'en'),
+                    ...(item.tags || []),
+                    ...(item.tags_en || []),
+                    ...(item.platforms || [])
+                ].join(' ').toLowerCase();
+
+                const matchesSearch = !searchTerm || haystack.includes(searchTerm);
                 const matchesCategory = !categoryFilter || item.category === categoryFilter;
                 return matchesSearch && matchesCategory;
             });
             displaySoftware(filtered);
         }
 
-        const backToTopButton = document.getElementById("back-to-top");
+        const backToTopButton = document.getElementById('back-to-top');
 
-        window.onscroll = function() {
-            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
-                backToTopButton.style.display = "block";
-            } else {
-                backToTopButton.style.display = "none";
-            }
-        };
+        window.addEventListener('scroll', () => {
+            backToTopButton.classList.toggle('is-visible', window.scrollY > 240);
+        }, { passive: true });
 
-        backToTopButton.addEventListener("click", function() {
+        backToTopButton.addEventListener('click', () => {
             window.scrollTo({
                 top: 0,
-                behavior: "smooth"
+                behavior: 'smooth'
             });
         });
 
 
     </script>
 
-    <div style="text-align: center; padding: 1rem; background-color: var(--bg-color); border-top: 1px solid var(--border-color); margin-top: 1rem; font-size: 0.9rem; color: var(--text-secondary);">
-        <strong>Cost Legend:</strong> <span style="background-color: #dcfce7; color: #166534; padding: 2px 6px; border-radius: 4px;">Free</span> | <span style="background-color: #dbeafe; color: #1e40af; padding: 2px 6px; border-radius: 4px;">Freemium</span> | <span style="background-color: #fef3c7; color: #92400e; padding: 2px 6px; border-radius: 4px;">Paid</span>
-    </div>
-    <footer style="text-align: center; padding: 2rem 1rem; background-color: var(--bg-color); border-top: 1px solid var(--border-color); margin-top: 0;">
-        <p style="margin: 0; color: var(--text-secondary);">
-            Made with ❤️ from <a href="https://github.com/Euzohn/Awesome-Softwares" target="_blank" style="color: var(--primary-color); text-decoration: none;">Awesome-Softwares Repository</a>
-        </p>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div>
+                <div class="legend">
+                    <span>Cost</span>
+                    <span class="cost-tag free">Free</span>
+                    <span class="cost-tag freemium">Freemium</span>
+                    <span class="cost-tag paid">Paid</span>
+                </div>
+                <p class="footer-note">Maintained in the open at <a href="https://github.com/Euzohn/Awesome-Softwares" target="_blank" rel="noopener">Euzohn/Awesome-Softwares</a>. Data lives in one JSON file.</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/Euzohn/Awesome-Softwares" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="README.md">README</a>
+                <a href="CONTRIBUTING.md">Contribute</a>
+                <a href="LICENSE">MIT License</a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>

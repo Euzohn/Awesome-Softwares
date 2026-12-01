@@ -4,7 +4,7 @@
 
 > A curated list of awesome software tools with their websites, platforms, descriptions, open source status, GitHub links, features, and tags.
 
-> 📅 Last Updated: 2026-02-22
+> 📅 Last Updated: 2026-12-01
 
 ## 📖 Table of Contents
 
@@ -13,19 +13,17 @@
   - [Overview](#overview)
     - [💰 Cost](#-cost)
   - [Software List](#software-list)
-  - [🎥 Multimedia & AV](#multimedia-&-av)
-  - [📁 File Management & Transfer](#file-management-&-transfer)
-  - [🌐 Internet & Browsers](#internet-&-browsers)
-  - [⚙️ System Utilities & Optimization](#system-utilities-&-optimization)
-  - [💻 Development & Programming](#development-&-programming)
-  - [⚡ Productivity & Office](#productivity-&-office)
-  - [📝 Notes & Knowledge](#notes-&-knowledge)
-  - [🎨 Design & Image Editing](#design-&-image-editing)
-  - [🖥️ Remote & Communication](#remote-&-communication)
-  - [🎮 Fun & Entertainment](#fun-&-entertainment)
-  - [🤖 AI & Machine Learning](#ai-&-machine-learning)
-  - [🔒 Security & Privacy](#security-&-privacy)
-  - [☁️ Cloud & Infrastructure](#cloud-&-infrastructure)
+  - [🎥 Multimedia & AV](#multimedia-av)
+  - [📁 File Management & Transfer](#file-management-transfer)
+  - [🌐 Internet & Browsers](#internet-browsers)
+  - [⚙️ System Utilities & Optimization](#system-utilities-optimization)
+  - [💻 Development & Programming](#development-programming)
+  - [⚡ Productivity & Office](#productivity-office)
+  - [📝 Notes & Knowledge](#notes-knowledge)
+  - [🎨 Design & Image Editing](#design-image-editing)
+  - [🖥️ Remote & Communication](#remote-communication)
+  - [🎮 Fun & Entertainment](#fun-entertainment)
+  - [🤖 AI & Machine Learning](#ai-machine-learning)
 
 ## Overview
 
@@ -99,7 +97,7 @@
 58. [Zettlr](#zettlr)
 
 
-<a id="multimedia-&-av"></a>
+<a id="multimedia-av"></a>
 ## 🎥 Multimedia & AV
 
 <a id="iina"></a>
@@ -231,7 +229,7 @@
 | **🏷 Tags** | #Video Download #Downloader #Cross-platform #Open Source #Freeware
 
 
-<a id="file-management-&-transfer"></a>
+<a id="file-management-transfer"></a>
 ## 📁 File Management & Transfer
 
 <a id="localsend"></a>
@@ -347,7 +345,7 @@
 | **🏷 Tags** | #Ebook #Reader #Open Source #Cross-platform
 
 
-<a id="internet-&-browsers"></a>
+<a id="internet-browsers"></a>
 ## 🌐 Internet & Browsers
 
 <a id="chrome"></a>
@@ -431,7 +429,7 @@
 | **🏷 Tags** | #Proxy Tool #Clash #GUI Client #Open Source #Cross-platform
 
 
-<a id="system-utilities-&-optimization"></a>
+<a id="system-utilities-optimization"></a>
 ## ⚙️ System Utilities & Optimization
 
 <a id="ice"></a>
@@ -563,7 +561,7 @@
 | **🏷 Tags** | #macOS #Open Source #Freeware
 
 
-<a id="development-&-programming"></a>
+<a id="development-programming"></a>
 ## 💻 Development & Programming
 
 <a id="sublime-text"></a>
@@ -647,7 +645,7 @@
 | **🏷 Tags** | #Code Editor #macOS #Native App #Open Source #Swift
 
 
-<a id="productivity-&-office"></a>
+<a id="productivity-office"></a>
 ## ⚡ Productivity & Office
 
 <a id="alfred"></a>
@@ -715,7 +713,7 @@
 | **🏷 Tags** | #Translation #Dictionary #OCR #macOS #Open Source
 
 
-<a id="notes-&-knowledge"></a>
+<a id="notes-knowledge"></a>
 ## 📝 Notes & Knowledge
 
 <a id="joplin"></a>
@@ -799,7 +797,7 @@
 | **🏷 Tags** | #Markdown #Presentation #Slides #Open Source #Cross-platform
 
 
-<a id="design-&-image-editing"></a>
+<a id="design-image-editing"></a>
 ## 🎨 Design & Image Editing
 
 <a id="imageoptim"></a>
@@ -947,7 +945,7 @@
 | **🏷 Tags** | #Open Source #Freeware #AI #Design Tool #Cross-platform
 
 
-<a id="remote-&-communication"></a>
+<a id="remote-communication"></a>
 ## 🖥️ Remote & Communication
 
 <a id="rustdesk"></a>
@@ -967,7 +965,7 @@
 | **🏷 Tags** | #Remote Desktop #Cross-platform #Open Source #Privacy #Self-hosted
 
 
-<a id="fun-&-entertainment"></a>
+<a id="fun-entertainment"></a>
 ## 🎮 Fun & Entertainment
 
 <a id="bongocat"></a>
@@ -1019,7 +1017,7 @@
 | **🏷 Tags** | #Anime #Anime Tracking #Danmaku #Video Player #Open Source #Cross-platform
 
 
-<a id="ai-&-machine-learning"></a>
+<a id="ai-machine-learning"></a>
 ## 🤖 AI & Machine Learning
 
 <a id="cherry-studio"></a>
@@ -1069,12 +1067,4 @@
 | **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ Highlights** | - Implements Model Context Protocol (MCP)<br>- Supports multiple AI models<br>- Cross-platform client<br>- MCP server marketplace<br>- Local data storage |
 | **🏷 Tags** | #Open Source #Freeware #AI #Chat Client #Cross-platform
-
-
-<a id="security-&-privacy"></a>
-## 🔒 Security & Privacy
-
-
-<a id="cloud-&-infrastructure"></a>
-## ☁️ Cloud & Infrastructure
 

@@ -130,7 +130,7 @@ python3 scripts/update_stars.py
 
 ## 📊 软件分类
 
-当前共有 **13个分类**，涵盖40个软件：
+当前共有 **13 个分类**，已收录 **58 个软件**（其中 11 个分类已收录软件）：
 
 | 分类 | 图标 | 描述 |
 |------|------|------|
@@ -169,8 +169,8 @@ MIT License
 
 ## ⭐ 统计
 
-- **软件数量**: 40个开源软件
-- **分类数量**: 13个主要分类
+- **软件数量**: 58 个软件
+- **分类数量**: 13 个分类（11 个已收录软件）
 - **支持平台**: macOS, Windows, Linux, Android, iOS, Web
 
 ![GitHub stars](https://img.shields.io/github/stars/zohn/Awesome-Softwares?style=social)

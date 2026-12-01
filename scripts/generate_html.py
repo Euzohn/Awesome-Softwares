@@ -22,15 +22,21 @@ def main():
     # Embed the JSON data as a JavaScript variable
     embedded_data = json.dumps(data, ensure_ascii=False, indent=None)
 
-    # Replace the embedded data (if exists) or add it
-    if "const data = " in html_content:
-        # Find the start of const data =
-        start = html_content.find("const data = ")
-        # Find the end of the data object (assuming it's followed by ; and \n)
-        end = html_content.find(";", start) + 1
-        old_data = html_content[start:end]
-        new_data = "const data = " + embedded_data + ";"
-        html_content = html_content.replace(old_data, new_data)
+    # Locate the embedded data using explicit start/end markers instead of the
+    # first semicolon, which could appear inside a description string.
+    data_start = "const data = "
+    data_end = ";\n        softwareList = data.software_list;"
+
+    if data_start in html_content:
+        start = html_content.find(data_start)
+        end = html_content.find(data_end, start)
+        if end == -1:
+            raise SystemExit(
+                "Could not locate the embedded data end marker in index.html"
+            )
+        html_content = (
+            html_content[:start] + data_start + embedded_data + html_content[end:]
+        )
     else:
         # Fallback: replace the fetch-based loadData function with embedded data
         old_load_data = """        async function loadData() {
@@ -46,7 +52,11 @@ def main():
             }
         }"""
 
-        new_load_data = "        const data = " + embedded_data + ";\n        softwareList = data.software_list;\n        categories = data.categories;\n        populateCategories();\n        displaySoftware(softwareList);"
+        new_load_data = (
+            "        const data = "
+            + embedded_data
+            + ";\n        softwareList = data.software_list;\n        categories = data.categories;\n        populateCategories();\n        displaySoftware(softwareList);"
+        )
 
         html_content = html_content.replace(old_load_data, new_load_data)
 
