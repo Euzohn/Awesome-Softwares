@@ -146,7 +146,7 @@
       "open_source": true,
       "free": true,
       "github": "localsend/localsend",
-      "stars": 101758,
+      "stars": 101759,
       "tags": [
         "文件传输",
         "跨平台",
@@ -465,7 +465,7 @@
       "open_source": true,
       "free": true,
       "github": "rustdesk/rustdesk",
-      "stars": 132466,
+      "stars": 132468,
       "tags": [
         "远程桌面",
         "跨平台",
@@ -1627,7 +1627,7 @@
       "free": true,
       "cost": "free",
       "github": "neovim/neovim",
-      "stars": 104104,
+      "stars": 104105,
       "tags": [
         "文本编辑器",
         "Vim",
