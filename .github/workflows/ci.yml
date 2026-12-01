@@ -5,6 +5,12 @@ on:
     branches: [main]
     paths:
       - "data/software.json"
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/software.json"
+      - "scripts/**"
+      - ".github/workflows/ci.yml"
   schedule:
     - cron: "0 0 * * 0" # 每周日 00:00 执行
   workflow_dispatch:
@@ -39,6 +45,8 @@ jobs:
   generate-readme:
     runs-on: ubuntu-latest
     needs: validate
+    # Never write generated files back to a contributor's pull request.
+    if: github.event_name != 'pull_request'
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
