@@ -2441,6 +2441,51 @@
       "logo": "./images/onlook-logo.svg"
     },
     {
+      "name": "Kite",
+      "description": "面向智能体的设计工具：Figma 级编辑画布，Claude、ChatGPT、Cursor 等 AI 智能体通过托管 MCP 直接编辑真实图层",
+      "description_en": "Agent-first design tool with Figma-class editing; humans and AI agents (Claude, ChatGPT, Cursor, Codex) work on one canvas via a hosted MCP server",
+      "website": "https://kite.new/",
+      "platforms": [
+        "Web",
+        "macOS",
+        "Windows"
+      ],
+      "category": "设计与图像处理",
+      "open_source": false,
+      "free": true,
+      "cost": "freemium",
+      "price": "$16/editor/mo",
+      "tags": [
+        "免费增值",
+        "人工智能",
+        "设计工具",
+        "MCP",
+        "跨平台"
+      ],
+      "tags_en": [
+        "Freemium",
+        "AI",
+        "Design Tool",
+        "MCP",
+        "Cross-platform"
+      ],
+      "highlights": [
+        "AI 智能体通过托管 MCP 绘制可编辑图层",
+        "Figma 级矢量编辑与原型",
+        "人类与智能体实时协作同一画布",
+        "原生 macOS 与 Windows 桌面应用",
+        "免费版：不限编辑者，3 个文件"
+      ],
+      "highlights_en": [
+        "AI agents draw real, editable layers via hosted MCP",
+        "Figma-class vector editing and prototyping",
+        "Humans and agents collaborate live on one canvas",
+        "Native macOS and Windows desktop apps",
+        "Free plan: unlimited editors, 3 files"
+      ],
+      "logo": "https://kite.new/apple-icon.png"
+    },
+    {
       "name": "ChatMCP",
       "description": "ChatMCP 是实现 Model Context Protocol (MCP) 的 AI 聊天客户端",
       "description_en": "ChatMCP is an AI chat client implementing the Model Context Protocol (MCP)",
