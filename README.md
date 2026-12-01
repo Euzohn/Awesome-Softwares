@@ -57,44 +57,46 @@
 18. [Easydict](#easydict)
 19. [File-Converter](#file-converter)
 20. [FlameShot](#flameshot)
-21. [HandBrake](#handbrake)
-22. [Ice](#ice)
-23. [IINA](#iina)
-24. [ImageOptim](#imageoptim)
-25. [iTerm2](#iterm2)
-26. [Joplin](#joplin)
-27. [Karing](#karing)
-28. [Keka](#keka)
-29. [KOReader](#koreader)
-30. [Launchy](#launchy)
-31. [LocalSend](#localsend)
-32. [Logseq](#logseq)
-33. [Mac Mouse Fix](#mac-mouse-fix)
-34. [MarkText](#marktext)
-35. [Marp](#marp)
-36. [Modern-CSV](#modern-csv)
-37. [Motrix](#motrix)
-38. [mpv](#mpv)
-39. [Neovim](#neovim)
-40. [OBS](#obs)
-41. [Onlook](#onlook)
-42. [PicGo](#picgo)
-43. [Popcorn-Time](#popcorn-time)
-44. [QuickRecorder](#quickrecorder)
-45. [RunCat365](#runcat365)
-46. [RustDesk](#rustdesk)
-47. [ShareX](#sharex)
-48. [Snippai](#snippai)
-49. [Stats](#stats)
-50. [Sublime-Text](#sublime-text)
-51. [Transnomino](#transnomino)
-52. [Typora](#typora)
-53. [Ulauncher](#ulauncher)
-54. [uPic](#upic)
-55. [Utools](#utools)
-56. [VidBee](#vidbee)
-57. [Zen Browser](#zen-browser)
-58. [Zettlr](#zettlr)
+21. [Glim](#glim)
+22. [HandBrake](#handbrake)
+23. [Ice](#ice)
+24. [IINA](#iina)
+25. [ImageOptim](#imageoptim)
+26. [iTerm2](#iterm2)
+27. [Joplin](#joplin)
+28. [Karing](#karing)
+29. [Keka](#keka)
+30. [Kite](#kite)
+31. [KOReader](#koreader)
+32. [Launchy](#launchy)
+33. [LocalSend](#localsend)
+34. [Logseq](#logseq)
+35. [Mac Mouse Fix](#mac-mouse-fix)
+36. [MarkText](#marktext)
+37. [Marp](#marp)
+38. [Modern-CSV](#modern-csv)
+39. [Motrix](#motrix)
+40. [mpv](#mpv)
+41. [Neovim](#neovim)
+42. [OBS](#obs)
+43. [Onlook](#onlook)
+44. [PicGo](#picgo)
+45. [Popcorn-Time](#popcorn-time)
+46. [QuickRecorder](#quickrecorder)
+47. [RunCat365](#runcat365)
+48. [RustDesk](#rustdesk)
+49. [ShareX](#sharex)
+50. [Snippai](#snippai)
+51. [Stats](#stats)
+52. [Sublime-Text](#sublime-text)
+53. [Transnomino](#transnomino)
+54. [Typora](#typora)
+55. [Ulauncher](#ulauncher)
+56. [uPic](#upic)
+57. [Utools](#utools)
+58. [VidBee](#vidbee)
+59. [Zen Browser](#zen-browser)
+60. [Zettlr](#zettlr)
 
 
 <a id="multimedia-av"></a>
@@ -343,6 +345,22 @@
 | **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ Highlights** | - Supports many ebook formats<br>- Free and open source<br>- Cross-platform compatibility<br>- Focused on reading experience |
 | **🏷 Tags** | #Ebook #Reader #Open Source #Cross-platform
+
+<a id="glim"></a>
+## Glim
+
+| Item | Details |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://raw.githubusercontent.com/glimapp/glim/main/assets/branding/glim.png" alt="Glim Logo" width="120"/> |
+| **🌐 Website** | [Visit](https://github.com/glimapp/glim) |
+| **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
+| **🛠 Description** | macOS file viewer with basic text editing and read-only ebook reading |
+| **🔓 Open Source** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub Repository** | [GitHub Link](https://github.com/glimapp/glim) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/glimapp/glim?style=social) |
+| **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
+| **✨ Highlights** | - Preview Markdown diagrams, source code, Git diffs and structured data<br>- Read-only EPUB, FB2 and CBZ reading with contents navigation and saved position<br>- Apple Silicon and Intel builds; PDF and Office previews remain read-only |
+| **🏷 Tags** | #File Viewer #Markdown #Git #Ebooks
 
 
 <a id="internet-browsers"></a>
@@ -943,6 +961,22 @@
 | **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ Highlights** | - AI-powered design tool<br>- Visual React app building<br>- Supports Next.js and TailwindCSS<br>- Real-time preview and editing<br>- Open source and free |
 | **🏷 Tags** | #Open Source #Freeware #AI #Design Tool #Cross-platform
+
+<a id="kite"></a>
+## Kite
+
+| Item | Details |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://kite.new/apple-icon.png" alt="Kite Logo" width="120"/> |
+| **🌐 Website** | [Visit](https://kite.new/) |
+| **🖥 Platforms** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 Description** | Agent-first design tool with Figma-class editing; humans and AI agents (Claude, ChatGPT, Cursor, Codex) work on one canvas via a hosted MCP server |
+| **🔓 Open Source** | ![Proprietary](https://img.shields.io/badge/Open%20Source-No-lightgrey) |
+| **📦 GitHub Repository** | N/A |
+| **⭐ GitHub Stars** | N/A |
+| **💰 Cost** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
+| **✨ Highlights** | - AI agents draw real, editable layers via hosted MCP<br>- Figma-class vector editing and prototyping<br>- Humans and agents collaborate live on one canvas<br>- Native macOS and Windows desktop apps<br>- Free plan: unlimited editors, 3 files |
+| **🏷 Tags** | #Freemium #AI #Design Tool #MCP #Cross-platform
 
 
 <a id="remote-communication"></a>

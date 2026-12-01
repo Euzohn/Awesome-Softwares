@@ -57,44 +57,46 @@
 18. [Easydict](#easydict)
 19. [File-Converter](#file-converter)
 20. [FlameShot](#flameshot)
-21. [HandBrake](#handbrake)
-22. [Ice](#ice)
-23. [IINA](#iina)
-24. [ImageOptim](#imageoptim)
-25. [iTerm2](#iterm2)
-26. [Joplin](#joplin)
-27. [Karing](#karing)
-28. [Keka](#keka)
-29. [KOReader](#koreader)
-30. [Launchy](#launchy)
-31. [LocalSend](#localsend)
-32. [Logseq](#logseq)
-33. [Mac Mouse Fix](#mac-mouse-fix)
-34. [MarkText](#marktext)
-35. [Marp](#marp)
-36. [Modern-CSV](#modern-csv)
-37. [Motrix](#motrix)
-38. [mpv](#mpv)
-39. [Neovim](#neovim)
-40. [OBS](#obs)
-41. [Onlook](#onlook)
-42. [PicGo](#picgo)
-43. [Popcorn-Time](#popcorn-time)
-44. [QuickRecorder](#quickrecorder)
-45. [RunCat365](#runcat365)
-46. [RustDesk](#rustdesk)
-47. [ShareX](#sharex)
-48. [Snippai](#snippai)
-49. [Stats](#stats)
-50. [Sublime-Text](#sublime-text)
-51. [Transnomino](#transnomino)
-52. [Typora](#typora)
-53. [Ulauncher](#ulauncher)
-54. [uPic](#upic)
-55. [Utools](#utools)
-56. [VidBee](#vidbee)
-57. [Zen Browser](#zen-browser)
-58. [Zettlr](#zettlr)
+21. [Glim](#glim)
+22. [HandBrake](#handbrake)
+23. [Ice](#ice)
+24. [IINA](#iina)
+25. [ImageOptim](#imageoptim)
+26. [iTerm2](#iterm2)
+27. [Joplin](#joplin)
+28. [Karing](#karing)
+29. [Keka](#keka)
+30. [Kite](#kite)
+31. [KOReader](#koreader)
+32. [Launchy](#launchy)
+33. [LocalSend](#localsend)
+34. [Logseq](#logseq)
+35. [Mac Mouse Fix](#mac-mouse-fix)
+36. [MarkText](#marktext)
+37. [Marp](#marp)
+38. [Modern-CSV](#modern-csv)
+39. [Motrix](#motrix)
+40. [mpv](#mpv)
+41. [Neovim](#neovim)
+42. [OBS](#obs)
+43. [Onlook](#onlook)
+44. [PicGo](#picgo)
+45. [Popcorn-Time](#popcorn-time)
+46. [QuickRecorder](#quickrecorder)
+47. [RunCat365](#runcat365)
+48. [RustDesk](#rustdesk)
+49. [ShareX](#sharex)
+50. [Snippai](#snippai)
+51. [Stats](#stats)
+52. [Sublime-Text](#sublime-text)
+53. [Transnomino](#transnomino)
+54. [Typora](#typora)
+55. [Ulauncher](#ulauncher)
+56. [uPic](#upic)
+57. [Utools](#utools)
+58. [VidBee](#vidbee)
+59. [Zen Browser](#zen-browser)
+60. [Zettlr](#zettlr)
 
 
 <a id="多媒体与音视频"></a>
@@ -343,6 +345,22 @@
 | **💰 是否免费** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ 亮点** | - 支持多种电子书格式<br>- 开源免费<br>- 跨平台兼容<br>- 专注阅读体验 |
 | **🏷 分类** | #电子书 #阅读器 #开源软件 #跨平台
+
+<a id="glim"></a>
+## Glim
+
+| 信息项 | 详情 |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://raw.githubusercontent.com/glimapp/glim/main/assets/branding/glim.png" alt="Glim Logo" width="120"/> |
+| **🌐 官网** | [点击访问](https://github.com/glimapp/glim) |
+| **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
+| **🛠 功能用途** | macOS 多格式文件查看器，支持基础文本编辑和只读电子书阅读 |
+| **🔓 是否开源** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub 源代码** | [GitHub Link](https://github.com/glimapp/glim) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/glimapp/glim?style=social) |
+| **💰 是否免费** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
+| **✨ 亮点** | - Markdown 图表、源代码、Git 差异和结构化数据预览<br>- EPUB、FB2 和 CBZ 只读阅读，支持目录导航和阅读位置保存<br>- 提供 Apple Silicon 和 Intel 版本；PDF 和 Office 预览保持只读 |
+| **🏷 分类** | #文件查看器 #Markdown #Git #电子书
 
 
 <a id="网络工具与浏览器"></a>
@@ -943,6 +961,22 @@
 | **💰 是否免费** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ 亮点** | - AI 驱动的设计工具<br>- 可视化构建 React 应用<br>- 支持 Next.js 和 TailwindCSS<br>- 实时预览和编辑<br>- 开源免费 |
 | **🏷 分类** | #开源软件 #免费软件 #人工智能 #设计工具 #跨平台
+
+<a id="kite"></a>
+## Kite
+
+| 信息项 | 详情 |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://kite.new/apple-icon.png" alt="Kite Logo" width="120"/> |
+| **🌐 官网** | [点击访问](https://kite.new/) |
+| **🖥 适用系统** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 功能用途** | 面向智能体的设计工具：Figma 级编辑画布，Claude、ChatGPT、Cursor 等 AI 智能体通过托管 MCP 直接编辑真实图层 |
+| **🔓 是否开源** | ![Proprietary](https://img.shields.io/badge/Open%20Source-No-lightgrey) |
+| **📦 GitHub 源代码** | N/A |
+| **⭐ GitHub Stars** | N/A |
+| **💰 是否免费** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
+| **✨ 亮点** | - AI 智能体通过托管 MCP 绘制可编辑图层<br>- Figma 级矢量编辑与原型<br>- 人类与智能体实时协作同一画布<br>- 原生 macOS 与 Windows 桌面应用<br>- 免费版：不限编辑者，3 个文件 |
+| **🏷 分类** | #免费增值 #人工智能 #设计工具 #MCP #跨平台
 
 
 <a id="远程协作与通讯"></a>
