@@ -2570,6 +2570,45 @@
         "Local data storage"
       ],
       "logo": "./images/chatmcp-logo.png"
+    },
+    {
+      "name": "Ant Games",
+      "description": "免费原创浏览器小游戏合集，含战舰工坊（3D 战舰搭建与太空自动战斗）、桥梁压力测试（物理建桥模拟）、稻草人粉碎者与群星抗暗，免注册免安装。",
+      "description_en": "Collection of four free original browser games — Warship Workshop (3D warship builder & space auto battler), Bridge Stress Test (physics bridge simulation), Scarecrow Smasher, and Star Against the Dark — with no sign-up, nothing to install, and no pay to win.",
+      "website": "https://antgames.ai/",
+      "platforms": [
+        "Web"
+      ],
+      "category": "娱乐与趣味",
+      "open_source": false,
+      "free": true,
+      "cost": "free",
+      "tags": [
+        "浏览器游戏",
+        "免费",
+        "物理模拟",
+        "3D游戏",
+        "肉鸽"
+      ],
+      "tags_en": [
+        "Browser Games",
+        "Free",
+        "Physics Simulation",
+        "3D Games",
+        "Roguelite"
+      ],
+      "highlights": [
+        "免费游玩，无氪金变强（No Pay to Win），免注册、免安装，浏览器直接运行",
+        "Warship Workshop：3D 战舰搭建与太空自动战斗（41 类 289 种部件、6 级 30 种舰体、1000 名天梯、自动设计，基于 Three.js / WebGL2）",
+        "Bridge Stress Test：物理建桥模拟（木材/绳索/铁/钢、应力着色与慢动作断裂回放、5 条铁路线 60 关、沙盒、每日关卡与编辑器）",
+        "Scarecrow Smasher & Star Against the Dark：仅需移动的铁链铁球竞技场乱斗，以及行星轨道武器太空幸存者肉鸽，支持中英文"
+      ],
+      "highlights_en": [
+        "Free, no pay to win, no sign-up, plays in the browser, nothing to install",
+        "Warship Workshop: 3D warship builder & space auto battler (289 parts in 41 kinds, 30 hulls in 6 classes, 1000-place ladder, AUTO DESIGN; Three.js / WebGL2)",
+        "Bridge Stress Test: physics bridge-building simulation (timber, rope, iron, steel; stress colours & slow-motion break replay; 60 levels on 5 railway lines, sandbox, daily level, editor)",
+        "Scarecrow Smasher & Star Against the Dark: movement-only chained-ball arena brawler and orbiting-planet space survivor-like roguelite, in English and Chinese"
+      ]
     }
   ],
   "categories": [
