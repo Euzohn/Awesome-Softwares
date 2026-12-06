@@ -4,7 +4,7 @@
 
 > 本仓库整理并收录常用软件的信息，包括官网地址、支持平台、主要用途、开源与否、GitHub 仓库链接、功能亮点及分类标签等，旨在作为一个清晰、可查阅的软件清单索引。
 
-> 📅 最后更新: 2026-12-01
+> 📅 最后更新: 2026-12-07
 
 ## 📖 目录
 
@@ -80,23 +80,24 @@
 41. [Neovim](#neovim)
 42. [OBS](#obs)
 43. [Onlook](#onlook)
-44. [PicGo](#picgo)
-45. [Popcorn-Time](#popcorn-time)
-46. [QuickRecorder](#quickrecorder)
-47. [RunCat365](#runcat365)
-48. [RustDesk](#rustdesk)
-49. [ShareX](#sharex)
-50. [Snippai](#snippai)
-51. [Stats](#stats)
-52. [Sublime-Text](#sublime-text)
-53. [Transnomino](#transnomino)
-54. [Typora](#typora)
-55. [Ulauncher](#ulauncher)
-56. [uPic](#upic)
-57. [Utools](#utools)
-58. [VidBee](#vidbee)
-59. [Zen Browser](#zen-browser)
-60. [Zettlr](#zettlr)
+44. [Orkas](#orkas)
+45. [PicGo](#picgo)
+46. [Popcorn-Time](#popcorn-time)
+47. [QuickRecorder](#quickrecorder)
+48. [RunCat365](#runcat365)
+49. [RustDesk](#rustdesk)
+50. [ShareX](#sharex)
+51. [Snippai](#snippai)
+52. [Stats](#stats)
+53. [Sublime-Text](#sublime-text)
+54. [Transnomino](#transnomino)
+55. [Typora](#typora)
+56. [Ulauncher](#ulauncher)
+57. [uPic](#upic)
+58. [Utools](#utools)
+59. [VidBee](#vidbee)
+60. [Zen Browser](#zen-browser)
+61. [Zettlr](#zettlr)
 
 
 <a id="多媒体与音视频"></a>
@@ -1101,4 +1102,20 @@
 | **💰 是否免费** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ 亮点** | - 实现 Model Context Protocol (MCP)<br>- 支持多种 AI 模型<br>- 跨平台客户端<br>- MCP 服务器市场<br>- 本地数据存储 |
 | **🏷 分类** | #开源软件 #免费软件 #人工智能 #聊天客户端 #跨平台
+
+<a id="orkas"></a>
+## Orkas
+
+| 信息项 | 详情 |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://orkas.ai/res/orkas.png" alt="Orkas Logo" width="120"/> |
+| **🌐 官网** | [点击访问](https://orkas.ai/?source=gh_euzohnapps) |
+| **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 功能用途** | 在本地优先的桌面工作区中，用 AI 团队把项目资料变成报告、可编辑演示文稿或经过核验的代码修改。 |
+| **🔓 是否开源** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub 源代码** | [GitHub Link](https://github.com/Orkas-AI/Orkas) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social) |
+| **💰 是否免费** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
+| **✨ 亮点** | - Commander 协调专业 Agent 完成多步任务<br>- 复用项目资料，交付报告和可编辑演示文稿<br>- 支持官方托管模型及自行配置的部分模型服务商 |
+| **🏷 分类** | #AI 助手 #本地优先 #跨平台
 

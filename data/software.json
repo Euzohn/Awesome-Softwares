@@ -2570,6 +2570,42 @@
         "Local data storage"
       ],
       "logo": "./images/chatmcp-logo.png"
+    },
+    {
+      "name": "Orkas",
+      "description": "在本地优先的桌面工作区中，用 AI 团队把项目资料变成报告、可编辑演示文稿或经过核验的代码修改。",
+      "description_en": "A local-first desktop AI team for turning project files into reports, editable slides, or verified code changes.",
+      "website": "https://orkas.ai/?source=gh_euzohnapps",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "category": "人工智能与机器学习",
+      "open_source": true,
+      "free": true,
+      "cost": "freemium",
+      "github": "Orkas-AI/Orkas",
+      "tags": [
+        "AI 助手",
+        "本地优先",
+        "跨平台"
+      ],
+      "tags_en": [
+        "AI assistants",
+        "Local-first",
+        "Cross-platform"
+      ],
+      "highlights": [
+        "Commander 协调专业 Agent 完成多步任务",
+        "复用项目资料，交付报告和可编辑演示文稿",
+        "支持官方托管模型及自行配置的部分模型服务商"
+      ],
+      "highlights_en": [
+        "Commander coordinates specialist agents across multi-step tasks",
+        "Reuse project files to deliver reports and editable presentations",
+        "Choose managed models or configure a supported provider"
+      ],
+      "logo": "https://orkas.ai/res/orkas.png"
     }
   ],
   "categories": [

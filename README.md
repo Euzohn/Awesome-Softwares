@@ -4,7 +4,7 @@
 
 > A curated list of awesome software tools with their websites, platforms, descriptions, open source status, GitHub links, features, and tags.
 
-> 📅 Last Updated: 2026-12-01
+> 📅 Last Updated: 2026-12-07
 
 ## 📖 Table of Contents
 
@@ -80,23 +80,24 @@
 41. [Neovim](#neovim)
 42. [OBS](#obs)
 43. [Onlook](#onlook)
-44. [PicGo](#picgo)
-45. [Popcorn-Time](#popcorn-time)
-46. [QuickRecorder](#quickrecorder)
-47. [RunCat365](#runcat365)
-48. [RustDesk](#rustdesk)
-49. [ShareX](#sharex)
-50. [Snippai](#snippai)
-51. [Stats](#stats)
-52. [Sublime-Text](#sublime-text)
-53. [Transnomino](#transnomino)
-54. [Typora](#typora)
-55. [Ulauncher](#ulauncher)
-56. [uPic](#upic)
-57. [Utools](#utools)
-58. [VidBee](#vidbee)
-59. [Zen Browser](#zen-browser)
-60. [Zettlr](#zettlr)
+44. [Orkas](#orkas)
+45. [PicGo](#picgo)
+46. [Popcorn-Time](#popcorn-time)
+47. [QuickRecorder](#quickrecorder)
+48. [RunCat365](#runcat365)
+49. [RustDesk](#rustdesk)
+50. [ShareX](#sharex)
+51. [Snippai](#snippai)
+52. [Stats](#stats)
+53. [Sublime-Text](#sublime-text)
+54. [Transnomino](#transnomino)
+55. [Typora](#typora)
+56. [Ulauncher](#ulauncher)
+57. [uPic](#upic)
+58. [Utools](#utools)
+59. [VidBee](#vidbee)
+60. [Zen Browser](#zen-browser)
+61. [Zettlr](#zettlr)
 
 
 <a id="multimedia-av"></a>
@@ -1101,4 +1102,20 @@
 | **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ Highlights** | - Implements Model Context Protocol (MCP)<br>- Supports multiple AI models<br>- Cross-platform client<br>- MCP server marketplace<br>- Local data storage |
 | **🏷 Tags** | #Open Source #Freeware #AI #Chat Client #Cross-platform
+
+<a id="orkas"></a>
+## Orkas
+
+| Item | Details |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://orkas.ai/res/orkas.png" alt="Orkas Logo" width="120"/> |
+| **🌐 Website** | [Visit](https://orkas.ai/?source=gh_euzohnapps) |
+| **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 Description** | A local-first desktop AI team for turning project files into reports, editable slides, or verified code changes. |
+| **🔓 Open Source** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub Repository** | [GitHub Link](https://github.com/Orkas-AI/Orkas) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social) |
+| **💰 Cost** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
+| **✨ Highlights** | - Commander coordinates specialist agents across multi-step tasks<br>- Reuse project files to deliver reports and editable presentations<br>- Choose managed models or configure a supported provider |
+| **🏷 Tags** | #AI assistants #Local-first #Cross-platform
 
