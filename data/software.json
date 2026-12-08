@@ -2570,6 +2570,42 @@
         "Local data storage"
       ],
       "logo": "./images/chatmcp-logo.png"
+    },
+    {
+      "name": "Klakk",
+      "description": "在 macOS 和 Windows 上打字时播放可调音量的机械键盘音效。",
+      "description_en": "Plays mechanical keyboard sounds at an adjustable volume as you type on macOS or Windows.",
+      "website": "https://tryklakk.com/zh/download/",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "category": "系统工具与优化",
+      "open_source": false,
+      "free": false,
+      "cost": "paid",
+      "price": "US$6.99",
+      "tags": [
+        "打字音效",
+        "键盘",
+        "音频工具"
+      ],
+      "tags_en": [
+        "Typing Sounds",
+        "Keyboard",
+        "Audio Utility"
+      ],
+      "highlights": [
+        "可调播放音量，可用耳机收听。",
+        "官网 Mac 版已签名和公证，支持 macOS 14 及以上的 Apple 芯片和 Intel 机型；Windows 10/11 版支持 x64 和 ARM64（不含 S 模式），安装器未签名。",
+        "各平台首启试用三天，之后每个平台一次性 US$6.99，另计适用税费。"
+      ],
+      "highlights_en": [
+        "Adjust playback volume and listen with headphones.",
+        "The signed and notarized Mac edition supports Apple silicon and Intel Macs on macOS 14 or later. The unsigned Windows installer supports Windows 10 and 11 on x64 and ARM64, excluding S mode.",
+        "Three days of trial from first launch, then US$6.99 once per platform plus applicable tax."
+      ],
+      "logo": "https://tryklakk.com/assets/images/logo.png"
     }
   ],
   "categories": [
