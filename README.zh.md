@@ -4,7 +4,7 @@
 
 > 本仓库整理并收录常用软件的信息，包括官网地址、支持平台、主要用途、开源与否、GitHub 仓库链接、功能亮点及分类标签等，旨在作为一个清晰、可查阅的软件清单索引。
 
-> 📅 最后更新: 2026-12-01
+> 📅 最后更新: 2026-12-09
 
 ## 📖 目录
 
@@ -67,36 +67,38 @@
 28. [Karing](#karing)
 29. [Keka](#keka)
 30. [Kite](#kite)
-31. [KOReader](#koreader)
-32. [Launchy](#launchy)
-33. [LocalSend](#localsend)
-34. [Logseq](#logseq)
-35. [Mac Mouse Fix](#mac-mouse-fix)
-36. [MarkText](#marktext)
-37. [Marp](#marp)
-38. [Modern-CSV](#modern-csv)
-39. [Motrix](#motrix)
-40. [mpv](#mpv)
-41. [Neovim](#neovim)
-42. [OBS](#obs)
-43. [Onlook](#onlook)
-44. [PicGo](#picgo)
-45. [Popcorn-Time](#popcorn-time)
-46. [QuickRecorder](#quickrecorder)
-47. [RunCat365](#runcat365)
-48. [RustDesk](#rustdesk)
-49. [ShareX](#sharex)
-50. [Snippai](#snippai)
-51. [Stats](#stats)
-52. [Sublime-Text](#sublime-text)
-53. [Transnomino](#transnomino)
-54. [Typora](#typora)
-55. [Ulauncher](#ulauncher)
-56. [uPic](#upic)
-57. [Utools](#utools)
-58. [VidBee](#vidbee)
-59. [Zen Browser](#zen-browser)
-60. [Zettlr](#zettlr)
+31. [Klakk](#klakk)
+32. [KOReader](#koreader)
+33. [Launchy](#launchy)
+34. [LocalSend](#localsend)
+35. [Logseq](#logseq)
+36. [Mac Mouse Fix](#mac-mouse-fix)
+37. [MarkText](#marktext)
+38. [Marp](#marp)
+39. [Modern-CSV](#modern-csv)
+40. [Motrix](#motrix)
+41. [mpv](#mpv)
+42. [Neovim](#neovim)
+43. [OBS](#obs)
+44. [Onlook](#onlook)
+45. [Orkas](#orkas)
+46. [PicGo](#picgo)
+47. [Popcorn-Time](#popcorn-time)
+48. [QuickRecorder](#quickrecorder)
+49. [RunCat365](#runcat365)
+50. [RustDesk](#rustdesk)
+51. [ShareX](#sharex)
+52. [Snippai](#snippai)
+53. [Stats](#stats)
+54. [Sublime-Text](#sublime-text)
+55. [Transnomino](#transnomino)
+56. [Typora](#typora)
+57. [Ulauncher](#ulauncher)
+58. [uPic](#upic)
+59. [Utools](#utools)
+60. [VidBee](#vidbee)
+61. [Zen Browser](#zen-browser)
+62. [Zettlr](#zettlr)
 
 
 <a id="多媒体与音视频"></a>
@@ -577,6 +579,22 @@
 | **💰 是否免费** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ 亮点** | - 一键安装、更新和卸载应用程序<br>- 为非技术用户设计的简洁 UI<br>- 免费且开源<br>- 与现有 brew 安装兼容<br>- 支持系统代理<br>- 精心挑选的精彩应用程序库 |
 | **🏷 分类** | #macOS #开源软件 #免费软件
+
+<a id="klakk"></a>
+## Klakk
+
+| 信息项 | 详情 |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://tryklakk.com/assets/images/logo.png" alt="Klakk Logo" width="120"/> |
+| **🌐 官网** | [点击访问](https://tryklakk.com/zh/download/) |
+| **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 功能用途** | 在 macOS 和 Windows 上打字时播放可调音量的机械键盘音效。 |
+| **🔓 是否开源** | ![Proprietary](https://img.shields.io/badge/Open%20Source-No-lightgrey) |
+| **📦 GitHub 源代码** | N/A |
+| **⭐ GitHub Stars** | N/A |
+| **💰 是否免费** | ![Paid](https://img.shields.io/badge/Cost-Paid-red) |
+| **✨ 亮点** | - 可调播放音量，可用耳机收听。<br>- 官网 Mac 版已签名和公证，支持 macOS 14 及以上的 Apple 芯片和 Intel 机型；Windows 10/11 版支持 x64 和 ARM64（不含 S 模式），安装器未签名。<br>- 各平台首启试用三天，之后每个平台一次性 US$6.99，另计适用税费。 |
+| **🏷 分类** | #打字音效 #键盘 #音频工具
 
 
 <a id="开发与编程"></a>
@@ -1101,4 +1119,20 @@
 | **💰 是否免费** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ 亮点** | - 实现 Model Context Protocol (MCP)<br>- 支持多种 AI 模型<br>- 跨平台客户端<br>- MCP 服务器市场<br>- 本地数据存储 |
 | **🏷 分类** | #开源软件 #免费软件 #人工智能 #聊天客户端 #跨平台
+
+<a id="orkas"></a>
+## Orkas
+
+| 信息项 | 详情 |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://orkas.ai/res/orkas.png" alt="Orkas Logo" width="120"/> |
+| **🌐 官网** | [点击访问](https://orkas.ai/) |
+| **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 功能用途** | 在本地优先的桌面工作区中，用 AI 团队把项目资料变成报告、可编辑演示文稿或经过核验的代码修改。 |
+| **🔓 是否开源** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub 源代码** | [GitHub Link](https://github.com/Orkas-AI/Orkas) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social) |
+| **💰 是否免费** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
+| **✨ 亮点** | - Commander 协调专业 Agent 完成多步任务<br>- 复用项目资料，交付报告和可编辑演示文稿<br>- 支持官方托管模型及自行配置的部分模型服务商 |
+| **🏷 分类** | #AI 助手 #本地优先 #跨平台
 

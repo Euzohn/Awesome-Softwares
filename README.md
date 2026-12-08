@@ -4,7 +4,7 @@
 
 > A curated list of awesome software tools with their websites, platforms, descriptions, open source status, GitHub links, features, and tags.
 
-> 📅 Last Updated: 2026-12-01
+> 📅 Last Updated: 2026-12-09
 
 ## 📖 Table of Contents
 
@@ -67,36 +67,38 @@
 28. [Karing](#karing)
 29. [Keka](#keka)
 30. [Kite](#kite)
-31. [KOReader](#koreader)
-32. [Launchy](#launchy)
-33. [LocalSend](#localsend)
-34. [Logseq](#logseq)
-35. [Mac Mouse Fix](#mac-mouse-fix)
-36. [MarkText](#marktext)
-37. [Marp](#marp)
-38. [Modern-CSV](#modern-csv)
-39. [Motrix](#motrix)
-40. [mpv](#mpv)
-41. [Neovim](#neovim)
-42. [OBS](#obs)
-43. [Onlook](#onlook)
-44. [PicGo](#picgo)
-45. [Popcorn-Time](#popcorn-time)
-46. [QuickRecorder](#quickrecorder)
-47. [RunCat365](#runcat365)
-48. [RustDesk](#rustdesk)
-49. [ShareX](#sharex)
-50. [Snippai](#snippai)
-51. [Stats](#stats)
-52. [Sublime-Text](#sublime-text)
-53. [Transnomino](#transnomino)
-54. [Typora](#typora)
-55. [Ulauncher](#ulauncher)
-56. [uPic](#upic)
-57. [Utools](#utools)
-58. [VidBee](#vidbee)
-59. [Zen Browser](#zen-browser)
-60. [Zettlr](#zettlr)
+31. [Klakk](#klakk)
+32. [KOReader](#koreader)
+33. [Launchy](#launchy)
+34. [LocalSend](#localsend)
+35. [Logseq](#logseq)
+36. [Mac Mouse Fix](#mac-mouse-fix)
+37. [MarkText](#marktext)
+38. [Marp](#marp)
+39. [Modern-CSV](#modern-csv)
+40. [Motrix](#motrix)
+41. [mpv](#mpv)
+42. [Neovim](#neovim)
+43. [OBS](#obs)
+44. [Onlook](#onlook)
+45. [Orkas](#orkas)
+46. [PicGo](#picgo)
+47. [Popcorn-Time](#popcorn-time)
+48. [QuickRecorder](#quickrecorder)
+49. [RunCat365](#runcat365)
+50. [RustDesk](#rustdesk)
+51. [ShareX](#sharex)
+52. [Snippai](#snippai)
+53. [Stats](#stats)
+54. [Sublime-Text](#sublime-text)
+55. [Transnomino](#transnomino)
+56. [Typora](#typora)
+57. [Ulauncher](#ulauncher)
+58. [uPic](#upic)
+59. [Utools](#utools)
+60. [VidBee](#vidbee)
+61. [Zen Browser](#zen-browser)
+62. [Zettlr](#zettlr)
 
 
 <a id="multimedia-av"></a>
@@ -577,6 +579,22 @@
 | **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ Highlights** | - Install, update, and uninstall apps with a single click<br>- Clean and simple UI designed for non-technical users<br>- Free and open source<br>- Works with existing brew installation<br>- Supports system proxy<br>- Handpicked gallery of awesome apps |
 | **🏷 Tags** | #macOS #Open Source #Freeware
+
+<a id="klakk"></a>
+## Klakk
+
+| Item | Details |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://tryklakk.com/assets/images/logo.png" alt="Klakk Logo" width="120"/> |
+| **🌐 Website** | [Visit](https://tryklakk.com/zh/download/) |
+| **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 Description** | Plays mechanical keyboard sounds at an adjustable volume as you type on macOS or Windows. |
+| **🔓 Open Source** | ![Proprietary](https://img.shields.io/badge/Open%20Source-No-lightgrey) |
+| **📦 GitHub Repository** | N/A |
+| **⭐ GitHub Stars** | N/A |
+| **💰 Cost** | ![Paid](https://img.shields.io/badge/Cost-Paid-red) |
+| **✨ Highlights** | - Adjust playback volume and listen with headphones.<br>- The signed and notarized Mac edition supports Apple silicon and Intel Macs on macOS 14 or later. The unsigned Windows installer supports Windows 10 and 11 on x64 and ARM64, excluding S mode.<br>- Three days of trial from first launch, then US$6.99 once per platform plus applicable tax. |
+| **🏷 Tags** | #Typing Sounds #Keyboard #Audio Utility
 
 
 <a id="development-programming"></a>
@@ -1101,4 +1119,20 @@
 | **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
 | **✨ Highlights** | - Implements Model Context Protocol (MCP)<br>- Supports multiple AI models<br>- Cross-platform client<br>- MCP server marketplace<br>- Local data storage |
 | **🏷 Tags** | #Open Source #Freeware #AI #Chat Client #Cross-platform
+
+<a id="orkas"></a>
+## Orkas
+
+| Item | Details |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="https://orkas.ai/res/orkas.png" alt="Orkas Logo" width="120"/> |
+| **🌐 Website** | [Visit](https://orkas.ai/) |
+| **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 Description** | A local-first desktop AI team for turning project files into reports, editable slides, or verified code changes. |
+| **🔓 Open Source** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub Repository** | [GitHub Link](https://github.com/Orkas-AI/Orkas) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social) |
+| **💰 Cost** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
+| **✨ Highlights** | - Commander coordinates specialist agents across multi-step tasks<br>- Reuse project files to deliver reports and editable presentations<br>- Choose managed models or configure a supported provider |
+| **🏷 Tags** | #AI assistants #Local-first #Cross-platform
 
