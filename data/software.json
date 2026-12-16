@@ -2643,6 +2643,43 @@
       ],
       "logo": "https://orkas.ai/res/orkas.png",
       "stars": 7706
+    },
+    {
+      "name": "Health Vietnam",
+      "description": "循证医学与亚太营养健康知识库、16 个免费临床与 WHO 亚太计算器，并提供零认证只读远程 MCP 服务与 5 个可安装 AI Agent SKILL.md 技能包。",
+      "description_en": "Evidence-based clinical & WHO Asia-Pacific nutrition platform with 16 free calculators, a zero-auth read-only Remote MCP server, and 5 installable AI agent SKILL.md playbooks across a 15-language CC-BY-4.0 GitHub directory.",
+      "website": "https://healthvietnam.com/",
+      "platforms": [
+        "Web"
+      ],
+      "category": "人工智能与机器学习",
+      "open_source": false,
+      "free": true,
+      "cost": "free",
+      "tags": [
+        "免费",
+        "人工智能",
+        "MCP",
+        "医学健康",
+        "计算器"
+      ],
+      "tags_en": [
+        "Free",
+        "AI",
+        "MCP",
+        "Healthcare",
+        "Calculators"
+      ],
+      "highlights": [
+        "零认证只读 Streamable HTTP 远程 MCP（https://healthvietnam.com/mcp）",
+        "16 个循证临床与 WHO 亚太营养计算器（BMI/TDEE、CKD-EPI 2021 eGFR、ADAG HbA1c 等）",
+        "GitHub 提供 5 个可安装 SKILL.md 技能与 15 语言目录（CC BY 4.0）"
+      ],
+      "highlights_en": [
+        "Zero-auth read-only Streamable HTTP Remote MCP (https://healthvietnam.com/mcp)",
+        "16 evidence-based clinical & WHO Asia-Pacific calculators (BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c)",
+        "5 installable SKILL.md agent playbooks & 15-language GitHub directory under CC BY 4.0"
+      ]
     }
   ],
   "categories": [
