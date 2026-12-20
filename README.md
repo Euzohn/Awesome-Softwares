@@ -713,6 +713,7 @@
 | **📦 GitHub Repository** | N/A |
 | **⭐ GitHub Stars** | N/A |
 | **💰 Cost** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 | **✨ Highlights** | - Universal search bar<br>- Powerful right-click menu<br>- Plugin-based apps<br>- Extensive plugin ecosystem |
 | **🏷 Tags** | #Productivity #Cross-platform #AI
 
