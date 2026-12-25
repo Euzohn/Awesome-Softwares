@@ -2167,6 +2167,47 @@
       "logo": "./images/clash-nyanpasu-logo.png"
     },
     {
+      "name": "Proxy Workbench",
+      "description": "免费开源 VPN 与免费代理一体化工具，在设备上检测公开服务器并选择可用连接。",
+      "description_en": "Free open-source VPN and free proxies in one app; tests public servers on your device and selects working connections.",
+      "website": "https://proxyworkbench.com/",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "category": "网络工具与浏览器",
+      "open_source": true,
+      "free": true,
+      "cost": "free",
+      "github": "DavidVoitenko/proxy-workbench",
+      "tags": [
+        "VPN",
+        "免费代理",
+        "开源软件",
+        "跨平台"
+      ],
+      "tags_en": [
+        "VPN",
+        "Free proxies",
+        "Open Source",
+        "Cross-platform"
+      ],
+      "highlights": [
+        "一键连接",
+        "在本机检测公开服务器",
+        "服务器不可用时可切换连接",
+        "无需注册或订阅"
+      ],
+      "highlights_en": [
+        "One-tap connection",
+        "Checks public servers locally",
+        "Can switch when a server becomes unavailable",
+        "No registration or subscription"
+      ]
+    },
+    {
       "name": "Animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步，离线缓存",
       "description_en": "One-stop platform for finding, tracking, and watching anime with danmaku, cloud sync, offline caching",
