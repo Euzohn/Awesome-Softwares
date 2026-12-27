@@ -27,7 +27,7 @@
 
 1. 编辑 `data/software.json` 文件
 2. 在 `software_list` 数组中添加新软件条目
-3. 运行 `python3 scripts/validate_schema.py` 验证数据格式
+3. 运行 `python3 scripts/validate_schema.py` 和 `python3 scripts/validate_logos.py` 验证数据与图标
 4. 运行 `python3 scripts/generate_readme.py` 更新 README
 
 ### 方式二：使用脚本
@@ -65,7 +65,7 @@ python3 scripts/generate_readme.py
     "Highlight1",
     "Highlight2"
   ],
-  "logo": "https://example.com/logo.png 或 ./images/logo.png (可选)",
+  "logo": "./images/example-logo.png",
   "price": "$99 (可选)"
 }
 ```
@@ -88,8 +88,12 @@ python3 scripts/generate_readme.py
 | `tags_en`       | ❌    | 标签列表（英文）                          |
 | `highlights`    | ✅    | 功能亮点列表（中文）                      |
 | `highlights_en` | ❌    | 功能亮点列表（英文）                      |
-| `logo`          | ❌    | Logo 图片 URL 或相对路径                  |
+| `logo`          | ✅    | 仓库内 Logo 图片相对路径                  |
 | `price`         | ❌    | 价格 (如 $99)                             |
+
+### 图标
+
+请将图标保存到 `images/`，使用 PNG、SVG 或 WebP 格式，并在 `logo` 字段填写相对路径。请使用项目官方图标。
 
 ### 支持的平台
 

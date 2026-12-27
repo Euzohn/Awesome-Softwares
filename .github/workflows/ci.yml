@@ -5,11 +5,13 @@ on:
     branches: [main]
     paths:
       - "data/software.json"
+      - "images/**"
   pull_request:
     branches: [main]
     paths:
       - "data/software.json"
       - "scripts/**"
+      - "images/**"
       - ".github/workflows/ci.yml"
   schedule:
     - cron: "0 0 * * 0" # 每周日 00:00 执行
@@ -41,6 +43,10 @@ jobs:
       - name: Validate Schema
         run: |
           python3 scripts/validate_schema.py
+
+      - name: Validate local logos
+        run: |
+          python3 scripts/validate_logos.py
 
   generate-readme:
     runs-on: ubuntu-latest

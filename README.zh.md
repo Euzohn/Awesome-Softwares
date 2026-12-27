@@ -111,7 +111,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/iina/iina/master/iina/Assets.xcassets/AppIcon.appiconset/iina-icon-256.png" alt="IINA Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/iina.png" alt="IINA Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://www.iina.io/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 面向 macOS 的现代化视频播放器 |
@@ -127,7 +127,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/popcorntime/popcorntime/dev/crates/popcorntime-tauri/icons/release/128x128@2x.png" alt="Popcorn-Time Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/popcorn-time.png" alt="Popcorn-Time Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://popcorntime.app/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 观看电影、电视剧等，汇聚海量内容 |
@@ -143,7 +143,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://mpv.io/images/mpv-logo-128-0baae5aa.png" alt="mpv Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/mpv.png" alt="mpv Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://mpv.io/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 自由、开源、跨平台的高性能命令行媒体播放器，支持几乎所有常见媒体格式和字幕类型，拥有高级视频输出与强大脚本扩展。 |
@@ -175,7 +175,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/lihaoyun6/QuickRecorder/main/QuickRecorder/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png" alt="QuickRecorder Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/quickrecorder.png" alt="QuickRecorder Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://lihaoyun6.github.io/quickrecorder/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 轻量化高性能 macOS 屏幕录制工具 |
@@ -191,7 +191,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/audacity/audacity/master/images/AudacityLogo.png" alt="Audacity Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/audacity.png" alt="Audacity Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://www.audacityteam.org/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 免费开源的音频编辑器，支持录音、编辑和混音 |
@@ -259,7 +259,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/agalwood/Motrix/master/static/512x512.png" alt="Motrix Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/motrix.png" alt="Motrix Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://motrix.app/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 开源下载管理器，支持 HTTP、BT、磁力链接等多协议下载 |
@@ -307,7 +307,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/Tichau/FileConverter/integration/Resources/Icons/ApplicationIcon.svg" alt="File-Converter Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/file-converter.svg" alt="File-Converter Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://file-converter.io/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 简单易用的文件转换和压缩工具，通过 Windows 资源管理器右键菜单使用 |
@@ -323,7 +323,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/kovidgoyal/calibre/master/icons/calibre.png" alt="Calibre Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/calibre.png" alt="Calibre Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://calibre-ebook.com/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 一款强大的电子书管理和转换工具 |
@@ -339,7 +339,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/koreader/koreader/master/resources/koreader.svg" alt="KOReader Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/koreader.svg" alt="KOReader Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://koreader.rocks/) |
 | **🖥 适用系统** | ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 开源电子书阅读器，支持多种格式，专注阅读体验 |
@@ -355,7 +355,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/glimapp/glim/main/assets/branding/glim.png" alt="Glim Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/glim.png" alt="Glim Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://github.com/glimapp/glim) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | macOS 多格式文件查看器，支持基础文本编辑和只读电子书阅读 |
@@ -459,7 +459,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/jordanbaird/Ice/main/Ice/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" alt="Ice Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/ice.png" alt="Ice Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://icemenubar.app/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | macOS 菜单栏管理工具 |
@@ -475,7 +475,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/exelban/stats/master/Stats/Supporting%20Files/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" alt="Stats Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/stats.png" alt="Stats Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://mac-stats.com/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 菜单栏中的 macOS 系统监视器 |
@@ -539,7 +539,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/Ulauncher/Ulauncher/main/data/icons/system/apps/ulauncher.svg" alt="Ulauncher Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/ulauncher.svg" alt="Ulauncher Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://ulauncher.io/) |
 | **🖥 适用系统** | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 功能丰富的 Linux 应用程序启动器 |
@@ -587,7 +587,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://tryklakk.com/assets/images/logo.png" alt="Klakk Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/klakk.png" alt="Klakk Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://tryklakk.com/zh/download/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 在 macOS 和 Windows 上打字时播放可调音量的机械键盘音效。 |
@@ -623,7 +623,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/gnachman/iTerm2/master/images/AppIcon/release.png" alt="iTerm2 Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/iterm2.png" alt="iTerm2 Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://iterm2.com/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | macOS 终端工具，支持多标签、多窗格 |
@@ -759,7 +759,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/LinuxIcons/256x256.png" alt="Joplin Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/joplin.png" alt="Joplin Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://joplinapp.org/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 开源笔记应用，支持 Markdown，跨平台同步，隐私聚焦 |
@@ -775,7 +775,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/logseq/logseq/master/icons/icon-256.webp" alt="Logseq Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/logseq.png" alt="Logseq Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://logseq.com/) |
 | **🖥 适用系统** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 隐私优先的开源知识库，支持 Markdown 和双向链接 |
@@ -791,7 +791,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/marktext/marktext/develop/resources/icons/256x256/marktext.png" alt="MarkText Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/marktext.png" alt="MarkText Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://www.marktext.me/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 简单优雅的开源 Markdown 编辑器，支持实时预览 |
@@ -823,7 +823,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/marp-team/marp/main/website/public/favicon.png" alt="Marp Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/marp.png" alt="Marp Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://marp.app/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 使用Markdown创建美丽幻灯片演示的生态系统 |
@@ -859,7 +859,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/xyTom/snippai/develop/src/renderer/assets/logo.png" alt="Snippai Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/snippai.png" alt="Snippai Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://www.snippai.de/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | AI 加持的智能截图工具 |
@@ -875,7 +875,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/KartikLabhshetwar/better-shot/main/src-tauri/icons/icon.png" alt="Better Shot Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/better-shot.png" alt="Better Shot Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://bettershot.site/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | macOS 免费开源截图工具，集捕获、编辑、标注、OCR 与快速导出于一体，注重隐私与性能 |
@@ -907,7 +907,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/flameshot-org/flameshot/master/data/img/app/flameshot.svg" alt="FlameShot Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/flameshot.svg" alt="FlameShot Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://flameshot.org/) |
 | **🖥 适用系统** | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 强大而简单的开源截图软件 |
@@ -987,7 +987,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://kite.new/apple-icon.png" alt="Kite Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/kite.png" alt="Kite Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://kite.new/) |
 | **🖥 适用系统** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 面向智能体的设计工具：Figma 级编辑画布，Claude、ChatGPT、Cursor 等 AI 智能体通过托管 MCP 直接编辑真实图层 |
@@ -1007,7 +1007,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/logo.svg" alt="RustDesk Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/rustdesk.svg" alt="RustDesk Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://rustdesk.com/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 开源远程桌面软件，支持自建服务器，隐私保护 |
@@ -1027,7 +1027,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/ayangweb/BongoCat/master/public/logo.png" alt="BongoCat Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/bongocat.png" alt="BongoCat Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://github.com/ayangweb/BongoCat) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 功能用途** | 跨平台桌宠，为桌面增添乐趣 |
@@ -1043,7 +1043,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/Kyome22/RunCat365/main/WapForStore/PackageIcon.png" alt="RunCat365 Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/runcat365.png" alt="RunCat365 Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://kyome22.github.io/RunCat365/) |
 | **🖥 适用系统** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | Windows 任务栏上的跑步猫动画，显示 CPU 使用率 |
@@ -1127,7 +1127,7 @@
 
 | 信息项 | 详情 |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://orkas.ai/res/orkas.png" alt="Orkas Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/orkas.png" alt="Orkas Logo" width="120"/> |
 | **🌐 官网** | [点击访问](https://orkas.ai/) |
 | **🖥 适用系统** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 功能用途** | 在本地优先的桌面工作区中，用 AI 团队把项目资料变成报告、可编辑演示文稿或经过核验的代码修改。 |

@@ -111,7 +111,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/iina/iina/master/iina/Assets.xcassets/AppIcon.appiconset/iina-icon-256.png" alt="IINA Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/iina.png" alt="IINA Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://www.iina.io/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | A modern video player for macOS |
@@ -127,7 +127,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/popcorntime/popcorntime/dev/crates/popcorntime-tauri/icons/release/128x128@2x.png" alt="Popcorn-Time Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/popcorn-time.png" alt="Popcorn-Time Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://popcorntime.app/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | Watch movies and TV shows with a vast content library |
@@ -143,7 +143,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://mpv.io/images/mpv-logo-128-0baae5aa.png" alt="mpv Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/mpv.png" alt="mpv Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://mpv.io/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | A free, open-source, cross-platform command-line media player. Supports most common media formats and subtitles, offers advanced video output and powerful scripting extensibility. |
@@ -175,7 +175,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/lihaoyun6/QuickRecorder/main/QuickRecorder/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png" alt="QuickRecorder Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/quickrecorder.png" alt="QuickRecorder Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://lihaoyun6.github.io/quickrecorder/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Lightweight high-performance macOS screen recorder |
@@ -191,7 +191,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/audacity/audacity/master/images/AudacityLogo.png" alt="Audacity Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/audacity.png" alt="Audacity Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://www.audacityteam.org/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | Free, open source, cross-platform audio editor for recording and editing |
@@ -259,7 +259,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/agalwood/Motrix/master/static/512x512.png" alt="Motrix Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/motrix.png" alt="Motrix Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://motrix.app/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | Open source download manager supporting HTTP, BT, magnet links and more protocols |
@@ -307,7 +307,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/Tichau/FileConverter/integration/Resources/Icons/ApplicationIcon.svg" alt="File-Converter Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/file-converter.svg" alt="File-Converter Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://file-converter.io/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Simple file converter and compressor, accessible via Windows Explorer context menu |
@@ -323,7 +323,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/kovidgoyal/calibre/master/icons/calibre.png" alt="Calibre Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/calibre.png" alt="Calibre Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://calibre-ebook.com/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | The official source code repository for the calibre ebook manager |
@@ -339,7 +339,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/koreader/koreader/master/resources/koreader.svg" alt="KOReader Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/koreader.svg" alt="KOReader Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://koreader.rocks/) |
 | **🖥 Platforms** | ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | An open source ebook reader with support for many formats, focused on reading experience |
@@ -355,7 +355,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/glimapp/glim/main/assets/branding/glim.png" alt="Glim Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/glim.png" alt="Glim Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://github.com/glimapp/glim) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | macOS file viewer with basic text editing and read-only ebook reading |
@@ -459,7 +459,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/jordanbaird/Ice/main/Ice/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" alt="Ice Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/ice.png" alt="Ice Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://icemenubar.app/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | macOS menu bar management tool |
@@ -475,7 +475,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/exelban/stats/master/Stats/Supporting%20Files/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" alt="Stats Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/stats.png" alt="Stats Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://mac-stats.com/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | macOS system monitor in menu bar |
@@ -539,7 +539,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/Ulauncher/Ulauncher/main/data/icons/system/apps/ulauncher.svg" alt="Ulauncher Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/ulauncher.svg" alt="Ulauncher Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://ulauncher.io/) |
 | **🖥 Platforms** | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | Feature rich application Launcher for Linux |
@@ -587,7 +587,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://tryklakk.com/assets/images/logo.png" alt="Klakk Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/klakk.png" alt="Klakk Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://tryklakk.com/zh/download/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Plays mechanical keyboard sounds at an adjustable volume as you type on macOS or Windows. |
@@ -623,7 +623,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/gnachman/iTerm2/master/images/AppIcon/release.png" alt="iTerm2 Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/iterm2.png" alt="iTerm2 Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://iterm2.com/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | macOS terminal with multi-tab and split pane support |
@@ -759,7 +759,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/LinuxIcons/256x256.png" alt="Joplin Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/joplin.png" alt="Joplin Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://joplinapp.org/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Open source note-taking app with Markdown support, cross-platform sync, privacy-focused |
@@ -775,7 +775,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/logseq/logseq/master/icons/icon-256.webp" alt="Logseq Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/logseq.png" alt="Logseq Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://logseq.com/) |
 | **🖥 Platforms** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Privacy-first, open-source knowledge base with Markdown and bi-directional links |
@@ -791,7 +791,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/marktext/marktext/develop/resources/icons/256x256/marktext.png" alt="MarkText Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/marktext.png" alt="MarkText Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://www.marktext.me/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | Simple and elegant open-source Markdown editor with real-time preview |
@@ -823,7 +823,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/marp-team/marp/main/website/public/favicon.png" alt="Marp Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/marp.png" alt="Marp Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://marp.app/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | Markdown Presentation Ecosystem for creating beautiful slide decks |
@@ -859,7 +859,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/xyTom/snippai/develop/src/renderer/assets/logo.png" alt="Snippai Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/snippai.png" alt="Snippai Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://www.snippai.de/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | AI-powered smart screenshot tool |
@@ -875,7 +875,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/KartikLabhshetwar/better-shot/main/src-tauri/icons/icon.png" alt="Better Shot Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/better-shot.png" alt="Better Shot Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://bettershot.site/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Free and open-source macOS screenshot tool. Capture, edit, annotate, OCR, and export fast with privacy-first, native performance. |
@@ -907,7 +907,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/flameshot-org/flameshot/master/data/img/app/flameshot.svg" alt="FlameShot Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/flameshot.svg" alt="FlameShot Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://flameshot.org/) |
 | **🖥 Platforms** | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Powerful yet simple to use screenshot software |
@@ -987,7 +987,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://kite.new/apple-icon.png" alt="Kite Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/kite.png" alt="Kite Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://kite.new/) |
 | **🖥 Platforms** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Agent-first design tool with Figma-class editing; humans and AI agents (Claude, ChatGPT, Cursor, Codex) work on one canvas via a hosted MCP server |
@@ -1007,7 +1007,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/logo.svg" alt="RustDesk Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/rustdesk.svg" alt="RustDesk Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://rustdesk.com/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Open source remote desktop software with self-hosted server, privacy-focused |
@@ -1027,7 +1027,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/ayangweb/BongoCat/master/public/logo.png" alt="BongoCat Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/bongocat.png" alt="BongoCat Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://github.com/ayangweb/BongoCat) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) |
 | **🛠 Description** | Cross-platform desktop pet for fun |
@@ -1043,7 +1043,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://raw.githubusercontent.com/Kyome22/RunCat365/main/WapForStore/PackageIcon.png" alt="RunCat365 Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/runcat365.png" alt="RunCat365 Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://kyome22.github.io/RunCat365/) |
 | **🖥 Platforms** | ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | Running cat animation on Windows taskbar showing CPU usage |
@@ -1127,7 +1127,7 @@
 
 | Item | Details |
 | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
-| **🖼 Logo** | <img src="https://orkas.ai/res/orkas.png" alt="Orkas Logo" width="120"/> |
+| **🖼 Logo** | <img src="./images/catalog-logos/orkas.png" alt="Orkas Logo" width="120"/> |
 | **🌐 Website** | [Visit](https://orkas.ai/) |
 | **🖥 Platforms** | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
 | **🛠 Description** | A local-first desktop AI team for turning project files into reports, editable slides, or verified code changes. |
