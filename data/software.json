@@ -2654,11 +2654,12 @@
         "macOS",
         "Windows"
       ],
-      "category": "人工智能与机器学习",
+      "category": "金融与投资",
       "open_source": true,
       "free": true,
       "cost": "free",
       "github": "Euzohn/ZFundPilot",
+      "logo": "./images/zfundpilot-logo.png",
       "stars": 41,
       "tags": [
         "基金分析",
@@ -2779,6 +2780,13 @@
       "description": "云服务管理、容器化、DevOps工具、基础设施即代码等",
       "id_en": "Cloud & Infrastructure",
       "description_en": "Cloud service management, containerization, DevOps tools, infrastructure as code"
+    },
+    {
+      "id": "金融与投资",
+      "icon": "📈",
+      "description": "个人财务、投资组合分析、基金跟踪与风险管理工具",
+      "id_en": "Finance & Investing",
+      "description_en": "Personal finance, portfolio analytics, fund tracking, and risk management tools"
     }
   ]
 }

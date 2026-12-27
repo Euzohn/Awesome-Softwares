@@ -4,7 +4,7 @@
 
 > A curated list of awesome software tools with their websites, platforms, descriptions, open source status, GitHub links, features, and tags.
 
-> 📅 Last Updated: 2026-12-27
+> 📅 Last Updated: 2026-12-28
 
 ## 📖 Table of Contents
 
@@ -24,6 +24,7 @@
   - [🖥️ Remote & Communication](#remote-communication)
   - [🎮 Fun & Entertainment](#fun-entertainment)
   - [🤖 AI & Machine Learning](#ai-machine-learning)
+  - [📈 Finance & Investing](#finance-investing)
 
 ## Overview
 
@@ -99,6 +100,7 @@
 60. [VidBee](#vidbee)
 61. [Zen Browser](#zen-browser)
 62. [Zettlr](#zettlr)
+63. [ZFundPilot](#zfundpilot)
 
 
 <a id="multimedia-av"></a>
@@ -1135,4 +1137,24 @@
 | **💰 Cost** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
 | **✨ Highlights** | - Commander coordinates specialist agents across multi-step tasks<br>- Reuse project files to deliver reports and editable presentations<br>- Choose managed models or configure a supported provider |
 | **🏷 Tags** | #AI assistants #Local-first #Cross-platform
+
+
+<a id="finance-investing"></a>
+## 📈 Finance & Investing
+
+<a id="zfundpilot"></a>
+## ZFundPilot
+
+| Item | Details |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="./images/zfundpilot-logo.png" alt="ZFundPilot Logo" width="120"/> |
+| **🌐 Website** | [Visit](https://github.com/Euzohn/ZFundPilot) |
+| **🖥 Platforms** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 Description** | A self-hosted Chinese fund portfolio analyzer with NAV updates, returns and risk analytics, DCA backtesting, and AI-assisted analysis. |
+| **🔓 Open Source** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub Repository** | [GitHub Link](https://github.com/Euzohn/ZFundPilot) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/Euzohn/ZFundPilot?style=social) |
+| **💰 Cost** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
+| **✨ Highlights** | - Updates fund NAVs and aggregates holdings and transactions across channels<br>- Analyzes returns and portfolio risk, with fund screening and DCA backtesting<br>- Supports AI-assisted analysis via OpenAI-compatible APIs and MCP integration<br>- Supports Docker deployment and a macOS Apple Silicon desktop client |
+| **🏷 Tags** | #Fund Analytics #Risk Management #Self-hosted #AI #MCP
 

@@ -4,7 +4,7 @@
 
 > 本仓库整理并收录常用软件的信息，包括官网地址、支持平台、主要用途、开源与否、GitHub 仓库链接、功能亮点及分类标签等，旨在作为一个清晰、可查阅的软件清单索引。
 
-> 📅 最后更新: 2026-12-27
+> 📅 最后更新: 2026-12-28
 
 ## 📖 目录
 
@@ -24,6 +24,7 @@
   - [🖥️ 远程协作与通讯](#远程协作与通讯)
   - [🎮 娱乐与趣味](#娱乐与趣味)
   - [🤖 人工智能与机器学习](#人工智能与机器学习)
+  - [📈 金融与投资](#金融与投资)
 
 ## 说明
 
@@ -99,6 +100,7 @@
 60. [VidBee](#vidbee)
 61. [Zen Browser](#zen-browser)
 62. [Zettlr](#zettlr)
+63. [ZFundPilot](#zfundpilot)
 
 
 <a id="多媒体与音视频"></a>
@@ -1135,4 +1137,24 @@
 | **💰 是否免费** | ![Freemium](https://img.shields.io/badge/Cost-Freemium-orange) |
 | **✨ 亮点** | - Commander 协调专业 Agent 完成多步任务<br>- 复用项目资料，交付报告和可编辑演示文稿<br>- 支持官方托管模型及自行配置的部分模型服务商 |
 | **🏷 分类** | #AI 助手 #本地优先 #跨平台
+
+
+<a id="金融与投资"></a>
+## 📈 金融与投资
+
+<a id="zfundpilot"></a>
+## ZFundPilot
+
+| 信息项 | 详情 |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| **🖼 Logo** | <img src="./images/zfundpilot-logo.png" alt="ZFundPilot Logo" width="120"/> |
+| **🌐 官网** | [点击访问](https://github.com/Euzohn/ZFundPilot) |
+| **🖥 适用系统** | ![Web](https://img.shields.io/badge/Web-4285F4?logo=chrome&logoColor=white&style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white&style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge) |
+| **🛠 功能用途** | 自托管的中国基金组合分析与风险管理工具，支持净值更新、收益分析、组合体检、定投回测和 AI 辅助分析。 |
+| **🔓 是否开源** | ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) |
+| **📦 GitHub 源代码** | [GitHub Link](https://github.com/Euzohn/ZFundPilot) |
+| **⭐ GitHub Stars** | ![Stars](https://img.shields.io/github/stars/Euzohn/ZFundPilot?style=social) |
+| **💰 是否免费** | ![Free](https://img.shields.io/badge/Cost-Free-brightgreen) |
+| **✨ 亮点** | - 自动更新基金净值，汇总多渠道持仓与交易记录<br>- 分析收益、回撤和组合风险，支持基金筛选与定投回测<br>- 支持 OpenAI 兼容接口的 AI 辅助分析及 MCP 接入<br>- 支持 Docker 部署和 macOS Apple Silicon 桌面客户端 |
+| **🏷 分类** | #基金分析 #风险管理 #自托管 #AI #MCP
 
