@@ -2643,6 +2643,49 @@
       ],
       "logo": "https://orkas.ai/res/orkas.png",
       "stars": 5485
+    },
+    {
+      "name": "ZFundPilot",
+      "description": "自托管的中国基金组合分析与风险管理工具，支持净值更新、收益分析、组合体检、定投回测和 AI 辅助分析。",
+      "description_en": "A self-hosted Chinese fund portfolio analyzer with NAV updates, returns and risk analytics, DCA backtesting, and AI-assisted analysis.",
+      "website": "https://github.com/Euzohn/ZFundPilot",
+      "platforms": [
+        "Web",
+        "macOS",
+        "Windows"
+      ],
+      "category": "人工智能与机器学习",
+      "open_source": true,
+      "free": true,
+      "cost": "free",
+      "github": "Euzohn/ZFundPilot",
+      "stars": 41,
+      "tags": [
+        "基金分析",
+        "风险管理",
+        "自托管",
+        "AI",
+        "MCP"
+      ],
+      "tags_en": [
+        "Fund Analytics",
+        "Risk Management",
+        "Self-hosted",
+        "AI",
+        "MCP"
+      ],
+      "highlights": [
+        "自动更新基金净值，汇总多渠道持仓与交易记录",
+        "分析收益、回撤和组合风险，支持基金筛选与定投回测",
+        "支持 OpenAI 兼容接口的 AI 辅助分析及 MCP 接入",
+        "支持 Docker 部署和 macOS Apple Silicon 桌面客户端"
+      ],
+      "highlights_en": [
+        "Updates fund NAVs and aggregates holdings and transactions across channels",
+        "Analyzes returns and portfolio risk, with fund screening and DCA backtesting",
+        "Supports AI-assisted analysis via OpenAI-compatible APIs and MCP integration",
+        "Supports Docker deployment and a macOS Apple Silicon desktop client"
+      ]
     }
   ],
   "categories": [
