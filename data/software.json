@@ -12,7 +12,7 @@
       "open_source": true,
       "free": true,
       "github": "iina/iina",
-      "stars": 47709,
+      "stars": 47726,
       "tags": [
         "播放器",
         "macOS",
@@ -49,7 +49,7 @@
       "open_source": true,
       "free": true,
       "github": "popcorntime/popcorntime",
-      "stars": 10715,
+      "stars": 10716,
       "tags": [
         "播放器",
         "跨平台",
@@ -94,7 +94,7 @@
       "open_source": true,
       "free": true,
       "github": "mpv-player/mpv",
-      "stars": 38797,
+      "stars": 38812,
       "tags": [
         "播放器",
         "跨平台",
@@ -146,7 +146,7 @@
       "open_source": true,
       "free": true,
       "github": "localsend/localsend",
-      "stars": 106550,
+      "stars": 106693,
       "tags": [
         "文件传输",
         "跨平台",
@@ -187,7 +187,7 @@
       "open_source": true,
       "free": true,
       "github": "agalwood/Motrix",
-      "stars": 60142,
+      "stars": 60178,
       "tags": [
         "下载管理器",
         "BT",
@@ -231,7 +231,7 @@
       "open_source": true,
       "free": true,
       "github": "aonez/Keka",
-      "stars": 7842,
+      "stars": 7841,
       "tags": [
         "文件管理",
         "压缩",
@@ -343,7 +343,7 @@
       "open_source": true,
       "free": true,
       "github": "gnachman/iTerm2",
-      "stars": 18404,
+      "stars": 18405,
       "tags": [
         "开发工具",
         "终端",
@@ -465,7 +465,7 @@
       "open_source": true,
       "free": true,
       "github": "rustdesk/rustdesk",
-      "stars": 137777,
+      "stars": 137900,
       "tags": [
         "远程桌面",
         "跨平台",
@@ -510,7 +510,7 @@
       "open_source": true,
       "free": true,
       "github": "obsproject/obs-studio",
-      "stars": 81781,
+      "stars": 81828,
       "tags": [
         "音视频处理",
         "直播",
@@ -551,7 +551,7 @@
       "open_source": true,
       "free": true,
       "github": "lihaoyun6/QuickRecorder",
-      "stars": 8882,
+      "stars": 8887,
       "tags": [
         "音视频处理",
         "macOS"
@@ -590,7 +590,7 @@
       "open_source": true,
       "free": true,
       "github": "audacity/audacity",
-      "stars": 19478,
+      "stars": 19485,
       "tags": [
         "音频编辑",
         "录音",
@@ -716,7 +716,7 @@
       "open_source": true,
       "free": true,
       "github": "laurent22/joplin",
-      "stars": 57840,
+      "stars": 57847,
       "tags": [
         "Markdown",
         "笔记",
@@ -768,7 +768,7 @@
       "open_source": true,
       "free": true,
       "github": "logseq/logseq",
-      "stars": 46087,
+      "stars": 46100,
       "tags": [
         "Markdown",
         "知识管理",
@@ -817,7 +817,7 @@
       "open_source": true,
       "free": true,
       "github": "marktext/marktext",
-      "stars": 65331,
+      "stars": 65352,
       "tags": [
         "Markdown",
         "编辑器",
@@ -858,7 +858,7 @@
       "open_source": true,
       "free": true,
       "github": "jordanbaird/Ice",
-      "stars": 30291,
+      "stars": 30292,
       "tags": [
         "系统工具",
         "macOS"
@@ -895,7 +895,7 @@
       "open_source": true,
       "free": true,
       "github": "exelban/stats",
-      "stars": 44260,
+      "stars": 44274,
       "tags": [
         "系统工具",
         "macOS"
@@ -1002,7 +1002,7 @@
       "open_source": true,
       "free": true,
       "github": "xyTom/snippai",
-      "stars": 1977,
+      "stars": 1975,
       "tags": [
         "截图工具",
         "跨平台",
@@ -1090,7 +1090,7 @@
       "open_source": true,
       "free": true,
       "github": "zen-browser/desktop",
-      "stars": 46625,
+      "stars": 46635,
       "tags": [
         "浏览器",
         "生产力工具",
@@ -1135,7 +1135,7 @@
       "open_source": true,
       "free": true,
       "github": "ayangweb/BongoCat",
-      "stars": 25371,
+      "stars": 25378,
       "tags": [
         "趣味工具",
         "跨平台",
@@ -1203,7 +1203,7 @@
       "open_source": true,
       "free": true,
       "github": "Tichau/FileConverter",
-      "stars": 16013,
+      "stars": 16018,
       "tags": [
         "文件管理",
         "Windows",
@@ -1246,7 +1246,7 @@
       "open_source": true,
       "free": true,
       "github": "KartikLabhshetwar/better-shot",
-      "stars": 2502,
+      "stars": 2503,
       "tags": [
         "截图工具",
         "macOS",
@@ -1291,7 +1291,7 @@
       "open_source": true,
       "free": true,
       "github": "ShareX/ShareX",
-      "stars": 42716,
+      "stars": 42743,
       "tags": [
         "截图工具",
         "Windows",
@@ -1332,7 +1332,7 @@
       "open_source": true,
       "free": true,
       "github": "flameshot-org/flameshot",
-      "stars": 32027,
+      "stars": 32028,
       "tags": [
         "截图工具",
         "Linux",
@@ -1377,7 +1377,7 @@
       "open_source": true,
       "free": true,
       "github": "kovidgoyal/calibre",
-      "stars": 26875,
+      "stars": 26881,
       "tags": [
         "电子书",
         "Windows",
@@ -1462,7 +1462,7 @@
       "free": false,
       "price": "$2.99",
       "github": "noah-nuebling/mac-mouse-fix",
-      "stars": 11394,
+      "stars": 11397,
       "tags": [
         "鼠标增强",
         "系统工具",
@@ -1547,7 +1547,7 @@
       "free": true,
       "cost": "free",
       "github": "koreader/koreader",
-      "stars": 32078,
+      "stars": 32090,
       "tags": [
         "电子书",
         "阅读器",
@@ -1627,7 +1627,7 @@
       "free": true,
       "cost": "free",
       "github": "neovim/neovim",
-      "stars": 104589,
+      "stars": 104614,
       "tags": [
         "文本编辑器",
         "Vim",
@@ -1671,7 +1671,7 @@
       "free": true,
       "cost": "free",
       "github": "CodeEditApp/CodeEdit",
-      "stars": 23160,
+      "stars": 23161,
       "tags": [
         "代码编辑器",
         "macOS",
@@ -1717,7 +1717,7 @@
       "free": true,
       "cost": "free",
       "github": "Zettlr/Zettlr",
-      "stars": 14066,
+      "stars": 14072,
       "tags": [
         "Markdown",
         "学术写作",
@@ -1763,7 +1763,7 @@
       "free": true,
       "cost": "free",
       "github": "marp-team/marp",
-      "stars": 12859,
+      "stars": 12860,
       "tags": [
         "Markdown",
         "演示",
@@ -1809,7 +1809,7 @@
       "free": true,
       "cost": "free",
       "github": "darktable-org/darktable",
-      "stars": 13846,
+      "stars": 13853,
       "tags": [
         "摄影",
         "RAW处理",
@@ -1855,7 +1855,7 @@
       "free": true,
       "cost": "free",
       "github": "CherryHQ/cherry-studio",
-      "stars": 54836,
+      "stars": 54857,
       "tags": [
         "AI助手",
         "多模型",
@@ -1904,7 +1904,7 @@
       "free": true,
       "cost": "free",
       "github": "chatboxai/chatbox",
-      "stars": 42873,
+      "stars": 42875,
       "tags": [
         "AI客户端",
         "多模型",
@@ -1952,7 +1952,7 @@
       "free": true,
       "cost": "free",
       "github": "KaringX/karing",
-      "stars": 16828,
+      "stars": 16843,
       "tags": [
         "代理工具",
         "网络工具",
@@ -1998,7 +1998,7 @@
       "free": true,
       "cost": "free",
       "github": "clash-verge-rev/clash-verge-rev",
-      "stars": 167866,
+      "stars": 168069,
       "tags": [
         "代理工具",
         "Clash",
@@ -2044,7 +2044,7 @@
       "free": true,
       "cost": "free",
       "github": "HandBrake/HandBrake",
-      "stars": 25579,
+      "stars": 25597,
       "tags": [
         "视频转码",
         "编解码器",
@@ -2089,7 +2089,7 @@
       "open_source": true,
       "free": true,
       "github": "nexmoe/VidBee",
-      "stars": 11372,
+      "stars": 11376,
       "tags": [
         "视频下载",
         "下载器",
@@ -2183,7 +2183,7 @@
       "free": true,
       "cost": "free",
       "github": "open-ani/animeko",
-      "stars": 22869,
+      "stars": 22884,
       "tags": [
         "动漫",
         "追番",
@@ -2275,7 +2275,7 @@
       "free": true,
       "cost": "free",
       "github": "Molunerfinn/PicGo",
-      "stars": 27605,
+      "stars": 27606,
       "tags": [
         "图片上传",
         "图床",
@@ -2319,7 +2319,7 @@
       "free": true,
       "cost": "free",
       "github": "tisfeng/Easydict",
-      "stars": 15756,
+      "stars": 15763,
       "tags": [
         "翻译",
         "词典",
@@ -2362,7 +2362,7 @@
       "open_source": true,
       "free": true,
       "github": "TheBoredTeam/boring.notch",
-      "stars": 11670,
+      "stars": 11674,
       "tags": [
         "macOS",
         "开源软件",
@@ -2403,7 +2403,7 @@
       "open_source": true,
       "free": true,
       "github": "milanvarady/Applite",
-      "stars": 7210,
+      "stars": 7209,
       "tags": [
         "macOS",
         "开源软件",
@@ -2447,7 +2447,7 @@
       "open_source": true,
       "free": true,
       "github": "onlook-dev/onlook",
-      "stars": 28722,
+      "stars": 28741,
       "tags": [
         "开源软件",
         "免费软件",
@@ -2540,7 +2540,7 @@
       "open_source": true,
       "free": true,
       "github": "daodao97/chatmcp",
-      "stars": 2221,
+      "stars": 2220,
       "tags": [
         "开源软件",
         "免费软件",
@@ -2642,7 +2642,7 @@
         "Choose managed models or configure a supported provider"
       ],
       "logo": "./images/catalog-logos/orkas.png",
-      "stars": 5485
+      "stars": 5495
     },
     {
       "name": "ZFundPilot",
