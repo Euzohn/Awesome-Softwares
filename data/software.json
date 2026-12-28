@@ -2687,6 +2687,43 @@
         "Supports AI-assisted analysis via OpenAI-compatible APIs and MCP integration",
         "Supports Docker deployment and a macOS Apple Silicon desktop client"
       ]
+    },
+    {
+      "name": "Health Vietnam",
+      "description": "循证医学与亚太营养健康知识库、60 个免费浏览器本地临床与营养计算器（60/60 均可通过 MCP 调用）、52 项健康测评及 5 个可安装 AI Agent SKILL.md 技能包，配备零认证只读远程 MCP 服务。",
+      "description_en": "Evidence-based clinical & WHO Asia-Pacific nutrition platform with 60 free browser calculators (60/60 via MCP), 52 health quizzes, a zero-auth read-only Remote MCP server (12 tools), and 5 installable AI agent SKILL.md playbooks across a 15-language CC-BY-4.0 GitHub directory.",
+      "website": "https://healthvietnam.com/",
+      "platforms": [
+        "Web"
+      ],
+      "category": "人工智能与机器学习",
+      "open_source": false,
+      "free": true,
+      "cost": "free",
+      "tags": [
+        "免费",
+        "人工智能",
+        "MCP",
+        "医学健康",
+        "计算器"
+      ],
+      "tags_en": [
+        "Free",
+        "AI",
+        "MCP",
+        "Healthcare",
+        "Calculators"
+      ],
+      "highlights": [
+        "零认证只读 Streamable HTTP 远程 MCP（https://healthvietnam.com/mcp，提供 12 个工具）",
+        "60 个免费临床与 WHO 亚太营养计算器及 52 项健康测评（涵盖 28 个专科）",
+        "GitHub 提供 5 个可安装 SKILL.md 技能、开放标准 API 与 15 语言目录（CC BY 4.0）"
+      ],
+      "highlights_en": [
+        "Zero-auth read-only Streamable HTTP Remote MCP (https://healthvietnam.com/mcp, 12 tools)",
+        "60 free clinical & WHO Asia-Pacific calculators (60/60 via MCP) and 52 quizzes across 28 specialties",
+        "5 installable SKILL.md agent playbooks, OpenAPI/A2A specs & 15-language GitHub directory under CC BY 4.0"
+      ]
     }
   ],
   "categories": [
