@@ -1613,6 +1613,43 @@
       "logo": "./images/catalog-logos/glim.png"
     },
     {
+      "name": "SWizardNeo",
+      "description": "在 Mac 上给 Nintendo Switch 传文件、装游戏，支持 MTP/DBIbackend/FTP/Hekate USB",
+      "description_en": "Transfer files and install games on a Nintendo Switch from a Mac via MTP, DBIbackend, FTP or Hekate USB",
+      "website": "https://swizardneo.31tu.com",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "文件管理与传输",
+      "open_source": true,
+      "free": true,
+      "github": "SSStingg/SWizardNeo",
+      "stars": 23,
+      "tags": [
+        "Switch",
+        "文件传输",
+        "游戏安装",
+        "macOS"
+      ],
+      "tags_en": [
+        "Switch",
+        "File Transfer",
+        "Game Installer",
+        "macOS"
+      ],
+      "highlights": [
+        "免费开源（GPL-3.0），14 种语言",
+        "四种连接模式：MTP、DBIbackend、FTP、Hekate USB",
+        "一键升级 Atmosphere 整合包，保留 switch/Nintendo/emuMMC"
+      ],
+      "highlights_en": [
+        "Free and open source (GPL-3.0), localized in 14 languages",
+        "Four connection modes: MTP, DBIbackend, FTP and Hekate USB",
+        "One-click Atmosphere pack upgrade that keeps switch/Nintendo/emuMMC folders"
+      ],
+      "logo": "https://raw.githubusercontent.com/SSStingg/SWizardNeo/master/Assets/AppIcon-1024.png"
+    },
+    {
       "name": "Neovim",
       "description": "超可扩展的基于Vim的文本编辑器",
       "description_en": "hyperextensible Vim-based text editor",
