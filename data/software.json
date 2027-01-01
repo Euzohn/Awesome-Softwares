@@ -2608,6 +2608,43 @@
       "logo": "./images/catalog-logos/klakk.png"
     },
     {
+      "name": "Papack",
+      "description": "将 macOS 应用连同数据迁移到外置盘，并提供一键清理与微信/QQ 专清",
+      "description_en": "Migrates macOS apps plus their data to an external drive, with one-click cleanup and WeChat/QQ cache cleaning",
+      "website": "https://papack.31tu.com",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "系统工具与优化",
+      "open_source": true,
+      "free": true,
+      "github": "SSStingg/Papack",
+      "stars": 15,
+      "tags": [
+        "应用迁移",
+        "外置盘",
+        "磁盘清理",
+        "macOS"
+      ],
+      "tags_en": [
+        "App Migration",
+        "External Drive",
+        "Disk Cleanup",
+        "macOS"
+      ],
+      "highlights": [
+        "免费开源（GPL-3.0），14 种语言",
+        "应用与数据整组迁移到外置盘，失败自动回滚",
+        "一键清理与微信/QQ 专清，不碰聊天记录与登录数据"
+      ],
+      "highlights_en": [
+        "Free and open source (GPL-3.0), localized in 14 languages",
+        "Migrates apps and their data as a set to an external drive, with rollback on failure",
+        "One-click cleanup plus WeChat/QQ cache cleaning, without touching chat history or login data"
+      ],
+      "logo": "https://raw.githubusercontent.com/SSStingg/Papack/main/icon1024.png"
+    },
+    {
       "name": "Orkas",
       "description": "在本地优先的桌面工作区中，用 AI 团队把项目资料变成报告、可编辑演示文稿或经过核验的代码修改。",
       "description_en": "A local-first desktop AI team for turning project files into reports, editable slides, or verified code changes.",
